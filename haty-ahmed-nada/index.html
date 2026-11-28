@@ -82,6 +82,18 @@ h1 small{display:block;font-size:.36em;color:var(--brass);margin-top:.25em;line-
 .tot{display:flex;justify-content:space-between;align-items:baseline;margin:14px 0 4px;font-weight:700}.tot b{font-family:var(--disp);font-weight:400;font-size:30px;color:var(--brass)}
 .fine{font-size:12px;color:#b7a593;margin:0 0 12px;line-height:1.5}
 .cart .btn{width:100%}.cart .btn[aria-disabled=true]{opacity:.45;pointer-events:none}
+.brs{background:var(--coal);color:#fff;padding:clamp(36px,6vw,72px) 0}
+.brs h2{font-family:var(--disp);font-weight:400;font-size:clamp(34px,4.6vw,56px);line-height:1;margin:0 0 6px;color:var(--brass)}
+.brs .sub{color:#cbb9a5;margin:0 0 22px;font-weight:300}
+.bg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.bc{background:var(--coal2);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px;box-shadow:inset 0 0 0 1px rgba(231,173,69,.22)}
+.bc h3{font-family:var(--disp);font-weight:400;font-size:28px;margin:0;line-height:1.1}
+.bc p{margin:0;color:#e9dcc8;font-weight:300;font-size:15px;line-height:1.7}.bc .hr{color:var(--brass);font-weight:600;font-size:14px}
+.bc .ln{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px;padding-top:8px}
+.bc .btn{min-height:44px;border-radius:12px;padding:0 16px;font-size:14.5px}.bc .btn.line{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.35)}
+.xtra{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;align-items:center;color:#cbb9a5;font-size:14.5px}
+.scope{margin:0 0 6px;color:var(--mut);font-size:14px}
+@media(max-width:900px){.bg{grid-template-columns:1fr}}
 .fab{display:none}
 footer{background:var(--coal);color:#cbb9a5;font-size:13.5px;padding:28px 0 100px}footer a{color:var(--brass)}footer p{margin:0 0 8px;max-width:80ch}
 [data-en]{}
@@ -90,7 +102,7 @@ footer{background:var(--coal);color:#cbb9a5;font-size:13.5px;padding:28px 0 100p
  .cart.open{transform:none}.shade{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:65;opacity:0;pointer-events:none;transition:opacity .3s}.shade.on{opacity:1;pointer-events:auto}
  .fab{display:flex;position:fixed;inset-inline:12px;bottom:12px;z-index:60;min-height:56px;border-radius:16px;border:0;background:var(--ember);color:#fff;font-weight:700;align-items:center;justify-content:space-between;padding:0 18px;box-shadow:0 18px 40px -14px rgba(0,0,0,.7)}
  .fab b{font-variant-numeric:tabular-nums}.x{display:inline-grid!important}}
-@media(max-width:700px){.items{grid-template-columns:1fr}.tiles{grid-template-columns:repeat(2,1fr)}html{scroll-padding-top:124px}.top .pill:not(.hot):not(#lang){display:none}}
+@media(max-width:700px){.items{grid-template-columns:1fr}.tiles{grid-template-columns:repeat(2,1fr)}html{scroll-padding-top:124px}.top .pill{padding:0 12px;font-size:13px}.brand{font-size:20px}}
 .x{display:none;position:absolute;inset-inline-end:16px;top:16px;width:38px;height:38px;border-radius:50%;border:0;background:var(--coal2);color:#fff;place-items:center}
 @media(prefers-reduced-motion:no-preference){.hero h1,.hero .since,.hero .lede,.hero .cta{opacity:0;transform:translateY(20px);animation:rise .8s var(--ease) forwards}.hero h1{animation-delay:.1s}.hero .lede{animation-delay:.22s}.hero .cta{animation-delay:.34s}.shot{animation:pop 1s var(--ease) .15s both}}
 @keyframes rise{to{opacity:1;transform:none}}@keyframes pop{from{opacity:0;transform:rotate(-6deg) scale(.92)}}
@@ -98,7 +110,7 @@ footer{background:var(--coal);color:#cbb9a5;font-size:13.5px;padding:28px 0 100p
 </style></head><body>
 <div class="demo" id="demo" data-ar="ديمو مجاني غير رسمي معمول لـ حاتي أحمد ندا، متاح لحد <b>2 ديسمبر</b>" data-en="Free unofficial demo made for Hati Ahmed Nada, available until <b>December 2</b>">ديمو مجاني غير رسمي معمول لـ حاتي أحمد ندا، متاح لحد <b>2 ديسمبر</b></div>
 <header class="top"><div class="wrap"><a class="brand" href="#" data-ar="حاتي أحمد ندا" data-en="Hati Ahmed Nada">حاتي أحمد ندا</a>
-<nav><button class="pill" id="lang" type="button" aria-label="Switch language">English</button><a class="pill hot" href="tel:19848">19848</a></nav></div></header>
+<nav><a class="pill" href="#branches" data-ar="الفروع" data-en="Branches">الفروع</a><button class="pill" id="lang" type="button" aria-label="Switch language">English</button><a class="pill hot" href="tel:19848">19848</a></nav></div></header>
 <section class="hero"><div class="wrap"><div>
 <p class="since" data-ar="حاتي من سنة 1988" data-en="Grilling since 1988">حاتي من سنة 1988</p>
 <h1><span data-ar="حاتي أحمد ندا" data-en="Hati Ahmed Nada">حاتي أحمد ندا</span><small data-ar="وحش الأكل الشرقي" data-en="The beast of oriental food">وحش الأكل الشرقي</small></h1>
@@ -109,7 +121,7 @@ footer{background:var(--coal);color:#cbb9a5;font-size:13.5px;padding:28px 0 100p
 <div class="wrap"><div class="tiles"><a class="tile" href="#c-meats"><img src="kofta.webp" alt="" width="700" height="700" loading="lazy"><span data-ar="كفتة ع الفحم" data-en="Charcoal kofta">كفتة ع الفحم</span></a><a class="tile" href="#c-falahy"><img src="hamam.webp" alt="" width="700" height="700" loading="lazy"><span data-ar="حمام محشي" data-en="Stuffed pigeon">حمام محشي</span></a><a class="tile" href="#c-tagines"><img src="vinetagine.webp" alt="" width="700" height="700" loading="lazy"><span data-ar="طواجن" data-en="Tagines">طواجن</span></a><a class="tile" href="#c-trays"><img src="platter.webp" alt="" width="700" height="700" loading="lazy"><span data-ar="الصواني" data-en="Trays">الصواني</span></a></div></div>
 <div class="bar" id="menu"><div class="wrap"><div class="srow"><label class="search"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" autocomplete="off" placeholder="نفسك في إيه؟ اكتب كفته، حمام، فتة" aria-label="Search the menu"></label></div>
 <nav class="chips" id="chips" aria-label="Menu sections"></nav></div></div>
-<div class="wrap lay"><main id="list"></main>
+<div class="wrap lay"><div><p class="scope" data-ar="منيو فرع مصر الجديدة والتجمع. فرع عين شمس له منيو خاص، تلاقيه في الفروع تحت." data-en="Menu for the Heliopolis and New Cairo branches. Ain Shams has its own menu, linked under Branches below.">منيو فرع مصر الجديدة والتجمع. فرع عين شمس له منيو خاص، تلاقيه في الفروع تحت.</p><main id="list"></main></div>
 <aside class="cart" id="cart" aria-label="Your order"><button class="x" id="cx" type="button" aria-label="Close">×</button>
 <h2 data-ar="طلبك" data-en="Your order">طلبك</h2><p class="hint" id="hint"></p><ul class="cl" id="cl"></ul>
 <label class="fld"><span data-ar="الفرع" data-en="Branch">الفرع</span><select id="br"><option value="مصر الجديدة" data-ar="مصر الجديدة (The Hive Mall)" data-en="Heliopolis (The Hive Mall)">مصر الجديدة (The Hive Mall)</option><option value="التجمع الأول" data-ar="التجمع الأول (The Place Mall)" data-en="New Cairo (The Place Mall)">التجمع الأول (The Place Mall)</option></select></label>
@@ -119,6 +131,15 @@ footer{background:var(--coal);color:#cbb9a5;font-size:13.5px;padding:28px 0 100p
 <p class="fine" data-ar="الأسعار شاملة الضريبة. جوه الصالة بيتضاف 12% خدمة، ومصاريف التوصيل بتتأكد معاك على الواتساب." data-en="Prices include VAT. Dining in adds 12% service, and the delivery fee is confirmed with you on WhatsApp.">الأسعار شاملة الضريبة. جوه الصالة بيتضاف 12% خدمة، ومصاريف التوصيل بتتأكد معاك على الواتساب.</p>
 <a class="btn wa" id="send" target="_blank" rel="noopener" aria-disabled="true" data-ar="ابعت الطلب واتساب" data-en="Send order on WhatsApp">ابعت الطلب واتساب</a></aside></div>
 <div class="shade" id="shade"></div><button class="fab" id="fab" type="button"><span data-ar="شوف طلبك" data-en="View your order">شوف طلبك</span><b id="ft">0</b></button>
+<section class="brs" id="branches"><div class="wrap">
+<h2 data-ar="فروعنا" data-en="Our branches">فروعنا</h2><p class="sub" data-ar="كل الفروع من 12 الضهر لحد 3 الفجر. الخط الساخن 19848" data-en="All branches open 12 PM to 3 AM. Hotline 19848">كل الفروع من 12 الضهر لحد 3 الفجر. الخط الساخن 19848</p>
+<div class="bg">
+<article class="bc"><h3 data-ar="مصر الجديدة" data-en="Heliopolis">مصر الجديدة</h3><p>طريق السويس – شارع الثورة – مصر الجديدة – سور دار ضباط المدفعية – The Hive Mall</p><p class="hr" data-ar="المنيو اللي في الصفحة دي" data-en="The menu on this page">المنيو اللي في الصفحة دي</p><div class="ln"><a class="btn fire" href="https://maps.app.goo.gl/Khia85Pzr3Spi8Mb8?g_st=ic" target="_blank" rel="noopener" data-ar="اللوكيشن" data-en="Location">اللوكيشن</a><a class="btn line" href="#menu" data-ar="المنيو" data-en="Menu">المنيو</a></div></article>
+<article class="bc"><h3 data-ar="التجمع الأول" data-en="New Cairo">التجمع الأول</h3><p>البنفسج 10 فيلات – تقاطع شارع د. أحمد عكاشة مع سليمان الحلبي – مول The Place – بجوار المدرسة البريطانية</p><p class="hr" data-ar="المنيو اللي في الصفحة دي" data-en="The menu on this page">المنيو اللي في الصفحة دي</p><div class="ln"><a class="btn fire" href="https://maps.app.goo.gl/Q6qQTvcneqU58nwF7?g_st=ipc" target="_blank" rel="noopener" data-ar="اللوكيشن" data-en="Location">اللوكيشن</a><a class="btn line" href="#menu" data-ar="المنيو" data-en="Menu">المنيو</a></div></article>
+<article class="bc"><h3 data-ar="النعام (عين شمس)" data-en="El Naam (Ain Shams)">النعام (عين شمس)</h3><p>ميدان النعام – تقاطع ش. عين شمس مع ش. منشية التحرير – بجوار التوحيد والنور</p><p class="hr" data-ar="منيو وأسعار خاصة بالفرع" data-en="This branch has its own menu and prices">منيو وأسعار خاصة بالفرع</p><div class="ln"><a class="btn fire" href="https://maps.app.goo.gl/8esw3v721FJiM6NY8" target="_blank" rel="noopener" data-ar="اللوكيشن" data-en="Location">اللوكيشن</a><a class="btn line" href="https://ahmed-nada.lovable.app/menu/ainshams" target="_blank" rel="noopener" data-ar="منيو عين شمس" data-en="Ain Shams menu">منيو عين شمس</a></div></article>
+</div>
+<div class="xtra"><a class="btn ghost" href="https://drive.google.com/drive/folders/12xRoPlWFY9AOnXGX9dlcrkTA8zsw5tcv" target="_blank" rel="noopener" data-ar="وجبات الخير" data-en="Wagbat El Kheir (charity meals)">وجبات الخير</a><a class="btn ghost" href="tel:19848" data-ar="الخط الساخن 19848" data-en="Hotline 19848">الخط الساخن 19848</a></div>
+</div></section>
 <footer><div class="wrap"><p data-ar="ده ديمو غير رسمي معمول كعرض لحاتي أحمد ندا، ومش الموقع الرسمي للمطعم. الأطباق والأسعار منقولة من منيو فرعي مصر الجديدة والتجمع المنشور يوم 28 نوفمبر 2026، وممكن تكون اتغيرت." data-en="This is an unofficial demo made as a proposal for Hati Ahmed Nada. It is not the restaurant's official website. Dishes and prices were copied from the published Heliopolis and New Cairo menu on 28 November 2026 and may have changed.">ده ديمو غير رسمي معمول كعرض لحاتي أحمد ندا، ومش الموقع الرسمي للمطعم. الأطباق والأسعار منقولة من منيو فرعي مصر الجديدة والتجمع المنشور يوم 28 نوفمبر 2026، وممكن تكون اتغيرت.</p>
 <p data-ar="صور الأطباق من الموقع الرسمي ومنيو حاتي أحمد ندا." data-en="Dish photos are from Hati Ahmed Nada's own website and menu.">صور الأطباق من الموقع الرسمي ومنيو حاتي أحمد ندا.</p><p>Demo by Youssef Sameh, Al Nas St, Nasr City, Cairo 11172, Egypt</p></div></footer>
 <script>
