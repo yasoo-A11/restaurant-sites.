@@ -254,8 +254,9 @@ function lf(cb){if(window.L&&window.L.map){cb();return}if(LFS){LFS.push(cb);retu
 function openMap(){var d=$("#mp");$("#mpe").textContent="";if(d.showModal){if(!d.open)d.showModal()}else d.setAttribute("open","");
  lf(function(){var W=window.L,ctr=LOC?LOC.split(",").map(Number):[30.0444,31.2357],z=LOC?17:11;
   if(!MAP){MAP=W.map("map",{zoomControl:true,attributionControl:true}).setView(ctr,z);W.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'}).addTo(MAP);
-   var tm;MAP.on("movestart",function(){clearTimeout(tm)});MAP.on("moveend",function(){clearTimeout(tm);tm=setTimeout(function(){var c=MAP.getCenter(),id=++RG;fetch("https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=18&addressdetails=1&accept-language="+(L==="ar"?"ar":"en")+"&lat="+c.lat.toFixed(6)+"&lon="+c.lng.toFixed(6)).then(function(r){return r.ok?r.json():null}).then(function(d){if(id===RG)$("#mpl").textContent=d?addrOf(d):""}).catch(function(){})},1100)})}else MAP.setView(ctr,z);
-  setTimeout(function(){MAP.invalidateSize()},60)})}
+   var tm;MAP.on("movestart",function(){clearTimeout(tm)});MAP.on("moveend",function(){clearTimeout(tm);tm=setTimeout(mapAddr,1100)})}else MAP.setView(ctr,z);
+  $("#mpl").textContent="";setTimeout(function(){MAP.invalidateSize();mapAddr()},80)})}
+function mapAddr(){if(!MAP)return;var c=MAP.getCenter(),id=++RG;fetch("https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=18&addressdetails=1&accept-language="+(L==="ar"?"ar":"en")+"&lat="+c.lat.toFixed(6)+"&lon="+c.lng.toFixed(6)).then(function(r){return r.ok?r.json():null}).then(function(d){if(id===RG)$("#mpl").textContent=d?addrOf(d):""}).catch(function(){})}
 $("#pick").addEventListener("click",openMap);
 $("#mpx").addEventListener("click",function(){$("#mp").close?$("#mp").close():$("#mp").removeAttribute("open")});
 $("#mp").addEventListener("click",function(e){if(e.target===this&&this.close)this.close()});
