@@ -35,6 +35,10 @@ FIX = {
 # Not shown: a zero-price placeholder the till uses for free-text additions.
 HIDDEN = {91}
 
+# Item ids whose photos/<id>.png is a real, full-size photo (not an enlarged 150 px Orderking
+# thumbnail). build.py shows these larger.
+REAL_PHOTOS = set()
+
 # (slug, section title, chip label, [(sub-heading or "", [ids...]), ...])
 MENU = [
     ("qahwa", "قهوة ومشروبات مميزة", "قهوة", [

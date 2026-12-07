@@ -121,6 +121,14 @@ def data_tests(b, errs):
     bad = [r for r in rows if r['id'] not in FIX and r['name'] != ar(SRC[r['id']]['name'])]
     ok('unfixed names are unchanged from the source', not bad, bad[:5])
     ok('rows sit in their sections', all(r['id'] in SEC_IDS[r['sec']] for r in rows))
+    soft = []
+    for r in rows:
+        if r['ph']:
+            w, h, shown = [int(v) for v in r['ph'].split('x')]
+            long_shown = shown * max(w, h) / w
+            if not (w >= 3 * shown and 50 <= long_shown <= 227 and max(w, h) <= 960):
+                soft.append((r['id'], r['ph']))
+    ok('every photo has 3 or more file pixels per shown pixel (sharp on 3x phone screens)', not soft, soft[:5])
     nophoto = sorted(r['id'] for r in rows if not r['ph'])
     ok('only the 9 known items lack a photo', nophoto == [216, 217, 218, 219, 220, 221, 222, 223, 224], nophoto)
     secs = pg.evaluate("[...document.querySelectorAll('.sec')].map(s=>[s.id,s.querySelector('h2').textContent])")
@@ -235,8 +243,9 @@ def row_tests(pg, tag):
         ok('%s row %d: opens' % (tag, i), st['open'] and st['exp'] == 'true' and st['ctl'] == st['mid'] and st['inert'] is False and st['opens'] == 1, st)
         if SRC[i] and i not in (216, 217, 218, 219, 220, 221, 222, 223, 224):
             im = st['img']
-            ok('%s row %d: photo shown, right file, right shape' % (tag, i), im and im['done'] and im['src'] == 'img/%d.webp' % i and im['alt'] == EXP[i][0]
-               and abs(im['w'] / im['h'] - im['nw'] / im['nh']) < 0.02 and im['h'] <= 261 and im['w'] <= im['nw'], im)
+            ok('%s row %d: photo shown, right file, right shape, with 3 or more file pixels per shown pixel' % (tag, i), im and im['done'] and im['src'] == 'img/%d.webp' % i and im['alt'] == EXP[i][0]
+               and abs(im['w'] / im['h'] - im['nw'] / im['nh']) < 0.02 and max(im['w'], im['h']) <= 227
+               and im['nw'] >= 3 * im['w'] - 1 and im['nh'] >= 3 * im['h'] - 1, im)
         else:
             ok('%s row %d: no photo block for an item without one' % (tag, i), st['img'] is None, st)
         ok('%s row %d: whole item on screen below the bar' % (tag, i), st['top'] >= barh - 1 and st['bottom'] <= st['room'] + 1, st)
@@ -422,6 +431,8 @@ def all_rows_test(pg, tag):
     pg.wait_for_load_state('networkidle'); pg.wait_for_timeout(300)
     imgs = pg.evaluate("[...document.querySelectorAll('img.ph')].map(i=>i.complete&&i.naturalWidth>0)")
     ok('%s all 202 large photos load' % tag, len(imgs) == 202 and all(imgs), (len(imgs), imgs.count(False)))
+    wrong = pg.evaluate("[...document.querySelectorAll('img.ph')].filter(i=>i.naturalWidth!==+i.getAttribute('width')||i.naturalHeight!==+i.getAttribute('height')).map(i=>i.getAttribute('src'))")
+    ok('%s every photo file has the pixel size the page expects' % tag, not wrong, wrong[:5])
     bar = pg.evaluate(BAR)
     ok('%s whole menu in the order: 211 pieces, total = sum of all prices (%d)' % (tag, TOTAL), bar['oc'] == pieces(211) and bar['ot'] == ar(TOTAL) + ' جنيه', bar)
     pg.locator('#obar').click(); pg.wait_for_timeout(300)
