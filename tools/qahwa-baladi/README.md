@@ -13,6 +13,9 @@ expiry, and `qahwa-baladi` is listed in `paid.txt` so `tools/lock.py` never touc
 - `tpl.html` — the page (styles and script inline). `build.py` fills in the sections.
 - `build.py` — `python3 tools/qahwa-baladi/build.py qahwa-baladi` rebuilds the page in place.
 - `icons.py` — re-renders the favicon/home-screen icon from `logo/emblem.svg` (needs Playwright).
+- `test.py` — checks every item and price against `data/products.json` and clicks every
+  control at phone and desktop sizes: `python3 tools/qahwa-baladi/test.py [url]` (needs
+  Playwright; about 6 minutes; default url is the live page).
 - `fonts/` — Rakkas (headings, prices) and Readex Pro (text), self-hosted.
 
 ## Changing the menu
