@@ -1,1 +1,3 @@
 # One slug per line: restaurants that paid. Their sites never get locked.
+# The owner's own cafe menu (not a demo): never lock it.
+qahwa-baladi
