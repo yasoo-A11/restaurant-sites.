@@ -248,9 +248,12 @@ section.laws{margin-top:14px}
 .amb span{position:absolute;bottom:-40px;color:var(--bad);opacity:.28;animation:amb var(--d) linear var(--w) infinite}
 @keyframes amb{to{transform:translateY(-112vh) rotate(var(--r))}}
 .cheer{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden}
-.cheer .msg{position:absolute;top:32%;left:50%;background:var(--surface);color:var(--bad);font-family:var(--display);font-size:clamp(1.6rem,7vw,2.6rem);line-height:1.5;padding:4px 26px;border-radius:12px;border:3px double currentColor;box-shadow:6px 6px 0 rgba(0,0,0,.2);width:max-content;max-width:88vw;text-align:center;transform:translate(-50%,-50%) rotate(-3deg);animation:pop 3.4s ease forwards}
+.cheer .msg{position:absolute;top:32%;left:50%;background:var(--surface);color:var(--bad);font-family:var(--display);font-size:clamp(1.6rem,7vw,2.6rem);line-height:1.5;padding:4px 26px;border-radius:12px;border:3px double currentColor;box-shadow:6px 6px 0 rgba(0,0,0,.2);width:max-content;max-width:88vw;text-align:center;transform:translate(-50%,-50%) rotate(-3deg);animation:pop 2.6s ease forwards}
 @keyframes pop{0%{opacity:0;transform:translate(-50%,-50%) rotate(-3deg) scale(.4)}12%{opacity:1;transform:translate(-50%,-50%) rotate(-3deg) scale(1.12)}22%{transform:translate(-50%,-50%) rotate(-3deg) scale(1)}80%{opacity:1;transform:translate(-50%,-50%) rotate(-3deg) scale(1)}100%{opacity:0;transform:translate(-50%,-90%) rotate(-3deg) scale(1)}}
-.cheer .h{position:absolute;color:var(--bad);opacity:0}
+.cheer .h{position:absolute;color:var(--bad);opacity:0;will-change:transform,opacity}
+.cheer,.amb{contain:strict}
+.amb span{will-change:transform}
+.list .card,.topic,.fcard{content-visibility:auto;contain-intrinsic-size:auto 260px}
 .cheer .h.fly{bottom:-50px;opacity:1;animation:fly var(--d) ease-in var(--w) forwards}
 .cheer .h.rain{top:-50px;animation:rain var(--d) ease-in var(--w) forwards}
 .cheer .h.burst{top:40%;animation:burst var(--d) ease-out var(--w) forwards}
@@ -644,12 +647,12 @@ const SETS=[["♥","🌹","❤️","🌷"],["💖","💕","🌹","💐"],["🌹"
 const bag=a=>{let q=[];return()=>{if(!q.length)q=a.map((_,i)=>i).sort(()=>Math.random()-.5);return q.pop()}};
 const nextYes=bag(YES),nextNo=bag(NOPE);let cheerN=0,firstYes=1,firstNo=1;
 function cheer(ok=true,msg){document.querySelectorAll(".cheer").forEach(e=>e.remove());const c=document.createElement("div"),v=cheerN++%6;c.className="cheer "+(ok?"v"+v:"soft");c.setAttribute("aria-live","polite");
- const set=ok?SETS[v]:["🤍","🌷","🌹","💗"],n=ok?140:40;
+ const set=ok?SETS[v]:["🤍","🌷","🌹","💗"],n=ok?45:14;
  let s=`<div class="msg">${msg?msg:ok?(firstYes?(firstYes=0,YES[0]):YES[nextYes()]):(firstNo?(firstNo=0,NOPE[0]):NOPE[nextNo()])} ${set[0]}</div>`;
  if(!matchMedia("(prefers-reduced-motion:reduce)").matches)for(let i=0;i<n;i++){const a=Math.random()*6.283,r=30+Math.random()*55,fx=ok?["fly","rain","burst"][i%3]:["fly","rain"][i%2];
-  s+=`<span class="h ${fx}" aria-hidden="true" style="left:${fx==="burst"?50:Math.random()*96}%;font-size:${16+Math.random()*34}px;--d:${1.6+Math.random()*2}s;--w:${Math.random()*1.3}s;--r:${Math.random()*70-35}deg;--x:${Math.cos(a)*r}vw;--y:${Math.sin(a)*r}vh">${set[i%set.length]}</span>`}
- c.innerHTML=s;document.body.append(c);setTimeout(()=>c.remove(),5200)}
-if(!matchMedia("(prefers-reduced-motion:reduce)").matches){const amb=document.createElement("div");amb.className="amb";amb.setAttribute("aria-hidden","true");const A=["♥","🌹","💕","🌷","💗","🌹","❤️","💐"];let t="";for(let i=0;i<8;i++)t+=`<span style="left:${Math.random()*98}%;font-size:${14+Math.random()*22}px;--d:${9+Math.random()*10}s;--w:-${Math.random()*18}s;--r:${Math.random()*80-40}deg">${A[i%A.length]}</span>`;amb.innerHTML=t;document.body.append(amb)}
+  s+=`<span class="h ${fx}" aria-hidden="true" style="left:${fx==="burst"?50:Math.random()*96}%;font-size:${[18,26,34][i%3]}px;--d:${1.4+Math.random()*1.2}s;--w:${Math.random()*.6}s;--r:${Math.random()*70-35}deg;--x:${Math.cos(a)*r}vw;--y:${Math.sin(a)*r}vh">${set[i%set.length]}</span>`}
+ c.innerHTML=s;document.body.append(c);setTimeout(()=>c.remove(),3300)}
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches){const amb=document.createElement("div");amb.className="amb";amb.setAttribute("aria-hidden","true");const A=["♥","🌹","💕","🌷","💗","🌹","❤️","💐"];let t="";for(let i=0;i<6;i++)t+=`<span style="left:${Math.random()*98}%;font-size:${14+Math.random()*22}px;--d:${9+Math.random()*10}s;--w:-${Math.random()*18}s;--r:${Math.random()*80-40}deg">${A[i%A.length]}</span>`;amb.innerHTML=t;document.body.append(amb)}
 list.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.matches(".try input")){e.target.parentNode.querySelector('[data-act="check"]').click()}});
 $("#q").addEventListener("input",()=>{pos=0;render()});
 $("#show").onchange=e=>{study=e.target.checked;render()};
