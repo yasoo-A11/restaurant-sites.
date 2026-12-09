@@ -239,6 +239,11 @@ section.laws{margin-top:14px}
 .retry{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;background:var(--page-soft);color:var(--page);border-radius:12px;padding:6px 14px;margin-top:10px;font-weight:600;font-size:.92rem}
 .redo{margin-top:12px;border:0;background:transparent;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.86rem;padding:0}
 .redo:hover{color:var(--accent)}
+.cheer{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden}
+.cheer .msg{position:absolute;top:32%;left:50%;background:var(--surface);color:var(--bad);font-family:var(--display);font-size:clamp(1.6rem,7vw,2.6rem);line-height:1.5;padding:4px 26px;border-radius:12px;border:3px double currentColor;box-shadow:6px 6px 0 rgba(0,0,0,.2);white-space:nowrap;transform:translate(-50%,-50%) rotate(-3deg);animation:pop 2.2s ease forwards}
+@keyframes pop{0%{opacity:0;transform:translate(-50%,-50%) rotate(-3deg) scale(.4)}12%{opacity:1;transform:translate(-50%,-50%) rotate(-3deg) scale(1.12)}22%{transform:translate(-50%,-50%) rotate(-3deg) scale(1)}80%{opacity:1;transform:translate(-50%,-50%) rotate(-3deg) scale(1)}100%{opacity:0;transform:translate(-50%,-90%) rotate(-3deg) scale(1)}}
+.cheer .h{position:absolute;bottom:-50px;color:var(--bad);animation:fly var(--d) ease-in var(--w) forwards}
+@keyframes fly{to{transform:translateY(-115vh) rotate(var(--r));opacity:0}}
 #list{scroll-margin-top:64px;min-height:120px}
 h2.sec{font-size:1.35rem;margin:20px 0 8px;display:flex;align-items:baseline;gap:8px}
 h2.sec::after{content:"";flex:1;height:2px;background:var(--line);align-self:center}
@@ -601,7 +606,10 @@ list.addEventListener("click",e=>{const b=e.target.closest("[data-act]");if(!b||
  else if(act==="show"){S[id]={shown:1}}
  else if(act==="self"){S[id]={shown:1,ok:+b.dataset.v}}
  else if(act==="check"){const inp=document.getElementById("in-"+id),v=num(inp.value),it=d.it.find(i=>i.id===id);if(isNaN(v)){inp.focus();inp.placeholder="اكتب رقم الأول";return}S[id]={c:inp.value.trim(),ok:+(Math.abs(v-it.n)<0.006)}}
- redraw(id)});
+ redraw(id);if(act!=="redo"&&S[id]&&S[id].ok===1)cheer()});
+function cheer(){document.querySelectorAll(".cheer").forEach(e=>e.remove());const c=document.createElement("div");c.className="cheer";c.setAttribute("aria-live","polite");let s='<div class="msg">شطورة يا قلب يوسف ♥</div>';
+ if(!matchMedia("(prefers-reduced-motion:reduce)").matches)for(let i=0;i<22;i++)s+=`<span class="h" aria-hidden="true" style="left:${Math.random()*96}%;font-size:${18+Math.random()*30}px;--d:${1.6+Math.random()*1.2}s;--w:${Math.random()*.5}s;--r:${Math.random()*60-30}deg">♥</span>`;
+ c.innerHTML=s;document.body.append(c);setTimeout(()=>c.remove(),3000)}
 list.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.matches(".try input")){e.target.parentNode.querySelector('[data-act="check"]').click()}});
 $("#q").addEventListener("input",()=>{pos=0;render()});
 $("#show").onchange=e=>{study=e.target.checked;render()};
