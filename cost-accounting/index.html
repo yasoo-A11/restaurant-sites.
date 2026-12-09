@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بنك أسئلة محاسبة التكاليف</title>
+<meta name="claude:search" content="بنك أسئلة لمادة مبادئ محاسبة التكاليف: ملخصات مذاكرة وورقة قوانين، ثم امتحان تفاعلي صح وخطأ واختيار من متعدد ومسائل ومقالي، وكل إجابة معها القانون والحل ورقم الصفحة في الكتاب. تختار الإجابة فيظهر ختم صح أو غلط، والنتيجة معروضة كحساب أستاذ على شكل حرف T مع صفحة نتيجة مفصلة. صفحة مذاكرة عربية بطابع دفتر محاسبة أخضر.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Lalezar&display=swap" rel="stylesheet">
+<style>
+/* layout: رأس أخضر بحساب T للنتيجة، شريط تنقل لاصق بثلاث شاشات (مذاكرة، امتحان، نتيجة)، عمود واحد للقراءة */
+:root{--bg:#edf2ee;--surface:#fbfdfb;--ink:#12201c;--muted:#5b6b65;--line:#cddad2;--accent:#0b5d50;--accent-soft:#dbeee8;--good:#17723a;--good-soft:#dff3e5;--bad:#b4231c;--bad-soft:#fbe5e3;--page:#7a4f00;--page-soft:#fff0cc;--hero:#0b4a40;--hero-ink:#f1f7f3;--hero-rule:rgba(255,255,255,.08);--display:"Lalezar","IBM Plex Sans Arabic",Tahoma,sans-serif;--body:"IBM Plex Sans Arabic",Tahoma,"Segoe UI",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0e1614;--surface:#16211e;--ink:#e5eeea;--muted:#9aaea6;--line:#293a34;--accent:#5cc9b4;--accent-soft:#15322c;--good:#6fd08c;--good-soft:#16321f;--bad:#ff8a80;--bad-soft:#3a1b19;--page:#ffd27a;--page-soft:#3a2e12;--hero:#0c2b26;--hero-ink:#e5eeea;--hero-rule:rgba(255,255,255,.05)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0e1614;--surface:#16211e;--ink:#e5eeea;--muted:#9aaea6;--line:#293a34;--accent:#5cc9b4;--accent-soft:#15322c;--good:#6fd08c;--good-soft:#16321f;--bad:#ff8a80;--bad-soft:#3a1b19;--page:#ffd27a;--page-soft:#3a2e12;--hero:#0c2b26;--hero-ink:#e5eeea;--hero-rule:rgba(255,255,255,.05)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.85}
+.wrap{max-width:820px;margin:0 auto;padding:0 16px}
+h1,h2{font-family:var(--display);font-weight:400;text-wrap:balance;line-height:1.35;margin:0}
+h3{font-family:var(--body);margin:0}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.num{font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--hero);color:var(--hero-ink);background-image:repeating-linear-gradient(to bottom,transparent 0 31px,var(--hero-rule) 31px 32px);padding:30px 0 26px}
+.hgrid{display:grid;grid-template-columns:1fr auto;gap:22px 30px;align-items:center}
+.dedi{display:inline-block;margin:0 0 10px;font-family:var(--display);font-size:1.5rem;line-height:1.4;background:var(--surface);color:var(--bad);padding:0 16px;border-radius:6px;transform:rotate(-2deg);box-shadow:4px 4px 0 rgba(0,0,0,.18)}
+.dedi span{font-family:var(--body)}
+.eyebrow{margin:0;font-size:.85rem;opacity:.8;letter-spacing:.02em}
+.hero h1{font-size:clamp(2rem,6vw,2.9rem)}
+.lead{margin:6px 0 0;max-width:46ch;opacity:.9}
+.tacc{min-width:230px;background:var(--surface);color:var(--ink);border-radius:6px;padding:10px 16px 12px;box-shadow:6px 6px 0 rgba(0,0,0,.18)}
+.tacc .tt{font-size:.85rem;color:var(--muted);text-align:center;padding-bottom:6px;border-bottom:3px solid var(--ink)}
+.tacc .tb{display:grid;grid-template-columns:1fr 1fr}
+.tacc .tb>div{text-align:center;padding:6px 0 2px}
+.tacc .tb>div+div{border-inline-start:3px solid var(--ink)}
+.tacc .tb span{display:block;font-size:.8rem;font-weight:600}
+.tacc .tb b{font-family:var(--display);font-weight:400;font-size:2.3rem;line-height:1.1}
+.tacc .cg{color:var(--good)}.tacc .cb{color:var(--bad)}
+.tacc .bal{border-top:1px solid var(--line);margin-top:6px;padding-top:6px;font-size:.84rem;text-align:center;color:var(--muted)}
+.tacc .bal b{color:var(--ink)}
+@media (max-width:640px){.hgrid{grid-template-columns:1fr}.tacc{min-width:0}}
+</style>
+<header class="hero"><div class="wrap hgrid">
+<div><p class="dedi">لعيون حبيبتي حبيبة <span aria-hidden="true">♥</span></p><p class="eyebrow">سنة تانية تجارة · معهد الألسن · 2025–2026</p>
+<h1>بنك أسئلة محاسبة التكاليف</h1>
+<p class="lead">ذاكر المعلومات والقوانين، ادخل الامتحان، وشوف رصيدك. كل إجابة معاها القانون والحل ورقم الصفحة في الكتاب.</p></div>
+<div class="tacc" role="img" aria-label="حساب نتيجتك"><div class="tt">حـ/ نتيجتك في الامتحان</div>
+<div class="tb"><div class="cg"><span>صح</span><b class="num" id="hG">0</b></div><div class="cb"><span>غلط</span><b class="num" id="hB">0</b></div></div>
+<div class="bal num">جاوبت <b id="hA">0</b> من <b id="hT">0</b> · الرصيد <b id="hP">0%</b></div></div>
+</div></header>
+
+<style>
+.nav{position:sticky;top:0;z-index:8;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0}
+.nav .wrap{display:flex;align-items:center;gap:12px}
+.seg{display:inline-flex;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:3px;gap:2px}
+.seg a,.seg button{border:0;background:transparent;border-radius:9px;padding:4px 16px;text-decoration:none;color:var(--muted);font-weight:600;cursor:pointer;font-size:.95rem;white-space:nowrap}
+.seg [aria-current="page"],.seg [aria-pressed="true"]{background:var(--accent);color:var(--surface)}
+.mini{flex:1;display:flex;align-items:center;gap:8px;min-width:0;font-size:.85rem;font-weight:700}
+.track{flex:1;height:8px;border-radius:99px;background:var(--line);overflow:hidden;display:flex}
+.track i{display:block;height:100%;transition:width .35s}
+.track .g{background:var(--good)}.track .b{background:var(--bad)}
+@media (max-width:480px){.seg a{padding:4px 11px}}
+</style>
+<nav class="nav" aria-label="شاشات الصفحة"><div class="wrap">
+<div class="seg"><a href="#study" id="tl">المذاكرة</a><a href="#exam" id="tq">الامتحان</a><a href="#result" id="tr">النتيجة</a></div>
+<div class="mini"><div class="track" role="img" aria-label="تقدمك"><i class="g" id="barG"></i><i class="b" id="barB"></i></div><span class="num" id="miniTxt">0%</span></div>
+</div></nav>
+
+<style>
+main{padding:0 0 30px}
+.toc{display:flex;gap:6px;overflow-x:auto;padding:14px 0 4px;scrollbar-width:thin}
+.toc button{flex:none;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:2px 14px;font-size:.86rem;cursor:pointer}
+.toc button:hover{border-color:var(--accent);color:var(--accent)}
+.info{display:flex;flex-direction:column;gap:14px;margin-top:10px}
+.topic,section.laws,.res{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;scroll-margin-top:64px}
+.topic h2,section.laws h2,.res h2{font-size:1.45rem;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;margin-bottom:8px}
+.topic h3,section.laws h3,.res h3{font-size:.98rem;color:var(--accent);margin:14px 0 4px;font-weight:700}
+.topic p{margin:4px 0}.topic ul,.topic ol{margin:4px 0;padding-inline-start:22px}.topic li{margin-bottom:2px}
+.topic li::marker{color:var(--accent);font-weight:700}
+.cmp{display:grid;grid-template-columns:minmax(110px,30%) 1fr;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:6px}
+.cmp>div{padding:6px 10px;border-bottom:1px solid var(--line)}.cmp>div:nth-last-child(-n+2){border-bottom:0}
+.cmp>div:nth-child(odd){font-weight:700;background:var(--accent-soft)}
+@media (max-width:520px){.cmp{grid-template-columns:1fr}.cmp>div:nth-last-child(2){border-bottom:1px solid var(--line)}}
+.pg{display:inline-block;background:var(--page-soft);color:var(--page);border-radius:4px 4px 0 0;border-bottom:2px solid var(--page);padding:0 8px;font-family:var(--body);font-size:.78rem;font-weight:700;white-space:nowrap;line-height:1.7}
+.note{font-size:.9rem;color:var(--muted);margin:8px 0 0}
+section.laws{margin-top:14px}
+.lawgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px}
+.fcard{border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.fcard .fn{background:var(--accent-soft);padding:4px 12px;font-weight:700;font-size:.92rem}
+.fcard .ff{padding:8px 12px;flex:1;font-size:.95rem}
+.go{display:block;text-align:center;background:var(--accent);color:var(--surface);font-family:var(--display);font-size:1.3rem;text-decoration:none;border-radius:14px;padding:10px;margin-top:16px}
+.law{margin:6px 0 0;padding:4px 10px;border-radius:8px;background:var(--page-soft);color:var(--page);font-weight:600;font-size:.93rem}
+</style>
+<main><div class="wrap">
+<div id="vl">
+<div class="toc" id="toc" aria-label="محتويات المذاكرة"></div>
+<div class="info">
+<article class="topic"><h2>١. محاسبة التكاليف: التعريف والأهداف والوظائف <span class="pg">ص 5 إلى 11</span></h2>
+<p><b>التعريف:</b> نظام منهجي متكامل بينتج المعلومات اللازمة لمساعدة الإدارة في التخطيط والرقابة ورسم السياسات واتخاذ القرارات، سواء المشروع بيهدف للربح أو لأ.</p>
+<h3>الأهداف الرئيسية (3)</h3>
+<ol><li><b>قياس التكلفة:</b> تحديد التكاليف بعد وقوعها فعلاً ونصيب الوحدة منها، وتقييم المخزون آخر الفترة. بيساعد في: تحديد سعر البيع، تحديد كمية الإنتاج اللي تحقق أفضل ربحية، ضبط التكاليف، إعداد قوائم نتائج الأعمال، والموازنات والعطاءات.</li><li><b>الرقابة على التكاليف:</b> الإجراءات اللي تكفل إن الإنفاق ماشي حسب الحدود المحددة سلفاً: تكلفة محددة مقدماً ← مقارنة بالفعلي ← انحراف ← تحليل ← إجراء مصحح.</li><li><b>ترشيد قرارات الإدارة</b> والمساعدة في رسم السياسات.</li></ol>
+<h3>الوظائف (4)</h3>
+<div class="cmp"><div>التسجيلية</div><div>الإثبات الفعلي أو التاريخي للأحداث التكاليفية في الدفاتر والسجلات</div><div>التحليلية</div><div>التعامل مع البيانات لاستخلاص النتائج وتفسير مغزى الأحداث</div><div>الرقابية</div><div>إخضاع سلوك عنصر التكلفة لنمط مخطط</div><div>التفسيرية والإخبارية</div><div>صياغة النتائج في قوائم وتقارير تناسب حاجة الإدارة</div></div>
+<p class="note">فخ الامتحان: بيبدلوا تعريف التسجيلية بالتحليلية. جه في امتحان السنة اللي فاتت مرتين.</p></article>
+
+<article class="topic"><h2>٢. تبويبات عناصر التكاليف <span class="pg">ص 12 إلى 22</span></h2>
+<div class="cmp">
+<div>الوظيفي (حسب وظائف المشروع)</div><div>صناعية (لحد ما المنتج يبقى قابل للتوزيع)، تسويقية (من لحظة قابلية التوزيع لحد التحويل لنقدية، زي إيجار المعارض والعمولات والتغليف)، إدارية وتمويلية</div>
+<div>النوعي أو الطبيعي</div><div>مواد، أجور، مصروفات</div>
+<div>حسب وحدة التكلفة</div><div>مباشرة (يمكن تتبعها لوحدة تكلفة بعينها) وغير مباشرة (يشترك فيها أكتر من وحدة). مفيش بند مباشر بطبيعته.</div>
+<div>حسب مراكز المسئولية</div><div>خاضعة للتحكم وغير خاضعة. التحكم نسبي: اللي مش خاضع عند مستوى ممكن يخضع عند مستوى أعلى.</div>
+<div>حسب حجم النشاط</div><div>متغيرة: الإجمالي بيتغير ونصيب الوحدة ثابت. ثابتة: الإجمالي ثابت ونصيب الوحدة بيقل مع زيادة الإنتاج.</div>
+<div>حسب الطاقة</div><div>تكاليف خلق الطاقة (ثابتة) وتكاليف استخدام الطاقة (متغيرة)</div>
+</div>
+<h3>أمثلة غير المباشرة <span class="pg">ص 16 إلى 17</span></h3>
+<ul><li><b>مواد:</b> صناعية = مواد التشغيل (صيانة ونظافة المصنع)، تسويقية = التغليف ومواد سيارات نقل المبيعات، إدارية = مواد سيارات ونظافة الإدارة.</li><li><b>أجور:</b> صناعية = الإشراف وصيانة الآلات، تسويقية = العمولة ورواتب البائعين، إدارية = رواتب المديرين.</li></ul></article>
+
+<article class="topic"><h2>٣. مفاهيم التكلفة واتخاذ القرارات <span class="pg">ص 25 إلى 42</span></h2>
+<div class="cmp">
+<div>التكلفة الفعلية</div><div>قيمة السلع والخدمات المستنفدة في تحقيق أهداف المنشأة خلال فترة معينة</div>
+<div>السلعية</div><div>بتلتصق بالسلعة وتتخزن معاها، وبتفضل غير مستنفدة (أصل) لحد البيع</div>
+<div>الزمنية</div><div>مرتبطة بالفترة مش بالوحدات، وبتقابل إيرادات الفترة مباشرة</div>
+<div>المصروف</div><div>نفقات عامة علاقتها بالإيراد غير مباشرة</div>
+<div>الخسارة</div><div>إنفاق غير متوقع وغير ضروري، بيُستبعد من التكاليف</div>
+<div>التفاضلية</div><div>مقدار التغير في التكلفة عند اختيار بديل بدل آخر (زيادة أو نقص)</div>
+<div>الإيراد التفاضلي</div><div>مقدار التدفق النقدي التفاضلي المصاحب لبديل معين</div>
+<div>الغارقة</div><div>حدثت في الماضي ومش هتتغير بأي بديل، فمالهاش دخل بالمفاضلة. ممكن تكون ثابتة أو متغيرة.</div>
+<div>الفرصة البديلة</div><div>التضحية نتيجة رفض بديل. مش بتتسجل في الدفاتر ومفيش فيها إنفاق نقدي.</div>
+</div>
+<h3>اشتراطات القرار</h3><p>تحديد المشكلة، تحديد الهدف، توفير المعلومات الملائمة.</p>
+<h3>المشكلات القرارية الخمسة</h3>
+<ol><li><b>الطلبات الخاصة:</b> اقبل لو في حدود الطاقة غير المستغلة والإيراد التفاضلي أكبر من التكلفة التفاضلية.</li><li><b>الصنع أو الشراء:</b> قارن صافي تكلفة الصنع بتكلفة الشراء.</li><li><b>الاستمرار أو التوقف:</b> قارن خسارة الاستمرار بخسارة التوقف.</li><li><b>استبدال الأصول:</b> القيمة الدفترية للقديمة غارقة، وضيف فائدة رأس المال على الجديدة.</li><li><b>العنصر النادر:</b> العبرة بالربح الحدي لكل وحدة من العنصر النادر.</li></ol></article>
+
+<article class="topic"><h2>٤. تحليل التعادل <span class="pg">ص 43 إلى 54</span></h2>
+<p><b>الفكرة:</b> نقطة التعادل هي الحجم اللي عنده إجمالي الإيرادات = التكاليف الثابتة + التكاليف المتغيرة، يعني الربح صفر.</p>
+<ul><li>زيادة التكاليف الثابتة أو المتغيرة بترفع نقطة التعادل.</li><li>زيادة سعر البيع بتنزل نقطة التعادل، وتخفيضه بيرفعها.</li><li>هامش الأمان موجب معناه مبيعات أكبر من التعادل.</li></ul>
+<h3>الفروض</h3><p>ثبات سعر البيع والمزج البيعي، ثبات أسعار عوامل الإنتاج والكفاءة، ثبات الثابتة في المدى الملائم، ثبات المتغيرة للوحدة، منتج نمطي واحد، الإنتاج = المبيعات، كل التكاليف تتقسم لثابتة ومتغيرة، وعلاقة خطية للإيرادات والتكاليف.</p></article>
+
+<article class="topic"><h2>٥. نظام تكاليف الأوامر الإنتاجية <span class="pg">ص 66 إلى 75</span></h2>
+<p><b>يتطبق في:</b> الإنتاج المتقطع أو المتنوع حسب رغبات العملاء (أثاث، ملابس، ورش صيانة).</p>
+<h3>الخصائص</h3><ol><li>إنتاج غير نمطي وغير متجانس.</li><li>الأقسام بتشتغل بناءً على أوامر العملاء بس.</li><li>التكاليف بتتحصر لكل أمر.</li><li>الأمر بيعدي على عدة مراكز ومش شرط كلها، ولكل مركز معدل تحميل.</li></ol>
+<h3>المستندات</h3><p>إذن صرف المواد (المواد المباشرة)، بطاقة العمل (ساعات العمل المباشر)، قائمة تكاليف الأمر (المستند الأساسي لتكلفته).</p>
+<h3>التكاليف</h3><ul><li>المباشرة بتتحمل على أساس <b>فعلي</b>.</li><li>غير المباشرة بتتحصر <b>مرتين</b>: تقديري عند التعاقد (نسبة من الأجور أو المواد أو التكاليف المباشرة)، وفعلي في نهاية فترات دورية.</li><li>التقديري أقل من الفعلي = <b>نقص تحميل</b>. التقديري أكبر = <b>زيادة تحميل</b>.</li><li>أمر بالمخازن أو تحت التشغيل: النقص يُضاف للتكلفة والزيادة تُخصم. أمر مباع: النقص يُخصم من الربح والزيادة تُضاف.</li></ul></article>
+
+<article class="topic"><h2>٦. نظام تكاليف المراحل الإنتاجية <span class="pg">ص 86 إلى 105</span></h2>
+<p><b>يتطبق في:</b> الإنتاج المستمر النمطي بكميات كبيرة (بترول، غزل ونسيج، أسمنت، حديد وصلب).</p>
+<h3>الشروط</h3><ol><li>إنتاج متصل ومستمر لوحدات متجانسة.</li><li>كل مرحلة بتقوم بعمليات متكررة ومتماثلة.</li><li>إنتاج نمطي في كل خط تشغيل.</li><li>مرور الإنتاج على عدة مراحل.</li></ol>
+<h3>الأنواع</h3><div class="cmp"><div>متتابعة</div><div>المنتج بيعدي على المراحل بالتتابع، وتام كل مرحلة بيتشغل في اللي بعدها</div><div>متوازية</div><div>أكتر من سلسلة مراحل منفصلة ومستقلة شغالة في نفس الوقت</div><div>متداخلة</div><div>المنتج بيعدي على بعض المراحل مش كلها</div></div>
+<h3>عناصر تكلفة المرحلة</h3><p>خامات + تشكيل (عمالة وآلات وخدمات)، وفي المراحل بعد الأولى تكلفة مستلمة من المرحلة السابقة.</p>
+<h3>المشاكل</h3><p>إضافة المواد الخام، التلف (مسموح به طبيعي، وغير مسموح به محل مساءلة)، والوحدات غير التامة.</p></article>
+</div>
+<section class="laws" id="laws">
+<h2>ورقة القوانين</h2>
+<p class="note">احفظها، كل مسألة في الامتحان بتتحل بواحد منها.</p>
+
+<h3>تحليل التعادل (التكلفة، الحجم، الربح) <span class="pg">ص 43 إلى 54</span></h3>
+<div class="lawgrid">
+<div>هامش المساهمة للوحدة</div><div>سعر بيع الوحدة − التكلفة المتغيرة للوحدة</div>
+<div>هامش المساهمة الإجمالي (الربح الحدي)</div><div>إيرادات المبيعات − إجمالي التكاليف المتغيرة = عدد الوحدات × هامش مساهمة الوحدة</div>
+<div>إجمالي الإيرادات</div><div>عدد الوحدات المباعة × سعر البيع</div>
+<div>إجمالي التكاليف المتغيرة</div><div>عدد الوحدات × التكلفة المتغيرة للوحدة</div>
+<div>إجمالي التكاليف</div><div>التكاليف الثابتة + إجمالي التكاليف المتغيرة</div>
+<div>نقطة التعادل بالكمية</div><div>التكاليف الثابتة ÷ هامش المساهمة للوحدة</div>
+<div>نقطة التعادل بالقيمة</div><div>نقطة التعادل بالكمية × سعر البيع (أو الثابتة ÷ نسبة هامش المساهمة)</div>
+<div>نقطة التعادل كنسبة %</div><div>نقطة التعادل بالكمية ÷ الطاقة المتاحة، أو ÷ طاقة برنامج الإنتاج. اقرا السؤال: طالب النسبة من أنهي طاقة؟</div>
+<div>صافي الربح</div><div>(الوحدات المباعة × هامش مساهمة الوحدة) − التكاليف الثابتة = الربح الحدي − الثابتة</div>
+<div>معدل هامش الأمان <span class="pg">ص <bdi dir="ltr">48</bdi></span></div><div>(المبيعات الفعلية − مبيعات التعادل) ÷ المبيعات الفعلية</div>
+</div>
+
+<h3>القرارات الإدارية <span class="pg">ص 29 إلى 42</span></h3>
+<div class="lawgrid">
+<div>الطاقة غير المستغلة</div><div>الطاقة الإنتاجية − طاقة التشغيل الحالية</div>
+<div>قبول عرض خاص</div><div>اقبل لو العرض في حدود الطاقة غير المستغلة والإيراد التفاضلي أكبر من التكلفة التفاضلية (المتغيرة). الثابتة مش بتدخل طالما مش هتزيد.</div>
+<div>الصنع أو الشراء</div><div>قارن صافي تكلفة الصنع بتكلفة الشراء (الكمية × سعر القطعة) واختار الأقل</div>
+<div>فائدة المخزون (فرصة بديلة)</div><div>متوسط المخزون × معدل الاستثمار</div>
+<div>الاستمرار أو التوقف</div><div>خسارة الاستمرار = الثابتة مع الاستمرار − الربح الحدي. خسارة التوقف = الثابتة مع التوقف. اختار الخسارة الأقل.</div>
+<div>العنصر النادر</div><div>الربح الحدي لكل وحدة من العنصر النادر = الربح الحدي للوحدة ÷ احتياج الوحدة من العنصر</div>
+<div>نسبة استغلال الطاقة <span class="pg">ص <bdi dir="ltr">22</bdi></span></div><div>كمية الإنتاج الفعلي ÷ الطاقة القصوى × 100</div>
+</div>
+
+<h3>نظام الأوامر وفروق التحميل <span class="pg">ص 66 إلى 75</span></h3>
+<div class="lawgrid">
+<div>مواد الأمر المباشرة</div><div>المنصرف للأمر + المحول إليه من أمر آخر − المرتجع للمخازن − المحول منه لأمر آخر. التالف المسموح يتحمله الأمر، والمفقود بالإهمال يُستبعد.</div>
+<div>معدل التحميل التقديري</div><div>إجمالي التكاليف الصناعية غير المباشرة التقديرية ÷ ساعات العمل المباشر التقديرية (أو ÷ الأجور المباشرة فيطلع نسبة %)</div>
+<div>التحميل التقديري للأمر</div><div>ساعات الأمر × المعدل، أو الأجور المباشرة للأمر × المعدل التقديري %</div>
+<div>التحميل الفعلي للأمر</div><div>الأجور المباشرة × المعدل الفعلي %</div>
+<div>فرق المعدل</div><div>المعدل الفعلي − المعدل التقديري</div>
+<div>قيمة فرق التحميل</div><div>الأجور المباشرة × فرق المعدل</div>
+<div>التكلفة التقديرية للأمر</div><div>مواد مباشرة + أجور مباشرة + تحميل تقديري</div>
+<div>التكلفة الفعلية للأمر</div><div>مواد مباشرة + أجور مباشرة + تحميل فعلي = التقديرية ± فرق التحميل</div>
+<div>نقص تحميل (التقديري أقل)</div><div>يُضاف للتكلفة التقديرية، ويُخصم من ربح الأمر المباع</div>
+<div>زيادة تحميل (التقديري أكبر)</div><div>يُخصم من التكلفة التقديرية، ويُضاف لربح الأمر المباع</div>
+</div>
+
+<h3>نظام المراحل والإنتاج المتجانس <span class="pg">ص 90 إلى 95</span></h3>
+<div class="lawgrid">
+<div>الإنتاج المتجانس لأي مجموعة</div><div>عدد الوحدات الفعلية × مستوى الإتمام %</div>
+<div>مجموع الإنتاج المتجانس</div><div>التام (× 100%) + غير التام المتجانس</div>
+<div>معدل تكلفة الوحدة (كله تام)</div><div>جملة تكلفة المرحلة ÷ عدد الوحدات التامة</div>
+<div>معدل تكلفة الوحدة المتجانسة</div><div>تكلفة العنصر ÷ الإنتاج المتجانس لنفس العنصر</div>
+<div>إجمالي معدل تكلفة الوحدة</div><div>معدل الخامات + معدل التشكيل</div>
+<div>تكلفة الإنتاج التام</div><div>الوحدات التامة × معدل تكلفة الوحدة المتجانسة</div>
+<div>تكلفة غير التام آخر الشهر</div><div>الوحدات غير التامة المتجانسة × المعدل</div>
+<div>تحقيق</div><div>تكلفة التام + تكلفة غير التام = إجمالي تكاليف المرحلة</div>
+</div>
+</section>
+<a class="go" href="#exam">خلصت مذاكرة؟ ادخل الامتحان</a>
+</div>
+
+<style>
+.tools{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-top:14px}
+.sbtn{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:4px 12px;font-size:.88rem;cursor:pointer;font-weight:600}
+.sbtn[aria-pressed="true"]{background:var(--bad);border-color:var(--bad);color:var(--surface)}
+.sw{display:flex;align-items:center;gap:8px;font-size:.88rem;cursor:pointer;white-space:nowrap}
+.sw input{width:38px;height:22px;appearance:none;background:var(--line);border-radius:99px;position:relative;cursor:pointer;margin:0;transition:background .2s}
+.sw input::after{content:"";position:absolute;top:3px;inset-inline-start:3px;width:16px;height:16px;border-radius:50%;background:var(--surface);transition:inset-inline-start .2s}
+.sw input:checked{background:var(--accent)}.sw input:checked::after{inset-inline-start:19px}
+.filters{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin-top:10px}
+.filters summary{cursor:pointer;padding:8px 14px;font-weight:600;font-size:.92rem;display:flex;justify-content:space-between;align-items:center;list-style:none}
+.filters summary::-webkit-details-marker{display:none}
+.filters summary::before{content:"＋";margin-inline-end:8px;color:var(--accent)}
+.filters[open] summary::before{content:"－"}
+.filters summary span{margin-inline-start:auto;color:var(--muted);font-weight:500;font-size:.85rem}
+.fin{padding:4px 14px 12px;display:flex;flex-direction:column;gap:10px}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.row .lbl{font-size:.8rem;color:var(--muted);min-width:44px}
+.chip{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:2px 12px;font-size:.86rem;cursor:pointer}
+.chip:hover{border-color:var(--accent)}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface);font-weight:600}
+.chip small{opacity:.75;margin-inline-start:4px}
+#q{width:100%;border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:7px 12px}
+.retry{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;background:var(--page-soft);color:var(--page);border-radius:12px;padding:6px 14px;margin-top:10px;font-weight:600;font-size:.92rem}
+.redo{margin-top:12px;border:0;background:transparent;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.86rem;padding:0}
+.redo:hover{color:var(--accent)}
+#list{scroll-margin-top:64px;min-height:120px}
+h2.sec{font-size:1.35rem;margin:20px 0 8px;display:flex;align-items:baseline;gap:8px}
+h2.sec::after{content:"";flex:1;height:2px;background:var(--line);align-self:center}
+h2.sec span{font-family:var(--body);font-size:.85rem;color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 18px 18px;margin-bottom:12px;transition:border-color .2s,box-shadow .2s}
+.card.right{border-color:var(--good);box-shadow:4px 4px 0 var(--good-soft)}.card.miss{border-color:var(--bad);box-shadow:4px 4px 0 var(--bad-soft)}
+.one .card{padding:18px 22px 22px}.one .qt{font-size:1.08rem}
+.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:.76rem;color:var(--muted);margin-bottom:8px;min-height:30px}
+.no{font-family:var(--display);background:var(--accent);color:var(--surface);border-radius:6px;padding:0 9px;font-size:.95rem;line-height:1.6}
+.tag{border:1px solid var(--line);border-radius:5px;padding:0 7px}
+.tag.old{border-color:var(--bad);color:var(--bad);font-weight:700}
+.stamp{margin-inline-start:auto;font-family:var(--display);font-size:1.15rem;line-height:1.3;padding:0 12px;border:3px double currentColor;border-radius:6px;transform:rotate(-7deg);animation:stamp .35s cubic-bezier(.2,1.6,.4,1)}
+.stamp.right{color:var(--good)}.stamp.miss{color:var(--bad)}
+@keyframes stamp{from{transform:rotate(-7deg) scale(2.2);opacity:0}to{transform:rotate(-7deg) scale(1);opacity:1}}
+.qt{font-weight:600;margin:0}
+.given{background:var(--accent-soft);border-radius:10px;padding:8px 12px;margin:8px 0 12px;font-size:.95rem}
+.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.choices.two{grid-template-columns:1fr 1fr;max-width:360px}
+.ch{border:1.5px solid var(--line);background:var(--bg);border-radius:12px;padding:10px 12px;cursor:pointer;text-align:start;font-weight:500;transition:border-color .15s,background .15s,transform .1s;display:flex;gap:8px;align-items:center}
+.choices.two .ch{justify-content:center;font-family:var(--display);font-size:1.25rem;padding:6px}
+.ch:hover:not(:disabled){border-color:var(--accent);background:var(--accent-soft)}
+.ch:active:not(:disabled){transform:scale(.97)}
+.ch:disabled{cursor:default;opacity:.6}
+.ch.ok{border-color:var(--good);background:var(--good-soft);color:var(--good);opacity:1;font-weight:700}
+.ch.bad{border-color:var(--bad);background:var(--bad-soft);color:var(--bad);opacity:1;font-weight:700}
+.ch .k{flex:none;width:1.7em;height:1.7em;border-radius:50%;background:var(--surface);border:1px solid var(--line);display:inline-grid;place-items:center;font-weight:700;font-size:.85rem;color:var(--ink)}
+.fb{margin-top:14px;padding:10px 14px;border-radius:12px;background:var(--bg);border-inline-start:4px solid var(--line);animation:rise .25s ease-out}
+@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.fb.y{border-inline-start-color:var(--good)}.fb.n{border-inline-start-color:var(--bad)}
+.fb .v{font-weight:700;margin-inline-end:8px}.fb.y .v{color:var(--good)}.fb.n .v{color:var(--bad)}
+.x{margin:6px 0 0}.x ul,.x ol{margin:4px 0;padding-inline-start:22px}.x p{margin:4px 0}
+.items{margin:0;padding:0;list-style:none;counter-reset:it;display:flex;flex-direction:column;gap:10px}
+.items>li{counter-increment:it;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-weight:600}
+.items>li>*{font-weight:400}
+.items>li::before{content:counter(it);display:inline-grid;place-items:center;width:1.6em;height:1.6em;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:700;font-size:.85rem;margin-inline-end:6px}
+.items>li.right{border-color:var(--good)}.items>li.miss{border-color:var(--bad)}
+.try{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;align-items:center}
+.try input{width:140px;border:1.5px solid var(--line);background:var(--bg);border-radius:10px;padding:5px 10px}
+.btn{border:1.5px solid var(--accent);background:var(--accent);color:var(--surface);border-radius:10px;padding:5px 16px;cursor:pointer;font-weight:600;font-size:.92rem;text-decoration:none;display:inline-block}
+.btn.ghost{background:transparent;color:var(--accent)}
+.btn:disabled{opacity:.4;cursor:default}
+.btn.y{border-color:var(--good);background:transparent;color:var(--good)}.btn.n{border-color:var(--bad);background:transparent;color:var(--bad)}
+.self{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px;font-size:.9rem;color:var(--muted)}
+#empty{color:var(--muted);padding:30px 0;text-align:center}
+.pager{position:sticky;bottom:0;z-index:7;background:var(--bg);border-top:1px solid var(--line);margin:8px -16px 0;padding:10px 16px;display:flex;gap:12px;align-items:center}
+.pmid{flex:1;text-align:center;font-size:.88rem;font-weight:700}
+.ptrack{height:4px;background:var(--line);border-radius:9px;overflow:hidden;margin-top:2px;display:flex}
+.ptrack i{background:var(--accent);height:100%;transition:width .25s}
+.pager .btn{min-width:92px;padding:8px 16px}
+#next.hot{box-shadow:0 0 0 4px var(--accent-soft)}
+</style>
+<div id="vq" hidden>
+<div class="tools">
+<div class="seg" role="group" aria-label="طريقة العرض"><button id="mOne" aria-pressed="true">سؤال سؤال</button><button id="mList" aria-pressed="false">قائمة</button></div>
+<button class="sbtn" id="wrong" aria-pressed="false">راجع الغلط بس</button>
+<button class="sbtn" id="redoAll">أعد الامتحان</button>
+<label class="sw" for="show"><input type="checkbox" id="show">اظهر كل الإجابات</label>
+</div>
+<details class="filters" id="filters"><summary>بحث وفلاتر<span class="num" id="fcount"></span></summary><div class="fin">
+<input id="q" type="search" placeholder="ابحث بكلمة: تعادل، تحميل، متجانس، 4600 ..." aria-label="بحث في الأسئلة">
+<div class="row" id="fsrc"><span class="lbl">المصدر</span></div>
+<div class="row" id="ftype"><span class="lbl">النوع</span></div>
+</div></details>
+<div class="retry" id="retryBar" hidden><span id="retryTxt"></span><button class="sbtn" id="retryOff">ارجع لكل الأسئلة</button></div>
+<div id="list"></div>
+<p id="empty" hidden></p>
+<div class="pager" id="pager"><button class="btn ghost" id="prev">السابق</button><div class="pmid"><span class="num" id="pp"></span><div class="ptrack"><i id="pbar"></i></div></div><button class="btn" id="next">التالي</button></div>
+</div>
+
+<style>
+.res{margin-top:16px}
+.big{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;border-bottom:3px double var(--ink);padding-bottom:8px}
+.big b{font-family:var(--display);font-weight:400;font-size:4rem;line-height:1;color:var(--accent)}
+.brow{display:grid;grid-template-columns:130px 1fr auto;gap:10px;align-items:center;padding:5px 0;font-size:.9rem}
+.brow .bl{font-weight:600}.brow .bn{color:var(--muted);font-size:.82rem;white-space:nowrap}
+@media (max-width:520px){.brow{grid-template-columns:1fr auto}.brow .track{grid-column:1/-1;order:3}}
+.res .row{margin-top:16px;gap:10px}
+#top{position:fixed;inset-block-end:76px;inset-inline-start:14px;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--surface);cursor:pointer;font-size:1.05rem;box-shadow:0 2px 8px rgba(0,0,0,.15);z-index:9}
+footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padding:16px 0 40px}
+</style>
+<div id="vr" hidden><section class="res">
+<h2>كشف حساب نتيجتك</h2>
+<div class="big"><b class="num" id="rP">0%</b><span id="rTxt"></span></div>
+<h3>حسب نوع السؤال</h3><div id="rType"></div>
+<h3>حسب المصدر</h3><div id="rSrc"></div>
+<div class="row"><a class="btn" href="#exam" id="rWrong">راجع الأسئلة الغلط</a><a class="btn ghost" href="#exam">كمّل الامتحان</a><button class="btn ghost" id="redoWrong">أعد حل الأسئلة الغلط</button><button class="sbtn" id="reset">أعد الامتحان كله</button></div>
+</section></div>
+</div></main>
+<button id="top" aria-label="ارجع لأول الصفحة" title="ارجع لفوق" hidden>↑</button>
+<footer><div class="wrap">أرقام الصفحات من نسخة الكتاب PDF (2025–2026)، ورقم الصفحة المطبوع هو نفسه رقم صفحة الملف. أسئلة امتحان السنة اللي فاتت مقروءة من صور، فممكن يكون فيه اختلاف بسيط في صياغة كلمة.</div></footer>
+<script>
+const SRC={rev:"مراجعة الدكتورة",old:"امتحان السنة اللي فاتت",bk:"نماذج آخر الكتاب",ex:"متوقع من الكتاب"};
+const TYP={tf:"صح وخطأ",mc:"اختيار من متعدد",pr:"مسائل",es:"مقالي"};
+const D=[];
+const tf=(s,q,a,x,p)=>D.push({t:"tf",s,q,a,x,p});
+const mc=(s,q,o,a,x,p)=>D.push({t:"mc",s,q,o,a,x,p});
+const pr=(s,q,g,it,p)=>D.push({t:"pr",s,q,g,it,p});
+const es=(s,q,x,p)=>D.push({t:"es",s,q,x,p});
+const R=["rev"],O=["old"],B=["bk"],E=["ex"],OB=["old","bk"];
+
+/* ===== مراجعة الدكتورة: صح وخطأ ===== */
+tf(R,"تعد محاسبة التكاليف نظاماً متكاملاً لإنتاج المعلومات اللازمة لمساعدة الإدارة في أداء وظائف التخطيط والرقابة واتخاذ القرارات.",1,"ده تعريف الكتاب: نظام منهجي متكامل بينتج معلومات تساعد الإدارة في التخطيط والرقابة ورسم السياسات واتخاذ القرارات.","5");
+tf(R,"تقتصر أهداف محاسبة التكاليف على تحديد تكلفة الوحدة المنتجة دون المساهمة في تحديد أسعار البيع.",0,"كلمة «تقتصر» هي الغلط. الأهداف الرئيسية تلاتة (قياس التكلفة، الرقابة، ترشيد القرارات)، وأول هدف فرعي لقياس التكلفة هو المساهمة في تحديد سعر بيع الوحدة.","6–7");
+tf(R,"تعتمد الرقابة على التكاليف على مقارنة التكاليف الفعلية بالتكاليف المحددة مقدماً، وتحليل الانحرافات واتخاذ الإجراءات التصحيحية المناسبة.",1,"الترتيب: تكلفة محددة مقدماً (معيارية أو تقديرية) ← مقارنة بالفعلي ← تحديد الانحراف ← تحليل سببه ← إجراء مصحح.","8–9");
+tf(R,"تختص الوظيفة التحليلية لمحاسبة التكاليف بالإثبات التاريخي للأحداث التكاليفية في الدفاتر والسجلات.",0,"الإثبات التاريخي في الدفاتر دي <b>الوظيفة التسجيلية</b>. التحليلية هي التعامل مع البيانات لاستخلاص النتائج وتفسير مغزى الأحداث.","10");
+tf(R,"تهدف الوظيفة التفسيرية والإخبارية لمحاسبة التكاليف إلى تقديم التقارير والمعلومات التي تتناسب مع احتياجات الإدارة.",1,"المحاسب بيصيغ نتايج شغله في قوائم وتقارير، وطريقة إعدادها وتوقيتها لازم يناسبوا حاجة الإدارة.","11");
+tf(R,"يتم تبويب عناصر التكاليف وفقاً للتبويب الوظيفي إلى مواد وأجور ومصروفات.",0,"مواد وأجور ومصروفات ده <b>التبويب النوعي (الطبيعي)</b>. الوظيفي: تكاليف صناعية، تسويقية، إدارية وتمويلية.","12–14");
+tf(R,"تعتبر أجور العاملين بصيانة آلات المصنع من عناصر التكاليف الصناعية غير المباشرة.",1,"الكتاب ذاكرها نصاً كمثال للعمالة غير المباشرة الصناعية (الإشراف في العنابر وصيانة الآلات).","16");
+tf(R,"يعتبر إيجار معرض بيع المنتجات من عناصر التكاليف الصناعية.",0,"إيجار المعارض من عناصر تكاليف <b>التسويق</b>. الصناعية بتخلص لحظة ما المنتج يبقى قابل للتوزيع.","12–13");
+tf(R,"يمكن أن يتمثل مفهوم وحدة التكلفة في منتج معين أو أمر إنتاجي أو مرحلة إنتاجية.",1,"وحدة التكلفة ممكن تكون منتج، مجموعة منتجات، أمر إنتاجي، مرحلة، أو مركز تكلفة.","14");
+tf(R,"يتوقف التمييز بين التكاليف المباشرة وغير المباشرة على إمكانية تتبع عنصر التكلفة وتحديد مدى ارتباطه بوحدة التكلفة.",1,"المباشرة يمكن تتبع انتمائها لوحدة تكلفة بعينها، وغير المباشرة بيشترك فيها أكتر من وحدة تكلفة.","14–15");
+tf(R,"تعتبر جميع التكاليف غير المباشرة تكاليف ثابتة لا تتأثر بالتغير في حجم النشاط.",0,"ده خلط بين تبويبين. غير المباشرة فيها متغير (مواد وأجور غير مباشرة) وثابت (إهلاك وإيجار المصنع)، زي مثال الأمر 101.","21، 72");
+tf(R,"إذا كان عنصر التكلفة خاضعاً للتحكم عند مستوى إداري معين، فإنه يعتبر غير خاضع للتحكم عند جميع المستويات الإدارية.",0,"التحكم مسألة نسبية: اللي مش خاضع عند مستوى ممكن يبقى خاضع عند مستوى أعلى، وفي الأجل الطويل كل التكاليف خاضعة لتحكم الإدارة.","19");
+tf(R,"يتغير إجمالي التكاليف المتغيرة بتغير حجم النشاط، بينما يظل نصيب الوحدة منها ثابتاً في حدود المدى الملائم للنشاط.",1,"من خصائص المتغيرة: المبلغ الكلي بيتغير بنفس تغير الحجم، وتكلفة الوحدة ثابتة نسبياً. مثال: 5 ج للوحدة، 1,000 وحدة = 5,000 و2,000 وحدة = 10,000.","20");
+tf(R,"يزداد نصيب الوحدة المنتجة من التكاليف الثابتة كلما زاد حجم الإنتاج في حدود المدى الملائم.",0,"العكس: نصيب الوحدة من الثابتة <b>بيتناقص</b> كل ما الإنتاج يزيد. إيجار 10,000: على 1,000 وحدة = 10 ج، وعلى 2,000 = 5 ج.","21");
+tf(R,"تعتبر عمولات البيع المرتبطة بحجم المبيعات من أمثلة التكاليف التسويقية المتغيرة.",1,"عمولة المبيعات بتزيد مع زيادة المبيعات وتقل مع انخفاضها.","21");
+tf(R,"تمثل تكاليف استخدام الطاقة التكاليف الثابتة المترتبة على خلق وتهيئة الطاقة الإنتاجية والتسويقية بالمنشأة.",0,"الثابتة المترتبة على خلق وتهيئة الطاقة اسمها <b>تكاليف خلق الطاقة</b>. أما <b>تكاليف استخدام الطاقة</b> فهي المتغيرة المترتبة على استغلال الطاقة.","22");
+tf(R,"تظل التكاليف السلعية المرتبطة بالإنتاج غير المباع تكاليف غير مستنفدة إلى أن يتم بيع هذا الإنتاج.",1,"لو السلعة راحت المخزون، تكلفتها بتبقى أصل (غير مستنفدة) ومش بتتحول لمستنفدة غير لما الوحدات تتباع.","25");
+tf(R,"ترتبط التكاليف الزمنية بوحدات الإنتاج، ولذلك تحمل على المخزون السلعي في نهاية الفترة المحاسبية.",0,"الزمنية مرتبطة <b>بالفترة</b> مش بالوحدات، وبتروح مباشرة تقابل إيرادات الفترة. اللي بيتحمل على المخزون هي التكاليف السلعية.","25–26");
+tf(R,"تعتبر الخسارة الناتجة عن إنفاق غير متوقع وغير ضروري لتحقيق أهداف المنشأة مختلفة عن تكلفة التلف الطبيعي المتوقع.",1,"الخسارة إنفاق غير متوقع وغير ضروري. التلف المتوقع والطبيعي متوقع حدوثه ويتقدر مقدماً فبيدخل في التكلفة.","28");
+tf(R,"تدخل التكاليف الغارقة ضمن التكاليف المؤثرة في المفاضلة بين البدائل، رغم عدم اختلافها من بديل إلى آخر.",0,"التكلفة الغارقة مش هيلحقها أي تغيير في أي بديل، فلا دخل لها بالمفاضلة بين القرارات.","31");
+tf(R,"تمثل التكلفة التفاضلية مقدار التغير في التكلفة نتيجة اختيار بديل معين بدلاً من بديل آخر، سواء كان هذا التغير بالزيادة أو النقص.",1,"نص تعريف الكتاب، والتعريف بيشمل حالتي الزيادة والنقص.","29");
+tf(R,"يشترط للاعتراف بتكلفة الفرصة البديلة أن يترتب عليها إنفاق نقدي فعلي تتحمله المنشأة.",0,"الفرصة البديلة تضحية نتيجة رفض بديل، والمحاسب مش بيسجلها في سجلاته، ومرتبطة بالتكلفة المحتسبة اللي مفيش فيها نفقة فعلية.","32");
+tf(R,"يمكن قبول طلب بيع خاص بسعر يقل عن متوسط التكلفة الكلية للوحدة، إذا توافرت طاقة إنتاجية عاطلة وكان الطلب يحقق زيادة في صافي الربح.",1,"نموذج (1) في الكتاب: متوسط التكلفة 8.125 ج والعرض بـ 7.5 ج، واتقبل لأن الإيراد التفاضلي 15,000 أكبر من التكلفة التفاضلية 10,000.","34–35");
+tf(R,"إذا بلغت التكاليف الملائمة للتصنيع الداخلي لأحد الأجزاء 40 ألف جنيه، وتكلفة شرائه من الخارج 35 ألف جنيه، فإن قرار التصنيع الداخلي يكون الأفضل من الناحية التكاليفية، مع ثبات العوامل الأخرى.",0,"بنختار الأقل تكلفة: الشراء 35,000 أقل من الصنع 40,000، فالشراء أفضل ويوفر 5,000 ج.","36–37");
+tf(R,"يعتبر تحقيق أحد المنتجات خسارة محاسبية مبرراً كافياً لاتخاذ قرار التوقف عن إنتاجه دون دراسة التكاليف التي يمكن تجنبها.",0,"لازم نقارن خسارة الاستمرار بخسارة التوقف، لأن فيه تكاليف ثابتة بتفضل مع التوقف (نموذج 3: 34,100 مقابل 30,000).","37–38");
+tf(R,"تعتبر القيمة الدفترية للآلة القديمة من التكاليف الغارقة عند المفاضلة بين الاحتفاظ بها واستبدالها بآلة جديدة.",1,"الكتاب: القيمة الدفترية للآلة القديمة من التكاليف الغارقة، وإهلاكها من التكاليف غير المناسبة. اللي يتاخد في الاعتبار قيمتها البيعية كفرصة بديلة.","40");
+tf(R,"عند وجود مورد إنتاجي نادر، تتم المفاضلة بين المنتجات على أساس هامش المساهمة للوحدة المنتجة دون مراعاة مقدار ما يستهلكه كل منتج من المورد النادر.",0,"العبرة بما يحققه استخدام العنصر النادر. نموذج (5): المنتج أ ربحه الحدي للوحدة 2 ج بس، لكنه أفضل لأنه بيدي 4 ج لكل كيلو من المادة النادرة.","41–42");
+tf(R,"يمثل هامش المساهمة الفرق بين إجمالي إيرادات المبيعات وإجمالي التكاليف المتغيرة.",1,"الكتاب بيسميه الربح الحدي: إيرادات المبيعات − التكاليف المتغيرة.","35، 45");
+tf(R,"تتحقق نقطة التعادل عندما يتساوى إجمالي إيرادات المبيعات مع إجمالي التكاليف المتغيرة.",0,"عند التعادل: إجمالي الإيرادات = التكاليف الثابتة + إجمالي التكاليف المتغيرة.","45–46");
+tf(R,"إذا بلغ سعر بيع الوحدة 50 جنيهاً، والتكلفة المتغيرة للوحدة 30 جنيهاً، فإن هامش المساهمة للوحدة يبلغ 20 جنيهاً.",1,"50 − 30 = 20 ج.","45");
+tf(R,"إذا بلغت التكاليف الثابتة 80 ألف جنيه، وهامش المساهمة للوحدة 20 جنيهاً، فإن حجم مبيعات التعادل يبلغ 4 آلاف وحدة.",1,"80,000 ÷ 20 = 4,000 وحدة.","45، 52");
+tf(R,"تؤدي زيادة سعر بيع الوحدة إلى زيادة حجم مبيعات التعادل، بافتراض ثبات العوامل الأخرى.",0,"زيادة السعر بتزود هامش المساهمة فالتعادل <b>يقل</b>. مثال الكتاب بالعكس: تخفيض السعر من 5 لـ 4.75 رفع التعادل من 5,000 لـ 5,715 وحدة.","45–46");
+tf(R,"إذا بلغ هامش المساهمة الإجمالي 60 ألف جنيه، وبلغت التكاليف الثابتة 75 ألف جنيه، فإن المنشأة تحقق صافي ربح قدره 15 ألف جنيه.",0,"60,000 − 75,000 = −15,000، يعني <b>خسارة</b> 15 ألف.","38");
+tf(R,"يفترض تحليل التعادل وجود علاقة خطية للتكاليف الكلية والإيرادات الكلية، مع إمكانية الفصل بين التكاليف الثابتة والمتغيرة.",1,"من فروض التحليل: كل التكاليف تتقسم لثابتة ومتغيرة، وعلاقة خطية للإيرادات والتكاليف في المستوى الملائم.","53–54");
+tf(R,"يتناسب نظام تكاليف الأوامر الإنتاجية مع المنشآت التي تتميز بالإنتاج المستمر لوحدات نمطية ومتجانسة.",0,"ده وصف نظام المراحل. الأوامر للإنتاج المتقطع أو المتنوع حسب رغبات العملاء (أثاث، ملابس، ورش صيانة).","66، 86");
+tf(R,"يتم تحميل الأوامر الإنتاجية بالتكاليف الصناعية المباشرة على أساس فعلي، نظراً لإمكانية تتبع ارتباطها بكل أمر إنتاجي.",1,"المباشرة بتتحمل فوراً على الأمر على أساس فعلي ومفيهاش مشكلة في تحديد نصيب الأوامر.","66");
+tf(R,"يستخدم إذن صرف المواد في تحديد تكلفة المواد المباشرة المنصرفة للأمر، بينما تستخدم بطاقة العمل في حصر ساعات العمل المباشر المستنفدة في تنفيذه.",1,"إذن الصرف أساس تحميل المواد، وبطاقة العمل مستند حصر الساعات لكل أمر.","67–69");
+tf(R,"عند تحديد تكلفة المواد المباشرة للأمر الإنتاجي، تضاف تكلفة المواد المرتجعة إلى المخازن وتخصم تكلفة المواد المحولة إليه من أمر آخر.",0,"العكس: المرتجع للمخازن <b>يُطرح</b>، والمحول إليه من أمر آخر <b>يُضاف</b>.","68–69");
+tf(R,"تحمل تكلفة المواد التالفة في الحدود المسموح بها على الأمر الإنتاجي، بينما تستبعد تكلفة المواد المفقودة نتيجة الإهمال من تكلفة الأمر.",1,"مثال الكتاب: الأمر س = 15,000 − 2,000 − 1,500 − 1,000 (إهمال) = 10,500 ج، والتالف المسموح 500 فضل محمل.","69–70");
+tf(R,"إذا بلغت التكاليف الصناعية غير المباشرة التقديرية 60 ألف جنيه، وبلغت ساعات العمل المباشر التقديرية 10 آلاف ساعة، فإن معدل التحميل التقديري يبلغ 10 جنيهات للساعة.",0,"60,000 ÷ 10,000 = <b>6 ج للساعة</b>.","73");
+tf(R,"إذا زادت التكاليف الصناعية غير المباشرة المحملة تقديرياً على التكاليف الصناعية غير المباشرة الفعلية، فإن ذلك يمثل حالة نقص تحميل.",0,"لما التقديري يزيد عن الفعلي ده <b>زيادة تحميل</b>.","74–75");
+tf(R,"يضاف فرق نقص تحميل التكاليف الصناعية غير المباشرة إلى التكلفة التقديرية للأمر الإنتاجي التام المودع بالمخازن للوصول إلى تكلفته الفعلية.",1,"الأمر اللي لسه جوه المنشأة: نقص التحميل يُضاف على التكلفة التقديرية فتبقى فعلية.","75");
+tf(R,"تضاف فروق نقص تحميل التكاليف الصناعية غير المباشرة إلى صافي الربح التقديري للأمر الإنتاجي التام المباع للوصول إلى صافي الربح الفعلي.",0,"في الأمر المباع: نقص التحميل <b>يُخصم</b> من صافي الربح التقديري، والزيادة هي اللي تُضاف.","75");
+tf(R,"يتناسب نظام تكاليف المراحل الإنتاجية مع المنشآت التي تتميز بالإنتاج المستمر والمتجانس والعمليات الصناعية المتكررة.",1,"إنتاج مستمر وبكميات كبيرة ونمطي: بترول، غزل ونسيج، أسمنت، حديد وصلب.","86–87");
+tf(R,"في نظام المراحل الإنتاجية المتتابعة، يعتبر الإنتاج التام من وجهة نظر المرحلة الأولى إنتاجاً تاماً من وجهة نظر المنشأة ككل، حتى إذا كان يتطلب تشغيله في مراحل أخرى.",0,"تام المرحلة الأولى بيتنقل يتشغل من جديد في التانية. المنتج بيبقى تام من وجهة نظر المنشأة لما يخلص من آخر مرحلة.","88");
+tf(R,"تتميز المراحل الإنتاجية المتوازية بوجود أكثر من سلسلة من المراحل المنفصلة والمستقلة التي يتم تشغيلها في الوقت نفسه.",1,"نص تعريف التوازي في الكتاب.","88");
+tf(R,"يشترط في نظام المراحل الإنتاجية المتداخلة أن تمر جميع المنتجات بالمراحل الإنتاجية نفسها.",0,"في المتداخلة المنتج بيعدي على بعض المراحل مش كلها، والمراحل بتختلف باختلاف المنتجات (بترول، كيماويات).","88");
+tf(R,"إذا بلغ الإنتاج التام بإحدى المراحل 4 آلاف وحدة، والإنتاج غير التام ألف وحدة بمستوى إتمام 60% بالنسبة لعنصر تكلفة معين، فإن الإنتاج المتجانس بالنسبة لهذا العنصر يبلغ 4600 وحدة.",1,"4,000 + (1,000 × 60%) = 4,600 وحدة. نفس أرقام تقرير الكتاب.","92، 95");
+tf(R,"يتم تحديد معدل تكلفة الوحدة المتجانسة بقسمة إجمالي تكاليف المرحلة على عدد الوحدات الفعلية دون مراعاة مستويات إتمام الوحدات غير التامة.",0,"لازم الأول نحول غير المتجانس لمتجانس وبعدين نقسم على مجموع الإنتاج المتجانس.","91–92");
+tf(R,"إذا بلغ الإنتاج التام بإحدى المراحل ألف وحدة، والإنتاج غير التام ألف وحدة بمستوى إتمام 50% لجميع عناصر التكلفة، وبلغ إجمالي تكاليف المرحلة 15 ألف جنيه، فإن تكلفة الإنتاج غير التام تبلغ 5 آلاف جنيه.",1,"المتجانس = 1,000 + 500 = 1,500. المعدل = 15,000 ÷ 1,500 = 10 ج. غير التام = 500 × 10 = 5,000 ج (والتام 10,000).","91–93");
+
+/* ===== مراجعة الدكتورة: مسائل ===== */
+pr(R,"شركة الباز الصناعية: تحليل التعادل","الطاقة المتاحة 40,000 وحدة، طاقة برنامج الإنتاج 32,000 وحدة، سعر البيع 10 ج، المتغيرة للوحدة 5 ج، الثابتة السنوية 80,000 ج، وكل الإنتاج يباع.",[
+["هامش المساهمة للوحدة","10 − 5 = <b>5 ج</b> (ب)"],["نقطة التعادل بالكمية","80,000 ÷ 5 = <b>16,000 وحدة</b> (أ)"],["نقطة التعادل بالقيمة","16,000 × 10 = <b>160,000 ج</b> (د)"],["نقطة التعادل كنسبة من الطاقة المتاحة","16,000 ÷ 40,000 = <b>40%</b> (ج). لو طلبها من طاقة برنامج الإنتاج تبقى 16,000 ÷ 32,000 = 50%."],["صافي الربح عند بيع 32,000 وحدة","(32,000 × 5) − 80,000 = <b>80,000 ج</b> (ب)"]],"43–46");
+pr(R,"الشركة (س): قبول عرض خاص","الطاقة 11,000 وحدة، الإنتاج والمبيعات الحالية 8,000 وحدة، السعر 10 ج، المتغيرة 5 ج، الثابتة 25,000 ج. عرض لبيع 2,000 وحدة إضافية بسعر 7.50 ج بدون تأثير على المبيعات العادية أو الثابتة.",[
+["إيرادات العرض الإضافي","2,000 × 7.5 = <b>15,000 ج</b> (ج)"],["التكاليف المتغيرة للعرض","2,000 × 5 = <b>10,000 ج</b> (أ)"],["الزيادة في صافي الربح عند القبول","15,000 − 10,000 = <b>5,000 ج</b> (د)"],["صافي الربح قبل العرض","(8,000 × 5) − 25,000 = <b>15,000 ج</b> (ب)"],["صافي الربح بعد العرض","15,000 + 5,000 = <b>20,000 ج</b> (أ)"]],"34–35");
+pr(R,"الأمر (101): معدل التحميل التقديري","غير مباشرة تقديرية: مواد غير مباشرة 2,500 وأجور غير مباشرة 1,500 (متغيرة)، استهلاك آلات 3,000 وإيجار مصنع 3,000 (ثابتة). ساعات العمل التقديرية 5,000 ساعة، الأمر استغرق 500 ساعة، مواده المباشرة 15,000 وأجوره المباشرة 10,000.",[
+["غير المباشرة المتغيرة التقديرية","2,500 + 1,500 = <b>4,000 ج</b> (د)"],["غير المباشرة الثابتة التقديرية","3,000 + 3,000 = <b>6,000 ج</b> (ج)"],["معدل التحميل التقديري","10,000 ÷ 5,000 = <b>2 ج للساعة</b> (ب)"],["نصيب الأمر من غير المباشرة","500 × 2 = <b>1,000 ج</b> (أ)"],["إجمالي التكلفة التقديرية للأمر","15,000 + 10,000 + 1,000 = <b>26,000 ج</b> (د)"]],"72–73");
+pr(["rev","old"],"المعلومات التخطيطية: تعادل وربح صفر","حجم المبيعات 40,000 وحدة، سعر البيع 5 ج، المتغيرة للوحدة 4.25 ج، الثابتة السنوية 30,000 ج. (نفس البيانات جت في امتحان السنة اللي فاتت.)",[
+["هامش المساهمة للوحدة","5 − 4.25 = <b>0.75 ج</b> (ب)"],["نقطة التعادل بالكمية","30,000 ÷ 0.75 = <b>40,000 وحدة</b> (أ)"],["نقطة التعادل بالقيمة","40,000 × 5 = <b>200,000 ج</b> (د)"],["إجمالي التكاليف المتغيرة عند 40,000 وحدة","40,000 × 4.25 = <b>170,000 ج</b> (ج)"],["صافي الربح عند 40,000 وحدة","200,000 − 170,000 − 30,000 = <b>صفر</b> (ب)، لأن المبيعات هي نفسها نقطة التعادل."],["(امتحان السنة اللي فاتت) الربح المتوقع عند 50,000 وحدة","(50,000 × 0.75) − 30,000 = <b>7,500 ج</b>"],["(امتحان السنة اللي فاتت) الربح الحدي الإجمالي يساوي","<b>إيرادات المبيعات − التكاليف المتغيرة الإجمالية</b>"]],"43–46");
+pr(R,"الأمر (س): فرق التحميل","مواد مباشرة 50,000 ج، أجور مباشرة 30,000 ج، غير مباشرة تقديرية 45,000 ج، معدل التحميل التقديري 150% من الأجور المباشرة والفعلي 160%.",[
+["فرق معدل التحميل","160% − 150% = <b>10% نقص</b> (د)، لأن التقديري أقل من الفعلي."],["قيمة فرق التحميل","30,000 × 10% = <b>3,000 ج</b> (ج)"],["التكلفة التقديرية للأمر","50,000 + 30,000 + 45,000 = <b>125,000 ج</b> (ب)"],["غير المباشرة الفعلية للأمر","30,000 × 160% = <b>48,000 ج</b> (أ)"],["التكلفة الفعلية للأمر","125,000 + 3,000 = <b>128,000 ج</b> (د)"]],"74–75");
+pr(R,"أسئلة قصيرة: شراء، فرصة بديلة، مراحل","كل بند مستقل.",[
+["منشأة محتاجة تشتري 50,000 قطعة بسعر 52 قرشاً للقطعة. إجمالي تكلفة الشراء؟","50,000 × 0.52 = <b>26,000 ج</b> (ج). 52 قرش = 0.52 جنيه."],["متوسط المخزون 1,000 ج ومعدل الاستثمار 10%. تكلفة فرصة الاستثمار البديلة؟","1,000 × 10% = <b>100 ج</b> (ب)"],["تام 4,000 وحدة وغير تام 1,000 وحدة بإتمام 60%. إجمالي المتجانس؟","4,000 + 600 = <b>4,600 وحدة</b> (أ)"],["تكلفة التشكيل 23,000 ج والمتجانس للتشكيل 4,600 وحدة. معدل تكلفة التشكيل؟","23,000 ÷ 4,600 = <b>5 ج</b> (د)"],["تام 1,000 وحدة ومعدل تكلفة الوحدة المتجانسة 10 ج. تكلفة الإنتاج التام؟","1,000 × 10 = <b>10,000 ج</b> (ج)"]],"36–37، 92–95");
+pr(R,"الاستمرار أو التوقف عن الإنتاج","الثابتة مع الاستمرار 50,000 ج ومع التوقف 30,000 ج. مواد مباشرة 13,500، أجور مباشرة 12,000، غير مباشرة متغيرة 4,500، إيرادات المبيعات المتوقعة 51,000، وتكاليف التسويق المتغيرة 10% من المبيعات.",[
+["تكاليف التسويق المتغيرة","51,000 × 10% = <b>5,100 ج</b> (ج)"],["إجمالي التكاليف المتغيرة","13,500 + 12,000 + 4,500 + 5,100 = <b>35,100 ج</b> (أ)"],["الربح الحدي الإجمالي","51,000 − 35,100 = <b>15,900 ج</b> (د)"],["صافي الخسارة عند الاستمرار","50,000 − 15,900 = <b>34,100 ج</b> (ب)"],["صافي الخسارة عند التوقف","<b>30,000 ج</b> (أ). القرار: التوقف أفضل لأن خسارته أقل."]],"37–38");
+pr(R,"أسئلة قصيرة: تكاليف ووحدات","كل بند مستقل.",[
+["الإنتاج 8,000 وحدة والمتغيرة للوحدة 5 ج. إجمالي المتغيرة؟","8,000 × 5 = <b>40,000 ج</b> (ج)"],["المتغيرة الإجمالية 40,000 والثابتة 25,000. التكاليف الكلية؟","40,000 + 25,000 = <b>65,000 ج</b> (أ)"],["تام 1,000 وحدة وتكلفته 50,000 ج. تكلفة الوحدة التامة؟","50,000 ÷ 1,000 = <b>50 ج</b> (ب)"],["غير تام 1,000 وحدة بإتمام 50%. المتجانس؟","1,000 × 50% = <b>500 وحدة</b> (د)"],["تكلفة الخامات 46,000 ج والمتجانس للخامات 4,600. معدل تكلفة الخامات؟","46,000 ÷ 4,600 = <b>10 ج</b> (ج)"]],"34–35، 90–95");
+
+/* ===== مقالي ===== */
+es(R,"دراسة حالة: شركة أثاث تنتج غرف نوم ومكاتب ومقاعد حسب مواصفات كل عميل. حدد نظام التكاليف المناسب ووضح خصائصه وأسباب ملاءمته.","<p><b>النظام المناسب:</b> نظام تكاليف الأوامر الإنتاجية، لأنه بيتطبق في الشركات ذات الإنتاج المتقطع أو المتنوع اللي كل أمر فيها مختلف في مواصفاته حسب رغبة العميل.</p><ol><li>الإنتاج غير نمطي وغير متجانس، والتصنيع على أساس مواصفات خاصة بكل أمر، فممكن تمييز الأوامر عن بعضها.</li><li>الأقسام الإنتاجية مش بتشتغل إلا بناءً على أوامر العملاء.</li><li>التكاليف بتتحسب بحصر تكلفة كل أمر في الأقسام المختلفة (في المراحل بتتحصر لكل مرحلة).</li><li>الأمر بيعدي على عدة مراكز إنتاجية ومش شرط كلها، فكل مركز له معدل تحميل مستقل.</li></ol><p><b>الملاءمة:</b> المدير عايز تكلفة كل أمر لوحده عشان يقيم ربحيته، وده هدف النظام نفسه.</p>","66");
+es(R,"وضح أسباب حدوث انحرافات التكاليف غير المباشرة (فروق التحميل).","<p><b>الحالة الأولى: التحميل بأقل من اللازم (نقص تحميل):</b></p><ol><li>تقدير التكاليف غير المباشرة بأقل من اللازم (التهاون في التقدير).</li><li>حجم الإنتاج الفعلي أقل من المتوقع.</li><li>ظروف رفعت أسعار عوامل الإنتاج فالفعلي زاد عن التقديري.</li></ol><p><b>الحالة الثانية: التحميل بأكثر من اللازم (زيادة تحميل):</b></p><ol><li>تقدير التكاليف بأكثر من اللازم (المغالاة في التقدير).</li><li>حجم الإنتاج الفعلي أكبر من المتوقع.</li><li>ظروف خفضت أسعار عوامل الإنتاج فالتقديري زاد عن الفعلي.</li></ol>","73–74");
+es(R,"عند معالجة فروق التحميل للتكاليف غير المباشرة في نظام الأوامر يوجد ثلاث احتمالات. وضحها فيما لا يزيد عن عشر أسطر.","<ol><li><b>تساوي</b> المعدل التقديري مع الفعلي: مفيش فرق تحميل ولا تسويات.</li><li><b>نقص</b> التقديري عن الفعلي: «نقص تحميل» ولازم يتسوى.</li><li><b>زيادة</b> التقديري عن الفعلي: «زيادة تحميل» ولازم يتسوى.</li></ol><p>المعالجة حسب حالة الأمر:</p><ul><li>أمر تام بالمخازن أو غير تام تحت التشغيل: النقص يُضاف على التكلفة التقديرية والزيادة تُخصم منها.</li><li>أمر تام مباع: النقص يُخصم من صافي الربح التقديري والزيادة تُضاف له.</li><li>لو الأمر حقق خسارة تقديرية: النقص يُضاف للخسارة والزيادة تُخصم منها.</li></ul>","74–75");
+es(R,"يوجد فروض أساسية يقوم عليها تحليل التعادل. وضح العبارة.","<ol><li>ثبات نسبة المزج البيعي وثبات سعر البيع.</li><li>عدم وجود تغيرات في أسعار عوامل الإنتاج ولا في الكفاءة خلال فترة التحليل.</li><li>نقطة التعادل صورة لحظية.</li><li>ثبات التكاليف الثابتة في إجمالها في حدود المدى الملائم.</li><li>الطلب على منتجات الشركة يعادل 100% من الطاقة (الإنتاج = المبيعات).</li><li>المنشأة بتنتج وتبيع منتج نمطي واحد.</li><li>التكلفة المتغيرة للوحدة ثابتة في حدود المدى الملائم.</li><li>كل التكاليف ممكن تتقسم لثابتة ومتغيرة.</li><li>علاقة خطية للإيرادات والتكاليف في المستوى الملائم للنشاط.</li></ol>","53–54");
+es(R,"مستندات وسجلات نظام تكاليف الأوامر: وضح أهم المستندات ودورها في تجميع عناصر التكاليف وتحديد تكلفة كل أمر.","<ol><li><b>إذن صرف المواد:</b> بيان بالمواد المنصرفة للأوامر أو الأقسام، وأساس تحميل الأوامر بالمواد المباشرة. بتتجمع الأذون في ملخص مواد مباشرة (منصرف، مرتجع، محول من الأمر، محول إليه).</li><li><b>بطاقة العمل:</b> بيان بساعات العمل المباشر في تنفيذ الأوامر، ومنها ملخص الأجور المباشرة (ساعات كل عامل × معدل أجره).</li><li><b>قائمة تكاليف الأمر:</b> بتتجمع فيها كل تكاليف الأمر وهي المستند الأساسي لتكلفته: مواد + أجور + غير مباشرة تقديرية ± فرق التحميل = التكلفة الفعلية.</li></ol>","67–71");
+es(["old","ex"],"وضح فيما لا يزيد عن عشر أسطر طرق حصر عناصر التكاليف غير المباشرة في نظام الأوامر الإنتاجية. (السؤال الثالث في امتحان السنة اللي فاتت، 30 درجة)","<p>بتتحصر <b>مرتين</b>: مرة تقديري ومرة فعلي.</p><ul><li><b>الحصر التقديري:</b> غير المباشرة فيها بنود غير متجانسة ومختلفة السلوك (متغير، شبه متغير، مختلط، ثابت)، فصعب تتعامل زي المباشرة. وطبيعة الأوامر بتحتاج تقديرها مقدماً عند التعاقد عشان تسعير الأمر. بتتقدر حسب خبرة المنشأة بنسبة من الأجور المباشرة أو المواد المباشرة أو التكاليف المباشرة.</li><li><b>الحصر الفعلي:</b> في نهاية فترات دورية (كل شهر أو شهرين) ومش مع انتهاء كل أمر، لأن الأوامر بتنتهي في أوقات مختلفة.</li><li>بمقارنة المعدل التقديري بالفعلي ممكن يطلع فرق تحميل (نقص أو زيادة) ولازم يتسوى.</li></ul>","71–72");
+es(E,"اذكر الأهداف الرئيسية لمحاسبة التكاليف، والأهداف الفرعية لهدف قياس التكلفة.","<p><b>الرئيسية:</b> قياس التكلفة الفعلية، الرقابة على التكاليف، ترشيد قرارات الإدارة والمساعدة في رسم السياسات.</p><p><b>الفرعية لقياس التكلفة:</b></p><ol><li>المساهمة في تحديد سعر بيع الوحدة.</li><li>تحديد كمية الإنتاج والمبيعات اللي تحقق أفضل ربحية ممكنة.</li><li>ضبط التكاليف بمقارنة الفعلي بالمعياري.</li><li>دراسة اتجاهات التكلفة على عدة فترات.</li><li>مساعدة المحاسب المالي في قوائم نتائج الأعمال وتقييم المخزون.</li><li>أساس للتقديرات والموازنات والدخول في العطاءات.</li></ol>","6–8");
+es(E,"وضح وظائف محاسبة التكاليف.","<ol><li><b>التسجيلية:</b> الإثبات الفعلي أو التاريخي للأحداث التكاليفية من المستندات في السجلات والدفاتر.</li><li><b>التحليلية:</b> التعامل مع البيانات لاستخلاص النتائج وتفسير مغزى الأحداث التكاليفية.</li><li><b>الرقابية:</b> إخضاع سلوك عنصر التكلفة لنمط مخطط لتخفيضه للحدود الدنيا.</li><li><b>التفسيرية والإخبارية:</b> صياغة النتائج في قوائم وتقارير تناسب حاجة الإدارة وتوقيتها.</li></ol>","10–11");
+es(E,"اذكر شروط تطبيق نظام تكاليف المراحل وأنواع المراحل الإنتاجية.","<p><b>الشروط:</b></p><ol><li>إنتاج متصل ومستمر لوحدات متجانسة ومتماثلة.</li><li>كل مرحلة أو قسم بيقوم بعمليات صناعية متكررة ومتماثلة.</li><li>الإنتاج نمطي في كل خط تشغيل.</li><li>مرور الإنتاج على عدة مراحل قبل تسليمه للمخزن كمنتج تام.</li></ol><p><b>الأنواع:</b> متتابعة (منتج بيعدي على المراحل بالتتابع)، متوازية (أكتر من سلسلة مستقلة شغالة في نفس الوقت)، متداخلة (المنتج بيعدي على بعض المراحل مش كلها).</p>","87–88");
+es(E,"ما أهم المشاكل التي يواجهها نظام تكاليف المراحل عند تحديد التكلفة؟ وفرق بين التلف المسموح به وغير المسموح به.","<ul><li>معالجة إضافة المواد الخام للإنتاج في المراحل.</li><li>معالجة تكلفة التلف.</li><li>معالجة تكلفة الوحدات غير التامة أول الشهر.</li></ul><p><b>التلف المسموح به (الطبيعي):</b> في حدود معدل بيحدده الفنيون حسب طبيعة الخامة وظروف التشغيل. <b>غير المسموح به:</b> اللي يزيد عن المعدل، وده انحراف محل مساءلة ومحاسبة.</p>","96، 105");
+es(E,"فرق بين التكلفة والمصروف والخسارة.","<ul><li><b>التكلفة:</b> تضحية اقتصادية متوقعة ولازمة لتحقيق أهداف المنشأة، وبينها وبين الإيراد علاقة سببية مباشرة.</li><li><b>المصروف:</b> نفقات عامة تُخصم من الإيرادات وعلاقتها بالإيراد غير مباشرة (الإدارة العامة، التمويل، إيجار المعارض).</li><li><b>الخسارة:</b> إنفاق غير متوقع وغير ضروري لتحقيق أهداف المنشأة، فبيُستبعد من عناصر التكاليف.</li></ul>","26–28");
+es(E,"اذكر اشتراطات سلامة اتخاذ القرار، وأهم المشكلات القرارية التي تحتاج معلومات التكاليف.","<p><b>الاشتراطات:</b> تحديد المشكلة، تحديد الهدف من القرار، توفير المعلومات الملائمة.</p><p><b>المشكلات:</b></p><ol><li>طلبات الإنتاج أو البيع الخاصة وعلاقتها بالطاقة.</li><li>الصنع أو الشراء.</li><li>الاستمرار أو التوقف عن الإنتاج.</li><li>استبدال الأصول الثابتة.</li><li>الاستخدام الأمثل لعناصر الإنتاج النادرة.</li></ol>","32–33");
+es(E,"اذكر خصائص التكاليف المتغيرة وخصائص التكاليف الثابتة.","<p><b>المتغيرة:</b> المبلغ الكلي بيتغير بنفس تغير حجم الإنتاج، وتكلفة الوحدة ثابتة نسبياً في المدى الملائم، وسهل تخصيصها على الأقسام.</p><p><b>الثابتة:</b> المبلغ الكلي ثابت في المدى الملائم، نصيب الوحدة بيتناقص مع زيادة الإنتاج، بتتخصص للأقسام بطريقة تقديرية، ومسئوليتها على المستويات العليا.</p>","20–21");
+
+/* ===== امتحان السنة اللي فاتت: صح وخطأ ===== */
+tf(O,"إذا كان إنتاج المرحلة تاماً 1000 وحدة وبلغت جملة تكلفته 50000 ج يكون معدل تكلفة الوحدة 50 ج للوحدة.",1,"50,000 ÷ 1,000 = 50 ج. نفس مثال الكتاب.","90");
+tf(O,"تتم مقارنة إجمالي التكاليف الفعلية بالمعيارية لاكتشاف الانحرافات وتفسير أسبابها ثم اتخاذ إجراءات تصحيحية لتحسين الأداء.",1,"ضبط التكاليف بمقارنة الفعلي بالمعياري، ويفضل على مستوى الإجمالي، وبعدها تحليل الانحرافات والإجراءات المصححة.","8–9");
+tf(O,"تحدد معلومات التكاليف كمية الإنتاج/المبيعات المثلى التي تعظم الربحية مع مراعاة قيود الطاقة والإمكانات المتاحة.",1,"قياس التكلفة بيساعد في تحديد كمية الإنتاج والمبيعات اللي يتحقق عندها أفضل ربحية ممكنة في ظل الظروف والإمكانات المتوفرة.","8");
+tf(O,"تستخدم المراحل المتوازية عندما يوجد منتجان أو أكثر يمر كل منها على سلسلة أو مجموعة من المراحل.",1,"نص الكتاب: كل منتج بيعدي على سلسلة منفصلة ومستقلة عن المجموعات التانية.","88");
+tf(O,"تستخدم بيانات التكاليف لإعداد الموازنات التقديرية والدخول في المناقصات والعطاءات على أساس تكلفة وحدة واقعية بدل الاعتماد على تقديرات عامة.",1,"البيانات الفعلية أساس للتقديرات الخاصة بالموازنات والدخول في العطاءات.","8");
+tf(O,"تعرف محاسبة التكاليف كنظام معلومات متكامل يزود الإدارة ببيانات تساعدها على التخطيط والرقابة.",1,"نظام منهجي متكامل بينتج معلومات تساعد الإدارة في التخطيط والرقابة واتخاذ القرارات.","5");
+tf(O,"تعرف الرقابة على التكاليف على أنها مجموعة الإجراءات والأساليب التي تكفل لإدارة المشروع التحقق من أن عملية الإنفاق تسير وفقاً للحدود والأهداف والتصورات التي حددت لها سلفاً.",1,"نص تعريف الكتاب للرقابة على التكاليف.","8");
+tf(O,"تعرف الوظيفة التسجيلية على أنها تحليل بيانات التكاليف لاستخلاص النتائج وقراءة مغزى الأرقام.",0,"ده تعريف الوظيفة <b>التحليلية</b>. التسجيلية هي الإثبات التاريخي في الدفاتر.","10");
+tf(O,"عند انخفاض معدل التحميل التقديري عن معدل التحميل الفعلي يسمى فرق التحميل «نقص تحميل».",1,"الاحتمال التاني في الكتاب نصاً.","75");
+tf(O,"عند مقارنة معدل التحميل التقديري للتكاليف غير المباشرة بالمعدل الفعلي لا يمكن أن يكون هناك فرق تحميل بينهما.",0,"الكتاب: «يمكن أن يكون هناك فرق تحميل بينهما» وبيتطلب تسوية.","72");
+tf(O,"في نظام المراحل الإنتاجية لابد من قيام كل مرحلة أو قسم بعمليات صناعية متكررة ومتماثلة.",1,"الشرط التاني من شروط تطبيق نظام المراحل.","87");
+tf(O,"لا يمكن أن تكون التكاليف الصناعية غير المباشرة التقديرية المحملة على الأوامر أقل أو أكثر من التكاليف الفعلية.",0,"الكتاب: «قد تكون أقل أو أكثر من التكاليف الفعلية» وعشان كده فيه نقص وزيادة تحميل.","73");
+tf(O,"من شروط نظام المراحل الإنتاجية وجود إنتاج متصل لإتمام وحدات متجانسة ومتماثلة مع الوحدات الأخرى.",1,"الشرط الأول من شروط تطبيق النظام.","87");
+tf(O,"الوظيفة التحليلية هي تسجيل الأحداث ذات الطابع التكاليفي اعتماداً على المستندات في دفاتر مستقلة أو ملحقة.",0,"ده تعريف الوظيفة <b>التسجيلية</b>.","10");
+tf(O,"يتم تقييم مخزون المنتجات التامة وتحت التشغيل بنهاية الفترة لضمان عدالة نتيجة الأعمال.",1,"قياس التكلفة بيتضمن تقييم المخزون من المنتج النهائي وغير التام آخر الفترة، وبيساعد في إعداد قوائم نتائج الأعمال.","7–8");
+tf(O,"يتم حصر عناصر التكاليف غير المباشرة مرتين: مرة أولى بشكل تقديري ومرة ثانية بشكل فعلي.",1,"نص الكتاب.","71");
+tf(O,"يتمثل قياس التكلفة في التقديرات المسبقة دون الرجوع للتكاليف الفعلية، أي أنها لا تدخل في تحديد تكلفة الوحدة.",0,"قياس التكلفة هو تحديد التكاليف <b>بعد وقوعها فعلاً</b> وتحديد نصيب الوحدة منها.","7");
+tf(O,"يعتبر حصر وتحديد تكلفة كل مرحلة من كل عنصر تكلفة في كل فترة على حدة أحد أهم خطوات نظام الأوامر الإنتاجية.",0,"دي أول خطوة في تحقيق هدف <b>نظام المراحل</b>. نظام الأوامر بيحصر تكلفة كل أمر.","89، 66");
+tf(O,"تعتبر كيفية معالجة التلف ومعالجة تكلفة الوحدات غير التامة من المشاكل التي تواجه نظام المراحل الإنتاجية.",1,"المشاكل التلاتة: إضافة المواد الخام، التلف، الوحدات غير التامة.","96");
+tf(O,"يوفر تقرير التكاليف دعم الرقابة التشغيلية وتقييم الأداء ويوفر تغذية راجعة مستمرة للإدارة.",1,"التقارير هدفها ترشيد القرارات ومساعدة الإدارة في مراقبة الأداء ومتابعة النشاط. (الصياغة دي مش نصية في الكتاب، أقرب مرجع ص 11.)","11");
+
+/* ===== امتحان السنة اللي فاتت + نماذج الكتاب: اختياري ===== */
+mc(O,"المواد المنصرفة للأمر س من المخازن 15000 ج، منها: مرتجعة للمخازن 2000 ج، تالفة مسموح بها 500 ج، محولة للأمر ص 1500 ج، مفقودة بسبب الإهمال 1000 ج. صافي تكلفة المواد المباشرة للأمر (س):",["10,500 ج","10,000 ج","20,000 ج","40,000 ج"],0,"15,000 − 2,000 − 1,500 − 1,000 = 10,500 ج. التالف المسموح (500) بيفضل محمل على الأمر.","69–70");
+mc(O,"مواد خام مشتراة خصيصاً للأمر ص 20000 ج، ومنصرف له من المخازن 500 ج تلفت بالكامل منها 100 ج مسموح بها، ومحول له من الأمر س 1500 ج. صافي تكلفة المواد المباشرة للأمر (ص):",["20,000 ج","30,000 ج","21,600 ج","10,000 ج"],2,"20,000 + 1,500 (محولة من س) + 100 (تالف مسموح) = 21,600 ج.","69–70");
+mc(O,"للوصول إلى صافي تكلفة المواد المباشرة للأمر (ص) يضاف:",["تكلفة المواد المحولة","تكلفة مواد تالفة مسموح بها","تكلفة المرتجع","(أ + ب)"],3,"بيتضاف المحول إليه من أمر آخر والتالف المسموح به. المرتجع بيتطرح.","68–70");
+mc(O,"يتم تبويب التكاليف من حيث علاقتها بوحدة التكلفة إلى:",["تكاليف مباشرة وغير مباشرة","مواد وأجور ومصروفات","صناعية وتسويقية وإدارية","جميع ما سبق"],0,"ب ده التبويب النوعي، وج الوظيفي. علاقتها بوحدة التكلفة: مباشرة وغير مباشرة.","14–15");
+mc(O,"تمثل كل عناصر التكاليف التي تصاحب عملية تصنيع المنتج حتى لحظة وضعه في صورة قابلة للتوزيع:",["عناصر التكاليف التسويقية","عناصر التكاليف الصناعية","عناصر التكاليف الإدارية","عناصر التكاليف التمويلية"],1,"تعريف التكاليف الصناعية (تكاليف الإنتاج) في الكتاب.","12");
+mc(O,"هي مواد غير مباشرة صناعية منصرفة لصيانة آلات المصنع أو تشغيل الآلات أو مواد نظافة المصنع:",["مواد التشغيل","مواد تسويقية","مواد إدارية","جميع ما سبق"],0,"«وتسمى تلك المواد بمواد التشغيل».","16");
+mc(O,"المصروفات ........ هي المصروفات عن خدمات تستفيد بها المنشأة كوحدة وبالتالي لا تتعلق مباشرة بإنتاج معين.",["غير المباشرة","المباشرة","الإجمالية","لا شيء صحيح"],0,"تعريف المصروفات غير المباشرة.","17");
+mc(OB,"إذا بلغت طاقة التشغيل الحالية 8000 وحدة، وتكاليف الإنتاج المتغيرة للوحدة 5 ج يكون إجمالي التكاليف المتغيرة:",["40,000","70,000","50,000","30,000"],0,"8,000 × 5 = 40,000 ج.","34–35");
+mc(OB,"إذا بلغت طاقة التشغيل الحالية 8000 وحدة، وبلغ سعر البيع 10 ج للوحدة يكون إجمالي الإيرادات:",["25,000","80,000","30,000","70,000"],1,"8,000 × 10 = 80,000 ج.","34–35");
+mc(OB,"إذا بلغت طاقة التشغيل الحالية 8000 وحدة، والتكاليف المتغيرة للوحدة 5 ج والتكاليف الثابتة 25000، فإن إجمالي التكاليف يساوي:",["7,000","3,000","65,000","2,000"],2,"(8,000 × 5) + 25,000 = 65,000 ج.","34–35");
+mc(OB,"إذا كان إجمالي الإيرادات 80000 وإجمالي التكاليف المتغيرة 40000 يكون الربح الحدي:",["25,000","40,000","30,000","70,000"],1,"80,000 − 40,000 = 40,000 ج.","35");
+mc(OB,"إذا تلقت الشركة عرضاً لإنتاج 2000 وحدة جديدة إضافية بسعر 7.500 جنيهاً تكون الإيرادات:",["70,000","45,000","25,000","15,000"],3,"2,000 × 7.5 = 15,000 ج.","34–35");
+mc(OB,"إذا تلقت الشركة عرضاً لإنتاج 2000 وحدة جديدة، والتكاليف المتغيرة للوحدة 5 تكون إجمالي التكاليف المتغيرة:",["70,000","10,000","30,000","40,000"],1,"2,000 × 5 = 10,000 ج.","34–35");
+mc(OB,"إذا كانت الطاقة الإنتاجية لشركة 11000 وحدة وطاقة التشغيل الحالية 8000 وحدة تكون الطاقة غير المستغلة:",["70,000","30,000","3,000","40,000"],2,"11,000 − 8,000 = 3,000 وحدة.","34");
+mc(OB,"الطاقة الإنتاجية للشركة (س) 11000 وحدة، وطاقة التشغيل الحالية 8000 وحدة، وتلقت عرضاً لإنتاج 5000 وحدة بسعر 7 جنيه. هل توافق الشركة على هذا العرض؟",["أوافق","لا أوافق","إجراء قائمة الدخل","لا شيء مما سبق"],1,"الطاقة غير المستغلة 3,000 وحدة بس، والعرض 5,000 وحدة، يعني خارج حدود الطاقة المتاحة. شرط القبول في الكتاب إن العرض يكون في حدود الطاقة المتاحة وما يزودش الثابتة. ولو ضحت بـ 2,000 وحدة عادية: تكسب 5,000 × 2 = 10,000 وتخسر 2,000 × 5 = 10,000، فمفيش أي زيادة في الربح.","34–36");
+mc(B,"يشترط لصنع واتخاذ القرارات في أي مستوى من المستويات الإدارية بالوحدة المحاسبية ضرورة توافر:",["تحديد المشكلة","تحديد الهدف","توفير المعلومات","كل ما سبق"],3,"الاشتراطات التلاتة: تحديد المشكلة، تحديد الهدف، توفير المعلومات الملائمة.","32–33");
+mc(B,"يقصد بها تحديد وقياس تكلفة ما أنفقه المشروع في سبيل إنتاج سلعة ما أو أداء خدمة معينة:",["قياس التكلفة","رقابة التكلفة","اتخاذ القرارات","لا شيء مما سبق"],0,"تعريف هدف قياس التكلفة.","7");
+mc(B,"تكاليف المواد المباشرة 19250، العمل المباشر 4800، التكاليف الأخرى المتغيرة 50، فائدة الاستثمار 100، إهلاك الآلات 500. يبلغ إجمالي التكاليف:",["25,000","24,700","23,000","15,000"],1,"19,250 + 4,800 + 50 + 100 + 500 = 24,700 ج.","36–37");
+mc(B,"بنفس البيانات السابقة، إذا قدر صافي القيمة البيعية لمخلفات الإنتاج بمبلغ 30 ج، يبلغ صافي التكاليف:",["24,670","3,000","2,500","14,000"],0,"24,700 − 30 = 24,670 ج.","37");
+mc(B,"بنفس البيانات السابقة لإنتاج 50000 قطعة من المنتج (س) تكون تكلفة الوحدة الواحدة:",["0.4934","0.4563","0.479","0.4132"],0,"24,670 ÷ 50,000 = 0.4934 ج.","37");
+mc(B,"إذا اشترت الشركة (س) الجزء رقم 115 وتحتاج للعام المقبل 50000 قطعة، سعر شراء القطعة 0.52، تبلغ تكلفة الشراء:",["26,000","20,000","50,000","60,000"],0,"50,000 × 0.52 = 26,000 ج. الصنع (24,670) أوفر بـ 1,330 ج.","36–37");
+mc(B,"إذا قدر متوسط المخزون من الأجزاء المصنوعة بـ 1000 جنيه سنوياً ومعدل الاستثمار للمنشأة 10%، تكون فائدة المخزون:",["200","100","300","400"],1,"1,000 × 10% = 100 ج.","36–37");
+mc(B,"إذا كانت الطاقة الإنتاجية 11000 وحدة وطاقة التشغيل الحالية 9000 وحدة، تكون الطاقة غير المستغلة:",["1,500 وحدة","300 وحدة","500 وحدة","2,000 وحدة"],3,"11,000 − 9,000 = 2,000 وحدة.","34");
+mc(B,"يعرف .......... بأنه مقدار التدفق النقدي التفاضلي (أو الإضافي) أو ما يعادله في صورة سلع وخدمات.",["التكاليف التفاضلية","التكلفة المستهدفة","الإيراد الحدي","الإيراد التفاضلي"],3,"نص تعريف الإيراد التفاضلي.","30");
+mc(B,"يقصد بها كل عناصر التكاليف التي تحدث بقصد بيع المنتج ابتداء من لحظة وضعه في صورة قابلة للتوزيع:",["التسويقية","الإدارية","العمومية","لا شيء مما سبق"],0,"تعريف تكاليف التسويق: من لحظة قابلية التوزيع لحد التحويل لنقدية.","12");
+mc(B,"يشمل التبويب النوعي لعناصر التكاليف:",["المواد","الأجور","المصروفات","كل ما سبق"],3,"التبويب النوعي: مواد وأجور ومصروفات.","13–14");
+mc(B,"إذا بلغت عدد الوحدات الواردة من الصنف (أ) 1000 وحدة بسعر الوحدة 4 جنيهات تكون تكلفة الصنف (أ):",["4,000","3,420","5,000","6,000"],0,"1,000 × 4 = 4,000 ج.","—");
+
+/* ===== نماذج الكتاب: صح وخطأ ===== */
+tf(B,"تعتبر مواد التغليف والتعبئة ومواد تسيير سيارات نقل المبيعات مواد غير مباشرة إدارية.",0,"دي مواد غير مباشرة <b>تسويقية</b>. الإدارية زي مواد تسيير سيارات الإدارة ونظافة مباني الإدارة.","16");
+tf(B,"لا توجد علاقة بين التبويب النوعي والتبويب الوظيفي لعناصر التكاليف.",0,"فيه علاقة: كل وظائف المشروع (إنتاج، تسويق، إدارة وتمويل) بتستخدم عناصر التبويب النوعي (مواد، أجور، مصروفات).","14");
+tf(B,"التبويب الوظيفي هو تبويب وفقاً لطبيعة عوامل الإنتاج أو الطبيعة الذاتية لنوع عنصر التكلفة.",0,"ده تعريف التبويب <b>النوعي (الطبيعي)</b>.","13");
+tf(B,"إذا استنفدت التكلفة ولم تحقق إيراد فهي تتحول إلى مصروف.",0,"بتتحول إلى <b>خسارة</b>. المصروف مستنفد مقابل الحصول على عائد أو توقع الحصول عليه.","27–28");
+tf(B,"معيار التفرقة بين التكاليف المباشرة وغير المباشرة هو مدى تتبع التكلفة وإلصاقها بوحدة قياس التكلفة.",1,"المباشرة هي اللي يمكن تتبع انتمائها لوحدة تكلفة معينة.","14–15");
+tf(B,"التكلفة الفعلية هي قيمة السلع والخدمات المستنفدة في تحقيق أهداف المنشأة خلال فترة معينة.",1,"نص تعريف الكتاب.","25");
+tf(B,"التكلفة المباشرة هي التي تستفيد من حدوثها وحدة تكلفة بعينها دون أن تشترك معها وحدة أخرى.",1,"نص الكتاب.","15");
+tf(B,"الوظيفة التفسيرية توضح للإدارة نتائج عمل المحاسب على مستوى الوظائف التسجيلية والتحليلية والرقابية.",1,"الكتاب: بتوضح للإدارة نتائج عمل المحاسب على مستوى الوظائف السابقة جميعاً.","11");
+tf(B,"يساعد قياس التكلفة في تحديد كمية الإنتاج والمبيعات التي يتحقق عندها أعلى سعر بيع للمنتج.",0,"اللي يتحقق عندها <b>أفضل ربحية ممكنة</b>، مش أعلى سعر بيع.","8");
+tf(B,"تعرف وحدة التكلفة بأنها الوحدة التي يتم على أساسها تجميع التكاليف تمهيداً لقياس تكلفتها.",1,"نص تعريف الكتاب.","14");
+tf(B,"يهدف نظام محاسبة التكاليف إلى فهم واستيعاب وخدمة النشاط الاقتصادي في المشروعات التي تهدف إلى الربح فقط.",0,"سواء المشروعات بتهدف لتحقيق أرباح أو لأ.","5");
+tf(B,"تعتبر تكاليف الإنتاج تكاليف جردية لأنها تحمل على جميع الوحدات المنتجة.",1,"تكاليف الإنتاج تكاليف سلعية بتلتصق بالوحدات وتتخزن معاها. الكتاب بيسميها «التكاليف القابلة للتخزين»، وكلمة جردية نفسها مش واردة نصاً.","25");
+tf(B,"عادة ما يأخذ معيار الكمية في الاعتبار المسموحات للتلف فقط.",0,"الأرجح خطأ بسبب كلمة «فقط»: المعيار بيتبني على دراسة التكلفة الفعلية وتنقيتها من الإسراف مع إبقاء المسموحات الحتمية (مش التلف بس) ومع التوقعات المستقبلية. الكتاب مش ذاكر الجملة دي نصاً، فاسأل الدكتورة لو جت.","84");
+tf(B,"يمكن ضبط التكلفة من خلال مقارنة التكلفة الناتجة عن الأداء الفعلي بالتكلفة المنشودة في الأداء المخطط.",1,"ضبط التكلفة الفعلية بقياسها على التكلفة المحددة مقدماً.","8، 82");
+tf(B,"تبدأ عملية المحاسبة على التكلفة من نقطة حدوث النفقة وصولاً إلى تحديد علاقتها النهائية بمراكز التكلفة.",1,"تعريف معهد محاسبي التكاليف بلندن: من نقطة حدوث النفقة أو الالتزام بها لحد تحديد علاقتها النهائية بمراكز ووحدات التكلفة.","5");
+tf(B,"تعبر محاسبة التكاليف عن المبادئ والنظم التي تطبقها المنشأة لتخطيط ومراقبة جميع الموارد المضحى بها من قبل المنشأة.",1,"من تعريفات الكتاب: المبادئ والأساليب والنظم لتخطيط ومراقبة الموارد المضحى بها.","6");
+tf(B,"التكلفة هي تضحية اقتصادية لازمة لمزاولة النشاط.",1,"«التكلفة تمثل كل ما هو متوقع من تضحيات اقتصادية لازمة لتحقيق أهداف المنشأة».","28");
+tf(B,"التكلفة الزمنية لها القدرة على الالتصاق والتجمع لتكون جزءاً من تكلفة السلعة.",0,"دي صفة التكاليف <b>السلعية</b>. الزمنية مرتبطة بالفترة.","25–26");
+tf(B,"التكلفة الفعلية للمواد المباشرة = الإنتاج الفعلي × كمية معيارية للوحدة × السعر المعياري للوحدة.",0,"المعادلة دي بتدي التكلفة <b>المعيارية</b> للإنتاج الفعلي. الفعلية = الكمية الفعلية المستخدمة × السعر الفعلي. (المعادلة مش مكتوبة نصاً في الكتاب، أقرب مرجع جزء التكاليف المعيارية.)","82–85");
+tf(B,"إذا كان شراء الآلة الجديدة يحتاج إلى 140000 جنيه وكان معدل الاستثمار 5% فتكون فائدة رأس المال 60000.",0,"صافي المبلغ المستثمر = 140,000 − 20,000 (بيع القديمة) = 120,000، والفائدة = 120,000 × 5% = <b>6,000 ج</b>.","40");
+tf(B,"الإيراد التفاضلي هو مقدار التغير في التكلفة الذي يصاحب اختيار أحد البدائل عوضاً عن بديل آخر.",0,"ده تعريف <b>التكلفة التفاضلية</b>. الإيراد التفاضلي هو مقدار التدفق النقدي التفاضلي.","29–30");
+tf(B,"التكلفة غير المباشرة هي التي يمكن تتبع انتماؤها إلى وحدة تكلفة معينة.",0,"ده تعريف <b>المباشرة</b>. غير المباشرة بيشترك في الاستفادة منها أكتر من وحدة تكلفة.","15");
+tf(B,"المصروفات المباشرة هي تكلفة الخدمات التي تؤدى لوحدة الإنتاج أو لمركز التكلفة بصورة مباشرة.",1,"تعريف النظام المحاسبي الموحد زي ما في الكتاب.","16");
+tf(B,"تعتبر رواتب المديرين عمالة غير مباشرة تسويقية بينما العمولة ورواتب البائعين عمالة غير مباشرة إدارية.",0,"العكس: رواتب المديرين <b>إدارية</b>، والعمولة ورواتب البائعين <b>تسويقية</b>.","16");
+tf(B,"المصروفات غير المباشرة هي المصروفات عن خدمات تستفيد بها المنشأة كوحدة وبالتالي لا تتعلق مباشرة بإنتاج معين.",1,"نص تعريف الكتاب.","17");
+
+/* ===== متوقع من الكتاب ===== */
+pr(E,"فرق التحميل (مسألة الكشكول)","أجور مباشرة 40,000 ج، مواد مباشرة 60,000 ج، معدل التحميل التقديري 120% والفعلي 130% من الأجور المباشرة.",[
+["فرق معدل التحميل","130% − 120% = <b>10% نقص تحميل</b>"],["قيمة فرق التحميل","40,000 × 10% = <b>4,000 ج</b>"],["التكلفة التقديرية للأمر","التحميل التقديري = 40,000 × 120% = 48,000. التكلفة = 40,000 + 60,000 + 48,000 = <b>148,000 ج</b>"],["التكلفة الفعلية للأمر","التحميل الفعلي = 40,000 × 130% = 52,000. التكلفة = 40,000 + 60,000 + 52,000 = <b>152,000 ج</b>"],["الفرق بين التكلفتين","152,000 − 148,000 = <b>4,000 ج</b> = قيمة فرق التحميل"]],"74–75");
+pr(E,"استبدال آلة (نموذج 4 في الكتاب)","تكاليف التشغيل السنوية بالآلة القديمة 28,380 ج وبالجديدة 24,060 ج. الجديدة ثمنها 140,000 ج، القديمة تتباع بـ 20,000 ج، ومعدل الاستثمار 5%.",[
+["صافي المبلغ المستثمر في الآلة الجديدة","140,000 − 20,000 = <b>120,000 ج</b>"],["فائدة رأس المال المحسوبة","120,000 × 5% = <b>6,000 ج</b>"],["تكلفة تشغيل الآلة الجديدة بعد الفائدة","24,060 + 6,000 = <b>30,060 ج</b>"],["القرار","30,060 أكبر من 28,380، فالقرار <b>الاحتفاظ بالآلة القديمة</b>. القيمة الدفترية للقديمة تكلفة غارقة."]],"39–40");
+pr(E,"العنصر النادر (نموذج 5 في الكتاب)","المادة (ن) نادرة والمتاح منها 2,000 كجم. الوحدة من أ تحتاج نصف كجم وربحها الحدي 2 ج، من ب 2 كجم وربحها 4 ج، من ج 5 كجم وربحها 7 ج.",[
+["الربح الحدي لكل كجم في المنتج أ","2 ÷ 0.5 = <b>4 ج</b>"],["الربح الحدي لكل كجم في المنتج ب","4 ÷ 2 = <b>2 ج</b>"],["الربح الحدي لكل كجم في المنتج ج","7 ÷ 5 = <b>1.4 ج</b>"],["أفضل منتج","<b>المنتج أ</b>: 2,000 كجم تدي 4,000 وحدة وربح حدي 8,000 ج، مقابل 4,000 ج في ب و2,800 ج في ج."]],"41–42");
+pr(E,"تقرير تكاليف مرحلة (مثال الكتاب)","بدء التشغيل 5,000 وحدة: 4,000 تامة ومنقولة للمرحلة التالية، 1,000 غير تامة آخر الشهر بإتمام 60%. تكلفة الخامات 46,000 ج وتكلفة التشكيل 23,000 ج.",[
+["الإنتاج المتجانس","4,000 + (1,000 × 60%) = <b>4,600 وحدة</b>"],["معدل تكلفة الخامات والتشكيل","46,000 ÷ 4,600 = <b>10 ج</b>، و23,000 ÷ 4,600 = <b>5 ج</b>، والإجمالي 15 ج"],["تكلفة الإنتاج التام المنقول","4,000 × 15 = <b>60,000 ج</b>"],["تكلفة غير التام آخر الشهر","600 × 15 = <b>9,000 ج</b>"],["تحقيق","60,000 + 9,000 = <b>69,000 ج</b> = إجمالي تكاليف المرحلة"]],"93–95");
+pr(E,"هامش الأمان","المبيعات الفعلية 24,000 وحدة وحجم التعادل 15,000 وحدة.",[
+["معدل هامش الأمان","(24,000 − 15,000) ÷ 24,000 = 0.375 = <b>37.5%</b>"],["معنى القيمة الموجبة","الشركة بتحقق مبيعات أكبر من مبيعات التعادل."]],"48");
+tf(E,"يطلق على التكلفة الثابتة أيضاً اسم تكلفة الاحتفاظ بالطاقة.",1,"نص الكتاب، وهي مقياس لطاقة المنشأة التصنيعية والبيعية والإدارية.","20");
+tf(E,"إذا كانت الفترة الزمنية محل الدراسة ذات طول كافٍ فإن التكاليف تصبح كلها متغيرة.",1,"البعد الزمني هو اللي بيخلي فيه تكلفة ثابتة أصلاً.","20");
+tf(E,"ليس هناك بند تكلفة مباشر بطبيعته أو غير مباشر بطبيعته.",1,"بتغير وحدة التكلفة ممكن تصنيف البند يتغير من مباشر لغير مباشر والعكس.","18");
+tf(E,"زيادة التكاليف الثابتة مع بقاء العوامل الأخرى كما هي تؤدي إلى زيادة حجم التعادل.",1,"مثال الكتاب: زيادة الثابتة 2,500 ج رفعت التعادل 1,250 وحدة (2,500 ÷ 2).","45");
+tf(E,"من الخطأ الربط بين التكلفة الغارقة والتكلفة الثابتة.",1,"الغارقة ممكن تكون ثابتة أو متغيرة، المهم إنها ما تختلفش من قرار لآخر.","31");
+tf(E,"في المراحل التالية بعد الأولى تضاف لعناصر التكاليف تكلفة الوحدات المستلمة من المرحلة السابقة.",1,"بتتسمى وحدات مستلمة وتكلفتها تكلفة مستلمة.","89");
+tf(E,"تكلفة التشكيل في نظام المراحل هي تكلفة العمالة وتكلفة الآلات والخدمات التي تتولى تشكيل الخامات.",1,"اتجمعوا في عنصر واحد لأن وظيفتهم واحدة وكل وحدة بتستفيد منه بالتساوي.","89");
+tf(E,"يتم الحصر الفعلي للتكاليف غير المباشرة مع الانتهاء من تشغيل كل أمر إنتاجي.",0,"بيتم في نهاية فترات دورية (كل شهر أو شهرين) لأن كل أمر بينتهي في توقيت مختلف.","72");
+tf(E,"تكلفة خلق الطاقة هي التكاليف المتغيرة المترتبة على استخدام واستغلال الطاقة الإنتاجية والتسويقية.",0,"خلق الطاقة = ثابتة. استخدام الطاقة = متغيرة.","22");
+tf(E,"هامش الأمان هو مقياس للفرق بين حجم النشاط الفعلي وحجم التعادل معبراً عنه كنسبة مئوية من المبيعات.",1,"نص تعريف الكتاب.","48");
+
+
+const LAW={"pr": [["هامش المساهمة للوحدة = سعر البيع − التكلفة المتغيرة للوحدة", "نقطة التعادل بالكمية = التكاليف الثابتة ÷ هامش المساهمة للوحدة", "نقطة التعادل بالقيمة = نقطة التعادل بالكمية × سعر البيع", "نسبة التعادل = نقطة التعادل بالكمية ÷ الطاقة (المتاحة أو برنامج الإنتاج حسب السؤال) × 100", "صافي الربح = (الوحدات المباعة × هامش المساهمة للوحدة) − التكاليف الثابتة"], ["الإيراد التفاضلي = وحدات العرض × سعر العرض", "التكلفة التفاضلية = وحدات العرض × التكلفة المتغيرة للوحدة", "الزيادة في الربح = الإيراد التفاضلي − التكلفة التفاضلية", "صافي الربح = (الوحدات المباعة × هامش المساهمة للوحدة) − التكاليف الثابتة", "الربح بعد العرض = الربح قبل العرض + الزيادة في الربح"], ["غير المباشرة المتغيرة = مواد غير مباشرة + أجور غير مباشرة", "غير المباشرة الثابتة = استهلاك الآلات + إيجار المصنع", "معدل التحميل التقديري = إجمالي غير المباشرة التقديرية ÷ ساعات العمل المباشر التقديرية", "نصيب الأمر = ساعات الأمر × معدل التحميل التقديري", "التكلفة التقديرية للأمر = مواد مباشرة + أجور مباشرة + تحميل تقديري"], ["هامش المساهمة للوحدة = سعر البيع − التكلفة المتغيرة للوحدة", "نقطة التعادل بالكمية = التكاليف الثابتة ÷ هامش المساهمة للوحدة", "نقطة التعادل بالقيمة = نقطة التعادل بالكمية × سعر البيع", "إجمالي التكاليف المتغيرة = عدد الوحدات × التكلفة المتغيرة للوحدة", "صافي الربح = الإيرادات − التكاليف المتغيرة − التكاليف الثابتة", "صافي الربح = (الوحدات المباعة × هامش المساهمة للوحدة) − التكاليف الثابتة", "الربح الحدي الإجمالي = إيرادات المبيعات − إجمالي التكاليف المتغيرة"], ["فرق المعدل = المعدل الفعلي − المعدل التقديري", "قيمة فرق التحميل = الأجور المباشرة × فرق المعدل", "التكلفة التقديرية للأمر = مواد مباشرة + أجور مباشرة + تحميل تقديري", "التحميل الفعلي = الأجور المباشرة × المعدل الفعلي", "التكلفة الفعلية = التكلفة التقديرية + نقص التحميل (أو − زيادة التحميل)"], ["تكلفة الشراء = عدد القطع × سعر القطعة", "تكلفة الفرصة البديلة (فائدة المخزون) = متوسط المخزون × معدل الاستثمار", "الإنتاج المتجانس = التام + (غير التام × مستوى الإتمام)", "معدل تكلفة الوحدة المتجانسة = تكلفة العنصر ÷ الإنتاج المتجانس", "تكلفة الإنتاج التام = الوحدات التامة × معدل تكلفة الوحدة المتجانسة"], ["تكاليف التسويق المتغيرة = إيرادات المبيعات × النسبة", "إجمالي المتغيرة = مواد مباشرة + أجور مباشرة + غير مباشرة متغيرة + تسويق متغير", "الربح الحدي = إيرادات المبيعات − إجمالي التكاليف المتغيرة", "خسارة الاستمرار = الثابتة مع الاستمرار − الربح الحدي", "خسارة التوقف = الثابتة مع التوقف (مفيش مبيعات ولا متغيرة)"], ["إجمالي التكاليف المتغيرة = عدد الوحدات × التكلفة المتغيرة للوحدة", "إجمالي التكاليف = التكاليف المتغيرة + التكاليف الثابتة", "معدل تكلفة الوحدة = جملة تكلفة المرحلة ÷ عدد الوحدات التامة", "الإنتاج المتجانس = الوحدات الفعلية × مستوى الإتمام", "معدل تكلفة الوحدة المتجانسة = تكلفة العنصر ÷ الإنتاج المتجانس"], ["فرق المعدل = المعدل الفعلي − المعدل التقديري", "قيمة فرق التحميل = الأجور المباشرة × فرق المعدل", "التحميل التقديري = الأجور المباشرة × المعدل التقديري، والتكلفة التقديرية = مواد + أجور + تحميل تقديري", "التحميل الفعلي = الأجور المباشرة × المعدل الفعلي، والتكلفة الفعلية = مواد + أجور + تحميل فعلي", "الفرق = التكلفة الفعلية − التكلفة التقديرية = قيمة فرق التحميل"], ["صافي المبلغ المستثمر = ثمن الآلة الجديدة − القيمة البيعية للقديمة", "فائدة رأس المال = صافي المبلغ المستثمر × معدل الاستثمار", "تكلفة الآلة الجديدة = تكاليف تشغيلها + فائدة رأس المال", "القاعدة: نختار البديل الأقل تكلفة، والقيمة الدفترية للقديمة غارقة"], ["الربح الحدي لكل كجم = الربح الحدي للوحدة ÷ احتياج الوحدة من المادة النادرة", "الربح الحدي لكل كجم = الربح الحدي للوحدة ÷ احتياج الوحدة من المادة النادرة", "الربح الحدي لكل كجم = الربح الحدي للوحدة ÷ احتياج الوحدة من المادة النادرة", "القاعدة: نختار الأعلى ربحاً حدياً لكل وحدة من العنصر النادر"], ["الإنتاج المتجانس = التام + (غير التام × مستوى الإتمام)", "معدل تكلفة الوحدة المتجانسة = تكلفة العنصر ÷ الإنتاج المتجانس، وإجمالي المعدل = خامات + تشكيل", "تكلفة الإنتاج التام = الوحدات التامة × إجمالي معدل تكلفة الوحدة", "تكلفة غير التام = الوحدات المتجانسة لغير التام × المعدل", "تكلفة التام + تكلفة غير التام = إجمالي تكاليف المرحلة"], ["معدل هامش الأمان = (المبيعات الفعلية − مبيعات التعادل) ÷ المبيعات الفعلية", "القاعدة: هامش أمان موجب = مبيعات أكبر من التعادل"]], "mc": ["مواد الأمر = المنصرف + المحول إليه + التالف المسموح (لو مش ضمن التكلفة) − المرتجع − المحول منه − المفقود بالإهمال", "مواد الأمر = المنصرف + المحول إليه + التالف المسموح (لو مش ضمن التكلفة) − المرتجع − المحول منه − المفقود بالإهمال", "مواد الأمر = المنصرف + المحول إليه + التالف المسموح (لو مش ضمن التكلفة) − المرتجع − المحول منه − المفقود بالإهمال", "القاعدة: لكل تبويب أساس. الأساس هنا وحدة التكلفة ← مباشرة وغير مباشرة", "التعريف: التكاليف الصناعية = كل ما يصاحب التصنيع لحد ما المنتج يبقى قابل للتوزيع", "التعريف: المواد غير المباشرة الصناعية اسمها مواد التشغيل", "التعريف: المصروفات غير المباشرة بتخدم المنشأة كوحدة ومش مرتبطة بإنتاج معين", "إجمالي التكاليف المتغيرة = عدد الوحدات × التكلفة المتغيرة للوحدة", "إجمالي الإيرادات = عدد الوحدات × سعر البيع", "إجمالي التكاليف = (عدد الوحدات × المتغيرة للوحدة) + الثابتة", "الربح الحدي = إجمالي الإيرادات − إجمالي التكاليف المتغيرة", "الإيراد التفاضلي = وحدات العرض × سعر العرض", "التكلفة التفاضلية = وحدات العرض × التكلفة المتغيرة للوحدة", "الطاقة غير المستغلة = الطاقة الإنتاجية − طاقة التشغيل الحالية", "شرط القبول: العرض ≤ الطاقة غير المستغلة، والإيراد التفاضلي > التكلفة التفاضلية", "القاعدة: اشتراطات القرار = تحديد المشكلة + تحديد الهدف + توفير المعلومات", "التعريف: قياس التكلفة = تحديد وقياس ما أنفقه المشروع لإنتاج سلعة أو أداء خدمة", "إجمالي تكاليف الصنع = مواد مباشرة + عمل مباشر + متغيرة أخرى + فائدة المخزون + إهلاك الآلات", "صافي تكلفة الصنع = إجمالي التكاليف − القيمة البيعية للمخلفات", "تكلفة الوحدة = صافي تكلفة الصنع ÷ عدد القطع", "تكلفة الشراء = عدد القطع × سعر القطعة", "فائدة المخزون = متوسط المخزون × معدل الاستثمار", "الطاقة غير المستغلة = الطاقة الإنتاجية − طاقة التشغيل الحالية", "التعريف: الإيراد التفاضلي = مقدار التدفق النقدي التفاضلي", "التعريف: تكاليف التسويق = كل ما يحدث بقصد بيع المنتج من لحظة قابليته للتوزيع", "القاعدة: التبويب النوعي = مواد + أجور + مصروفات", "تكلفة الصنف = عدد الوحدات × سعر الوحدة"]};
+{let a=D.filter(d=>d.t==="pr"),b=D.filter(d=>d.t==="mc");a.forEach((d,i)=>d.it.forEach((it,j)=>it[2]=LAW.pr[i][j]));b.forEach((d,i)=>d.law=LAW.mc[i])}
+/* ===== الحالة ===== */
+const $=s=>document.querySelector(s),list=$("#list"),L=["أ","ب","ج","د"];
+const hash=s=>{let h=5381;for(let i=0;i<s.length;i++)h=((h<<5)+h+s.charCodeAt(i))|0;return (h>>>0).toString(36)};
+const KEY="costbank-answers-v1";let S={};try{S=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const num=s=>{s=String(s).replace(/[٠-٩]/g,c=>"٠١٢٣٤٥٦٧٨٩".indexOf(c)).replace(/[٬,%\s]/g,"").replace("٫",".");if(/^صفر/.test(s))return 0;const m=s.match(/^-?\d+(\.\d+)?/);return m?parseFloat(m[0]):NaN};
+D.forEach(d=>{d.id=hash(d.t+d.q);if(d.t==="pr")d.it=d.it.map((i,j)=>{const b=i[1].match(/<b>([^<]+)<\/b>/g)||[];const t=b.length===1?b[0].replace(/<\/?b>/g,""):"";const n=/^(صفر|[\d,.]+%?(\s|$))/.test(t)?num(t):NaN;i[1]=i[1].replace(/ \((أ|ب|ج|د)\)/g,"");return {q:i[0],x:i[1],law:i[2],id:d.id+"-"+j,n}})});
+const units=d=>d.t==="pr"?d.it.map(i=>i.id):[d.id];
+let fs="all",ft="all",onlyWrong=false,study=false;
+
+/* ===== البطاقات ===== */
+const pg=p=>p==="—"?"":`<span class="pg num">ص ${p.replace(/–/g," إلى ")}</span>`;
+const selfBtns=id=>`<div class="self">قيّم نفسك:<button class="btn y" data-act="self" data-id="${id}" data-v="1">عرفتها</button><button class="btn n" data-act="self" data-id="${id}" data-v="0">محتاجة مراجعة</button></div>`;
+const state=id=>study?{shown:1}:S[id];
+function fb(ok,txt,p,x,law){return `<div class="fb ${ok===1?"y":ok===0?"n":""}">${txt?`<span class="v">${txt}</span>`:""}${pg(p)}${law?`<p class="law">${/^(التعريف|القاعدة|شرط)/.test(law)?"":"القانون: "}${law}</p>`:""}<div class="x">${law?"<b>الحل:</b> ":""}${x}</div></div>`}
+function body(d){const st=state(d.id),done=st&&(st.ok!==undefined||study);
+ if(d.t==="tf"){const btn=v=>{let c="ch";if(done){if(v===d.a)c+=" ok";else if(st.c===v)c+=" bad"}return `<button class="${c}" data-act="pick" data-id="${d.id}" data-v="${v}" ${done?"disabled":""}>${v?"صح":"خطأ"}</button>`};
+  return `<p class="qt">${d.q}</p><div class="choices two">${btn(1)}${btn(0)}</div>`+(done?fb(study?2:st.ok,study?"":(st.ok?"إجابتك صح":"إجابتك غلط، الصح: "+(d.a?"صح":"خطأ")),d.p,d.x):"")}
+ if(d.t==="mc"){return `<p class="qt">${d.q}</p><div class="choices num">${d.o.map((o,i)=>{let c="ch";if(done){if(i===d.a)c+=" ok";else if(st.c===i)c+=" bad"}return `<button class="${c}" data-act="pick" data-id="${d.id}" data-v="${i}" ${done?"disabled":""}><span class="k">${L[i]}</span> ${o}</button>`}).join("")}</div>`+(done?fb(study?2:st.ok,study?"":(st.ok?"إجابتك صح":"إجابتك غلط، الصح: "+L[d.a]),d.p,d.x,d.law):"")}
+ if(d.t==="pr"){return `<p class="qt">${d.q} ${pg(d.p)}</p><p class="given num">${d.g}</p><ol class="items">${d.it.map(i=>{const s=state(i.id)||{};const graded=s.ok!==undefined;const shown=study||s.shown||graded;
+   let h=`<li class="${graded&&!study?(s.ok?"right":"miss"):""}">${i.q}`;
+   if(!shown)h+=`<div class="try">${isNaN(i.n)?"":`<input inputmode="decimal" id="in-${i.id}" placeholder="اكتب الناتج" aria-label="إجابتك"><button class="btn" data-act="check" data-id="${i.id}">تحقق</button>`}<button class="btn ghost" data-act="show" data-id="${i.id}">اظهر الحل</button></div>`;
+   else h+=fb(study?2:(graded?s.ok:2),study?"":(graded?(s.ok?"صح":"غلط"+(s.c!==undefined?"، كتبت "+s.c:"")):""),"—",i.x,i.law)+(!study&&!graded?selfBtns(i.id):"");
+   return h+"</li>"}).join("")}</ol>`}
+ const graded=st&&st.ok!==undefined,shown=study||(st&&st.shown)||graded;
+ return `<p class="qt">${d.q}</p>`+(shown?fb(study?2:(graded?st.ok:2),study?"":(graded?(st.ok?"عرفتها":"محتاجة مراجعة"):""),d.p,d.x)+(!study&&!graded?selfBtns(d.id):""):`<div class="try"><button class="btn ghost" data-act="show" data-id="${d.id}">اظهر الإجابة النموذجية</button></div>`)}
+function cls(d){if(study)return "";const u=units(d).map(id=>S[id]&&S[id].ok);if(u.some(v=>v===0))return "miss";if(u.every(v=>v===1))return "right";return ""}
+function card(d,i){return `<article class="card ${d.t} ${cls(d)}" data-card="${d.id}"><div class="meta"><span class="no num">${i}</span>${d.s.map(s=>`<span class="tag ${s}">${SRC[s]}</span>`).join("")}${cls(d)?`<span class="stamp ${cls(d)}">${cls(d)==="right"?"صح":"غلط"}</span>`:""}</div>${body(d)}${!study&&units(d).some(id=>S[id])?`<button class="redo" data-act="redo" data-id="${d.id}">أعد حل السؤال ده</button>`:""}</article>`}
+
+/* ===== المذاكرة: فهرس وبطاقات قوانين ===== */
+document.querySelectorAll(".lawgrid").forEach(g=>{const c=[...g.children];g.innerHTML="";for(let i=0;i<c.length;i+=2){const f=document.createElement("div");f.className="fcard";c[i].className="fn";c[i+1].className="ff num";f.append(c[i],c[i+1]);g.append(f)}});
+{const toc=$("#toc"),add=(label,el)=>{const b=document.createElement("button");b.textContent=label;b.onclick=()=>el.scrollIntoView({block:"start"});toc.append(b)};
+ document.querySelectorAll(".topic").forEach(a=>add(a.querySelector("h2").firstChild.textContent.trim(),a));add("ورقة القوانين",$("#laws"))}
+
+/* ===== الفلاتر ===== */
+function chips(host,map,get,set,count){const mk=(k,l)=>{const b=document.createElement("button");b.className="chip";b.innerHTML=l+(k==="all"?"":`<small class="num">${count(k)}</small>`);b.setAttribute("aria-pressed",get()===k);b.onclick=()=>{set(k);host.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true");pos=0;render()};host.appendChild(b)};mk("all","الكل");for(const k in map)mk(k,map[k])}
+chips($("#fsrc"),SRC,()=>fs,v=>fs=v,k=>D.filter(d=>d.s.includes(k)).length);
+chips($("#ftype"),TYP,()=>ft,v=>ft=v,k=>D.filter(d=>d.t===k).length);
+if(innerWidth>700)$("#filters").open=true;
+
+/* ===== عرض الامتحان ===== */
+let mode="one",pos=0,cur=[],retry=null;try{const u=JSON.parse(localStorage.getItem(KEY+"-ui"))||{};mode=u.mode||mode;pos=u.pos||0}catch(e){}
+const saveUI=()=>{try{localStorage.setItem(KEY+"-ui",JSON.stringify({mode,pos}))}catch(e){}};
+const graded=d=>units(d).every(id=>S[id]&&S[id].ok!==undefined);
+function rows(){const k=$("#q").value.trim();return Object.keys(TYP).flatMap(t=>D.filter(d=>d.t===t&&(fs==="all"||d.s.includes(fs))&&(ft==="all"||ft===t)&&(!retry||retry.has(d.id))&&(!onlyWrong||units(d).some(id=>S[id]&&S[id].ok===0))&&(!k||(d.q+(d.x||"")+(d.g||"")+(d.it||[]).map(i=>i.q+i.x).join(" ")+(d.o||[]).join(" ")).includes(k))))}
+function hot(){const d=cur[pos];$("#next").classList.toggle("hot",mode==="one"&&!!d&&!study&&graded(d)&&pos<cur.length-1)}
+function render(){cur=rows();const n=cur.length;$("#retryBar").hidden=!retry;if(retry)$("#retryTxt").textContent=`بتعيد حل ${retry.size} سؤال كنت غلطت فيهم`;$("#fcount").textContent=n+" سؤال";$("#empty").hidden=n>0;$("#pager").hidden=!(n&&mode==="one");list.className=mode;
+ $("#mOne").setAttribute("aria-pressed",mode==="one");$("#mList").setAttribute("aria-pressed",mode==="list");
+ if(!n){list.innerHTML="";$("#empty").textContent=onlyWrong?"مفيش أسئلة غلط هنا. جاوب شوية أسئلة الأول أو اقفل «راجع الغلط بس».":"مفيش أسئلة بالفلتر ده. جرب كلمة تانية أو شيل فلتر.";return}
+ if(mode==="one"){pos=Math.min(Math.max(pos,0),n-1);const d=cur[pos];d.no=pos+1;list.innerHTML=`<h2 class="sec">${TYP[d.t]}</h2>`+card(d,pos+1);$("#pp").textContent=`${pos+1} من ${n}`;$("#prev").disabled=pos===0;$("#next").disabled=pos===n-1;$("#pbar").style.width=(pos+1)/n*100+"%";hot()}
+ else{let h="";for(const t of Object.keys(TYP)){const r=cur.filter(d=>d.t===t);if(!r.length)continue;h+=`<h2 class="sec">${TYP[t]} <span class="num">${r.length}</span></h2>`;r.forEach((d,i)=>{d.no=i+1;h+=card(d,i+1)})}list.innerHTML=h}
+ saveUI()}
+function go(n){pos+=n;render();list.scrollIntoView({block:"start"})}
+$("#prev").onclick=()=>go(-1);$("#next").onclick=()=>go(1);
+$("#mOne").onclick=()=>{mode="one";render()};$("#mList").onclick=()=>{mode="list";render()};
+addEventListener("keydown",e=>{if($("#vq").hidden||mode!=="one"||e.target.matches("input"))return;if(e.key==="ArrowLeft"&&pos<cur.length-1)go(1);if(e.key==="ArrowRight"&&pos>0)go(-1)});
+
+/* ===== النتيجة ===== */
+const stats=ids=>({g:ids.filter(id=>S[id]&&S[id].ok===1).length,b:ids.filter(id=>S[id]&&S[id].ok===0).length,n:ids.length});
+const brow=(l,s)=>`<div class="brow"><span class="bl">${l}</span><div class="track"><i class="g" style="width:${s.g/s.n*100}%"></i><i class="b" style="width:${s.b/s.n*100}%"></i></div><span class="bn num">صح ${s.g} · غلط ${s.b} · باقي ${s.n-s.g-s.b}</span></div>`;
+function tally(){const s=stats(D.flatMap(units)),a=s.g+s.b,p=a?Math.round(s.g/a*100)+"%":"0%";
+ $("#hG").textContent=s.g;$("#hB").textContent=s.b;$("#hA").textContent=a;$("#hT").textContent=s.n;$("#hP").textContent=p;
+ $("#barG").style.width=s.g/s.n*100+"%";$("#barB").style.width=s.b/s.n*100+"%";$("#miniTxt").textContent=a+" / "+s.n;
+ $("#rP").textContent=p;$("#rTxt").textContent=a?`جاوبت ${a} من ${s.n}: صح ${s.g} وغلط ${s.b}.`:"لسه ما جاوبتش على أي سؤال. ادخل الامتحان وابدأ.";
+ $("#rType").innerHTML=Object.keys(TYP).map(t=>brow(TYP[t],stats(D.filter(d=>d.t===t).flatMap(units)))).join("");
+ $("#rSrc").innerHTML=Object.keys(SRC).map(k=>brow(SRC[k],stats(D.filter(d=>d.s.includes(k)).flatMap(units)))).join("");
+ $("#rWrong").hidden=!s.b;$("#redoWrong").hidden=!s.b}
+function redraw(id){const d=D.find(d=>d.id===id.split("-")[0]),el=list.querySelector(`[data-card="${d.id}"]`);if(el)el.outerHTML=card(d,d.no);save();tally();hot()}
+list.addEventListener("click",e=>{const b=e.target.closest("[data-act]");if(!b||study)return;const id=b.dataset.id,act=b.dataset.act,d=D.find(d=>d.id===id.split("-")[0]);
+ if(act==="redo"){units(d).forEach(u=>delete S[u])}
+ else if(act==="pick"){const v=+b.dataset.v;S[id]={c:v,ok:+(v===d.a)}}
+ else if(act==="show"){S[id]={shown:1}}
+ else if(act==="self"){S[id]={shown:1,ok:+b.dataset.v}}
+ else if(act==="check"){const inp=document.getElementById("in-"+id),v=num(inp.value),it=d.it.find(i=>i.id===id);if(isNaN(v)){inp.focus();inp.placeholder="اكتب رقم الأول";return}S[id]={c:inp.value.trim(),ok:+(Math.abs(v-it.n)<0.006)}}
+ redraw(id)});
+list.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.matches(".try input")){e.target.parentNode.querySelector('[data-act="check"]').click()}});
+$("#q").addEventListener("input",()=>{pos=0;render()});
+$("#show").onchange=e=>{study=e.target.checked;render()};
+const setWrong=v=>{onlyWrong=v;$("#wrong").setAttribute("aria-pressed",v);pos=0;render()};
+$("#wrong").onclick=()=>setWrong(!onlyWrong);$("#rWrong").onclick=()=>setWrong(true);
+function confirmBtn(b,fn){const t=b.textContent;let armed=0;b.onclick=()=>{if(!armed){armed=1;b.textContent="متأكد؟ دوس تاني";setTimeout(()=>{armed=0;b.textContent=t},3000);return}armed=0;b.textContent=t;fn()}}
+const wipe=()=>{S={};save();retry=null;pos=0;setWrong(false);tally();if(location.hash!=="#exam")location.hash="#exam"};
+confirmBtn($("#reset"),wipe);confirmBtn($("#redoAll"),wipe);
+$("#redoWrong").onclick=()=>{const w=D.filter(d=>units(d).some(id=>S[id]&&S[id].ok===0));if(!w.length)return;retry=new Set(w.map(d=>d.id));w.forEach(d=>units(d).forEach(u=>delete S[u]));save();pos=0;setWrong(false);tally();location.hash="#exam"};
+$("#retryOff").onclick=()=>{retry=null;pos=0;render()};
+$("#top").onclick=()=>scrollTo({top:0});addEventListener("scroll",()=>{$("#top").hidden=scrollY<600},{passive:true});
+function route(){const v=location.hash==="#exam"?"q":location.hash==="#result"?"r":"l";$("#vl").hidden=v!=="l";$("#vq").hidden=v!=="q";$("#vr").hidden=v!=="r";[["tl","l"],["tq","q"],["tr","r"]].forEach(([id,k])=>$("#"+id).setAttribute("aria-current",v===k?"page":"false"))}
+const settle=()=>{if($("#vl").hidden)$(".nav").scrollIntoView({block:"start",behavior:"instant"});else scrollTo({top:0,behavior:"instant"})};
+addEventListener("hashchange",()=>{route();settle()});route();render();tally();if(location.hash==="#exam"||location.hash==="#result")settle();
+</script>
+</body>
+</html>
