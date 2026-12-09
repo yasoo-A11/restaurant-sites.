@@ -573,7 +573,7 @@ function body(d){const st=state(d.id),done=st&&(st.ok!==undefined||study);
  const graded=st&&st.ok!==undefined,shown=study||(st&&st.shown)||graded;
  return `<p class="qt">${d.q}</p>`+(shown?fb(study?2:(graded?st.ok:2),study?"":(graded?(st.ok?"عرفتها":"محتاجة مراجعة"):""),d.p,d.x)+(!study&&!graded?selfBtns(d.id):""):`<div class="try"><button class="btn ghost" data-act="show" data-id="${d.id}">اظهر الإجابة النموذجية</button></div>`)}
 function cls(d){if(study)return "";const u=units(d).map(id=>S[id]&&S[id].ok);if(u.some(v=>v===0))return "miss";if(u.every(v=>v===1))return "right";return ""}
-function card(d,i){return `<article class="card ${d.t} ${cls(d)}" data-card="${d.id}"><div class="meta"><span class="no num">${i}</span>${d.s.map(s=>`<span class="tag ${s}">${SRC[s]}</span>`).join("")}${cls(d)?`<span class="stamp ${cls(d)}">${cls(d)==="right"?"صح":"غلط"}</span>`:""}</div><p class="nudge n${i%4}">${NUDGE[(i-1)%NUDGE.length]} ${["♥","💕","🌹","💗"][i%4]}</p>${body(d)}${!study&&units(d).some(id=>S[id])?`<button class="redo" data-act="redo" data-id="${d.id}">أعد حل السؤال ده</button>`:""}</article>`}
+function card(d,i){return `<article class="card ${d.t} ${cls(d)}" data-card="${d.id}"><div class="meta"><span class="no num">${i}</span>${d.s.map(s=>`<span class="tag ${s}">${SRC[s]}</span>`).join("")}${cls(d)?`<span class="stamp ${cls(d)}">${cls(d)==="right"?"صح":"غلط"}</span>`:""}</div><p class="nudge n${d.gi%4}">${nudge(d.gi)} ${["♥","💕","🌹","💗","💖","🥰"][d.gi%6]}</p>${body(d)}${!study&&units(d).some(id=>S[id])?`<button class="redo" data-act="redo" data-id="${d.id}">أعد حل السؤال ده</button>`:""}</article>`}
 
 /* ===== المذاكرة: فهرس وبطاقات قوانين ===== */
 document.querySelectorAll(".lawgrid").forEach(g=>{const c=[...g.children];g.innerHTML="";for(let i=0;i<c.length;i+=2){const f=document.createElement("div");f.className="fcard";c[i].className="fn";c[i+1].className="ff num";f.append(c[i],c[i+1]);g.append(f)}});
@@ -622,14 +622,19 @@ list.addEventListener("click",e=>{const b=e.target.closest("[data-act]");if(!b||
  else if(act==="check"){const inp=document.getElementById("in-"+id),v=num(inp.value),it=d.it.find(i=>i.id===id);if(isNaN(v)){inp.focus();inp.placeholder="اكتب رقم الأول";return}S[id]={c:inp.value.trim(),ok:+(Math.abs(v-it.n)<0.006)}}
  redraw(id);if(act!=="redo"&&S[id]&&S[id].ok!==undefined)cheer(S[id].ok===1)});
 const YES=["شطورة يا قلب يوسف","بحبك يا حبيبة","برافو يا حياتي","يا روح قلبي إنتي","أشطر واحدة في الدنيا","صح يا عمري","بحبك يا أحلى حبيبة","جدعة يا نور عيني","عاش يا قمر","يا سلام عليكي يا حبيبتي","فخور بيكي يا حياتي","دماغ عالية يا روحي","إنتي الأولى يا قلبي","بموت فيكي يا شطورة","تسلم دماغك يا عسل","حبيبة قلب يوسف الشاطرة","كده يا دنيتي كلها","إجابة زي القمر زيك","يا أحلى دكتورة تكاليف","قلبي معاكي يا حبيبتي","ملكة المحاسبة يا روحي","بحبك قد الدنيا","صح الصح يا كل حياتي","يوسف بيحبك وفخور بيكي"];
-const NOPE=["ولا يهمك يا حياتي، جربي تاني","معلش يا قلبي، هتيجي المرة الجاية","بحبك حتى وإنتي غلطانة","ولا يهمك يا روحي، اقري الشرح","عادي يا حبيبتي، كلنا بنغلط","قربتي يا قمر، كمّلي","ما تزعليش يا عمري، إنتي شاطرة","يوسف واثق فيكي يا حبيبة"];
-const NUDGE=["يلا يا حبيبة قلبي","ركزي يا حياتي","السؤال ده سهل عليكي يا قمر","وريني شطارتك يا روحي","على مهلك يا عمري","إنتي قدها يا حبيبتي","يلا يا أشطر واحدة","بحبك، جاوبي بقى","فكري براحتك يا نور عيني","ده بتاعك يا دكتورة","يلا يا عسل","قلبي معاكي يا دنيتي"];
+const PET=["قلبي","حياتي","روحي","عمري","حبيبتي","قمر","نور عيني","عسل","دنيتي","قلب يوسف","روح قلبي","أحلى حبيبة","حبيبة قلبي","كل حياتي","ست البنات","أميرتي"];
+const mix=(pats)=>pats.flatMap(p=>PET.map(n=>p.replace("N",n)));
+YES.push(...mix(["شطورة يا N","برافو يا N","بحبك يا N","صح يا N","عاش يا N","فخور بيكي يا N","تسلم دماغك يا N","جدعة يا N","يا سلام عليكي يا N","بموت فيكي يا N"]).filter(m=>!YES.includes(m)));
+const NOPE=mix(["ركزي يا N، عيدي تاني","ولا يهمك يا N، جربي تاني","معلش يا N، عيديها تاني","على مهلك يا N، ركزي وعيدي","قربتي يا N، حاولي تاني","ما تزعليش يا N، عيدي تاني","بحبك يا N، بس ركزي شوية","اقري الشرح يا N وعيدي تاني"]);
+const OPEN=["يلا يا N","ركزي يا N","وريني شطارتك يا N","على مهلك يا N","إنتي قدها يا N","السؤال ده سهل عليكي يا N","فكري براحتك يا N","بحبك يا N، جاوبي بقى","ده بتاعك يا N","قلبي معاكي يا N","واثق فيكي يا N","خدي نفس وجاوبي يا N"];
+const nudge=g=>OPEN[g%OPEN.length].replace("N",PET[(Math.floor(g/OPEN.length)+g)%PET.length]);
+D.forEach((d,i)=>d.gi=i);
 const SETS=[["♥"],["💖","💕"],["🌹","♥"],["💗","✨"],["💘","💞"],["🥰","♥","💓"]];
 const bag=a=>{let q=[];return()=>{if(!q.length)q=a.map((_,i)=>i).sort(()=>Math.random()-.5);return q.pop()}};
-const nextYes=bag(YES),nextNo=bag(NOPE);let cheerN=0;
+const nextYes=bag(YES),nextNo=bag(NOPE);let cheerN=0,firstYes=1,firstNo=1;
 function cheer(ok=true){document.querySelectorAll(".cheer").forEach(e=>e.remove());const c=document.createElement("div"),v=cheerN++%6;c.className="cheer "+(ok?"v"+v:"soft");c.setAttribute("aria-live","polite");
  const set=ok?SETS[v]:["🤍","🌷"],fx=ok?["fly","rain","burst"][cheerN%3]:"fly",n=ok?46:10;
- let s=`<div class="msg">${ok?YES[nextYes()]:NOPE[nextNo()]} ${set[0]}</div>`;
+ let s=`<div class="msg">${ok?(firstYes?(firstYes=0,YES[0]):YES[nextYes()]):(firstNo?(firstNo=0,NOPE[0]):NOPE[nextNo()])} ${set[0]}</div>`;
  if(!matchMedia("(prefers-reduced-motion:reduce)").matches)for(let i=0;i<n;i++){const a=Math.random()*6.283,r=30+Math.random()*55;
   s+=`<span class="h ${fx}" aria-hidden="true" style="left:${fx==="burst"?50:Math.random()*96}%;font-size:${16+Math.random()*34}px;--d:${1.5+Math.random()*1.6}s;--w:${Math.random()*.7}s;--r:${Math.random()*70-35}deg;--x:${Math.cos(a)*r}vw;--y:${Math.sin(a)*r}vh">${set[i%set.length]}</span>`}
  c.innerHTML=s;document.body.append(c);setTimeout(()=>c.remove(),3600)}
