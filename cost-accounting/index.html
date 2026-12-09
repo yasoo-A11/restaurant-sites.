@@ -59,6 +59,9 @@ button,input{font:inherit;color:inherit}
 <style>
 .nav{position:sticky;top:0;z-index:8;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0}
 .nav .wrap{display:flex;align-items:center;gap:12px}
+.gift{margin:6px 0 0;flex:1;text-align:center;font-size:.86rem;font-weight:600;color:var(--bad);background:var(--bad-soft);border-radius:999px;padding:0 12px}
+.gift b{font-family:var(--display);font-weight:400;font-size:1.05rem}
+.gift.now{background:var(--bad);color:var(--surface)}
 .seg{display:inline-flex;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:3px;gap:2px}
 .seg a,.seg button{border:0;background:transparent;border-radius:9px;padding:4px 16px;text-decoration:none;color:var(--muted);font-weight:600;cursor:pointer;font-size:.95rem;white-space:nowrap}
 .seg [aria-current="page"],.seg [aria-pressed="true"]{background:var(--accent);color:var(--surface)}
@@ -71,7 +74,7 @@ button,input{font:inherit;color:inherit}
 <nav class="nav" aria-label="شاشات الصفحة"><div class="wrap">
 <div class="seg"><a href="#study" id="tl">المذاكرة</a><a href="#exam" id="tq">الامتحان</a><a href="#result" id="tr">النتيجة</a></div>
 <div class="mini"><div class="track" role="img" aria-label="تقدمك"><i class="g" id="barG"></i><i class="b" id="barB"></i></div><span class="num" id="miniTxt">0%</span></div>
-</div></nav>
+</div><div class="wrap"><p class="gift" id="gift" role="timer">🎁 مفاجأة من يوسف بعد <b class="num" id="giftT">10:00</b></p></div></nav>
 
 <style>
 main{padding:0 0 30px}
@@ -83,7 +86,7 @@ main{padding:0 0 30px}
 .letter p{margin:2px 0 0}
 .lovebox{margin:12px 0 0;padding:10px 16px;border-radius:12px;background:var(--bad-soft);color:var(--bad);font-family:var(--display);font-size:1.25rem;line-height:1.6}
 .info{display:flex;flex-direction:column;gap:14px;margin-top:10px}
-.topic,section.laws,.res{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;scroll-margin-top:64px}
+.topic,section.laws,.res{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;scroll-margin-top:100px}
 .topic h2,section.laws h2,.res h2{font-size:1.45rem;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;margin-bottom:8px}
 .topic h3,section.laws h3,.res h3{font-size:.98rem;color:var(--accent);margin:14px 0 4px;font-weight:700}
 .topic p{margin:4px 0}.topic ul,.topic ol{margin:4px 0;padding-inline-start:22px}.topic li{margin-bottom:2px}
@@ -273,7 +276,7 @@ section.laws{margin-top:14px}
 .nudge{margin:0 0 6px;font-family:var(--display);font-size:1.1rem;line-height:1.4}
 .nudge.n0{color:var(--bad)}.nudge.n1{color:#c2185b}.nudge.n2{color:var(--accent)}.nudge.n3{color:var(--page)}
 @keyframes fly{to{transform:translateY(-115vh) rotate(var(--r));opacity:0}}
-#list{scroll-margin-top:64px;min-height:120px}
+#list{scroll-margin-top:100px;min-height:120px}
 h2.sec{font-size:1.35rem;margin:20px 0 8px;display:flex;align-items:baseline;gap:8px}
 h2.sec::after{content:"";flex:1;height:2px;background:var(--line);align-self:center}
 h2.sec span{font-family:var(--body);font-size:.85rem;color:var(--muted)}
@@ -674,7 +677,8 @@ const TEN=[["🍓","الهوهوز بالفراولة","يا مساء الهوه
  const show=()=>{document.querySelectorAll(".note10").forEach(e=>e.remove());const m=TEN[mem.i%TEN.length],n=document.createElement("div");n.className="note10";n.setAttribute("role","status");
   n.innerHTML=`<button aria-label="اقفلي الرسالة">×</button><b>${m[0]} من يوسف ليكي</b><p>${m[2]} <span aria-hidden="true">♥</span></p>`;n.querySelector("button").onclick=()=>n.remove();document.body.append(n);setTimeout(()=>n.remove(),25000);
   mem={t:Date.now(),i:mem.i+1};put(mem)};
- setInterval(()=>{if(!document.hidden&&Date.now()-mem.t>=600000)show()},20000);window.showTen=show}
+ const gt=$("#giftT"),gf=$("#gift");const tick=()=>{const left=600000-(Date.now()-mem.t);if(left<=0){if(document.hidden)return;show();gf.classList.add("now");gf.firstChild.textContent="🎁 المفاجأة وصلت يا قلبي ";gt.textContent="♥";setTimeout(()=>{gf.classList.remove("now");gf.firstChild.textContent="🎁 مفاجأة من يوسف بعد "},25000);return}
+  if(gf.classList.contains("now"))return;const s=Math.ceil(left/1000);gt.textContent=String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")};tick();setInterval(tick,1000);window.showTen=show}
 function route(){const v=location.hash==="#exam"?"q":location.hash==="#result"?"r":"l";$("#vl").hidden=v!=="l";$("#vq").hidden=v!=="q";$("#vr").hidden=v!=="r";[["tl","l"],["tq","q"],["tr","r"]].forEach(([id,k])=>$("#"+id).setAttribute("aria-current",v===k?"page":"false"))}
 const settle=()=>{if($("#vl").hidden)$(".nav").scrollIntoView({block:"start",behavior:"instant"});else scrollTo({top:0,behavior:"instant"})};
 const greet=()=>{const v=location.hash;if(v==="#exam")cheer(true,"بالتوفيق يا حياتي، أنا واثق فيكي");else if(v==="#result")cheer(true,$("#rLove").textContent.replace(" ♥",""));else cheer(true,"ذاكري براحتك يا قلبي، أنا جنبك")};
