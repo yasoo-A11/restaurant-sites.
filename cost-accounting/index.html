@@ -50,10 +50,10 @@ button,input{font:inherit;color:inherit}
 <header class="hero"><div class="wrap hgrid">
 <div><p class="dedi">لعيون حبيبتي حبيبة <span aria-hidden="true">♥</span></p><p class="eyebrow">سنة تانية تجارة · معهد الألسن · 2025–2026</p>
 <h1>بنك أسئلة محاسبة التكاليف</h1>
-<p class="lead">ذاكر المعلومات والقوانين، ادخل الامتحان، وشوف رصيدك. كل إجابة معاها القانون والحل ورقم الصفحة في الكتاب.</p></div>
+<p class="lead">ذاكري المعلومات والقوانين، ادخلي الامتحان، وشوفي رصيدك يا حبيبتي. كل إجابة معاها القانون والحل ورقم الصفحة في الكتاب.</p></div>
 <div class="tacc" role="img" aria-label="حساب نتيجتك"><div class="tt">حـ/ نتيجتك في الامتحان</div>
 <div class="tb"><div class="cg"><span>صح</span><b class="num" id="hG">0</b></div><div class="cb"><span>غلط</span><b class="num" id="hB">0</b></div></div>
-<div class="bal num">جاوبت <b id="hA">0</b> من <b id="hT">0</b> · الرصيد <b id="hP">0%</b></div></div>
+<div class="bal num">جاوبتي <b id="hA">0</b> من <b id="hT">0</b> · الرصيد <b id="hP">0%</b></div></div>
 </div></header>
 
 <style>
@@ -78,6 +78,10 @@ main{padding:0 0 30px}
 .toc{display:flex;gap:6px;overflow-x:auto;padding:14px 0 4px;scrollbar-width:thin}
 .toc button{flex:none;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:2px 14px;font-size:.86rem;cursor:pointer}
 .toc button:hover{border-color:var(--accent);color:var(--accent)}
+.letter{background:var(--surface);border:2px dashed var(--bad);border-radius:14px;padding:12px 18px;margin-top:10px;transform:rotate(-.6deg)}
+.letter b{font-family:var(--display);font-weight:400;font-size:1.3rem;color:var(--bad)}
+.letter p{margin:2px 0 0}
+.lovebox{margin:12px 0 0;padding:10px 16px;border-radius:12px;background:var(--bad-soft);color:var(--bad);font-family:var(--display);font-size:1.25rem;line-height:1.6}
 .info{display:flex;flex-direction:column;gap:14px;margin-top:10px}
 .topic,section.laws,.res{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;scroll-margin-top:64px}
 .topic h2,section.laws h2,.res h2{font-size:1.45rem;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;margin-bottom:8px}
@@ -101,6 +105,7 @@ section.laws{margin-top:14px}
 <main><div class="wrap">
 <div id="vl">
 <div class="toc" id="toc" aria-label="محتويات المذاكرة"></div>
+<div class="letter"><b>رسالة من يوسف</b><p>حبيبتي حبيبة، عملتلك الموقع ده عشان مذاكرتك تبقى أسهل وتعبك يقل. ذاكري براحتك، وأنا جنبك في كل سؤال وكل صفحة. بحبك <span aria-hidden="true">♥</span></p></div>
 <div class="info">
 <article class="topic"><h2>١. محاسبة التكاليف: التعريف والأهداف والوظائف <span class="pg">ص 5 إلى 11</span></h2>
 <p><b>التعريف:</b> نظام منهجي متكامل بينتج المعلومات اللازمة لمساعدة الإدارة في التخطيط والرقابة ورسم السياسات واتخاذ القرارات، سواء المشروع بيهدف للربح أو لأ.</p>
@@ -158,7 +163,7 @@ section.laws{margin-top:14px}
 </div>
 <section class="laws" id="laws">
 <h2>ورقة القوانين</h2>
-<p class="note">احفظها، كل مسألة في الامتحان بتتحل بواحد منها.</p>
+<p class="note">احفظيها يا نور عيني، كل مسألة في الامتحان بتتحل بواحد منها، وأنا واثق فيكي.</p>
 
 <h3>تحليل التعادل (التكلفة، الحجم، الربح) <span class="pg">ص 43 إلى 54</span></h3>
 <div class="lawgrid">
@@ -211,7 +216,7 @@ section.laws{margin-top:14px}
 <div>تحقيق</div><div>تكلفة التام + تكلفة غير التام = إجمالي تكاليف المرحلة</div>
 </div>
 </section>
-<a class="go" href="#exam">خلصت مذاكرة؟ ادخل الامتحان</a>
+<a class="go" href="#exam">خلصتي مذاكرة يا قلبي؟ ادخلي الامتحان</a>
 </div>
 
 <style>
@@ -240,7 +245,7 @@ section.laws{margin-top:14px}
 .redo{margin-top:12px;border:0;background:transparent;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.86rem;padding:0}
 .redo:hover{color:var(--accent)}
 .cheer{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden}
-.cheer .msg{position:absolute;top:32%;left:50%;background:var(--surface);color:var(--bad);font-family:var(--display);font-size:clamp(1.6rem,7vw,2.6rem);line-height:1.5;padding:4px 26px;border-radius:12px;border:3px double currentColor;box-shadow:6px 6px 0 rgba(0,0,0,.2);white-space:nowrap;transform:translate(-50%,-50%) rotate(-3deg);animation:pop 2.2s ease forwards}
+.cheer .msg{position:absolute;top:32%;left:50%;background:var(--surface);color:var(--bad);font-family:var(--display);font-size:clamp(1.6rem,7vw,2.6rem);line-height:1.5;padding:4px 26px;border-radius:12px;border:3px double currentColor;box-shadow:6px 6px 0 rgba(0,0,0,.2);width:max-content;max-width:88vw;text-align:center;transform:translate(-50%,-50%) rotate(-3deg);animation:pop 2.2s ease forwards}
 @keyframes pop{0%{opacity:0;transform:translate(-50%,-50%) rotate(-3deg) scale(.4)}12%{opacity:1;transform:translate(-50%,-50%) rotate(-3deg) scale(1.12)}22%{transform:translate(-50%,-50%) rotate(-3deg) scale(1)}80%{opacity:1;transform:translate(-50%,-50%) rotate(-3deg) scale(1)}100%{opacity:0;transform:translate(-50%,-90%) rotate(-3deg) scale(1)}}
 .cheer .h{position:absolute;color:var(--bad);opacity:0}
 .cheer .h.fly{bottom:-50px;opacity:1;animation:fly var(--d) ease-in var(--w) forwards}
@@ -312,16 +317,16 @@ h2.sec span{font-family:var(--body);font-size:.85rem;color:var(--muted)}
 <div id="vq" hidden>
 <div class="tools">
 <div class="seg" role="group" aria-label="طريقة العرض"><button id="mOne" aria-pressed="true">سؤال سؤال</button><button id="mList" aria-pressed="false">قائمة</button></div>
-<button class="sbtn" id="wrong" aria-pressed="false">راجع الغلط بس</button>
-<button class="sbtn" id="redoAll">أعد الامتحان</button>
-<label class="sw" for="show"><input type="checkbox" id="show">اظهر كل الإجابات</label>
+<button class="sbtn" id="wrong" aria-pressed="false">راجعي الغلط بس</button>
+<button class="sbtn" id="redoAll">أعيدي الامتحان</button>
+<label class="sw" for="show"><input type="checkbox" id="show">اظهري كل الإجابات</label>
 </div>
 <details class="filters" id="filters"><summary>بحث وفلاتر<span class="num" id="fcount"></span></summary><div class="fin">
-<input id="q" type="search" placeholder="ابحث بكلمة: تعادل، تحميل، متجانس، 4600 ..." aria-label="بحث في الأسئلة">
+<input id="q" type="search" placeholder="ابحثي بكلمة: تعادل، تحميل، متجانس، 4600 ..." aria-label="بحث في الأسئلة">
 <div class="row" id="fsrc"><span class="lbl">المصدر</span></div>
 <div class="row" id="ftype"><span class="lbl">النوع</span></div>
 </div></details>
-<div class="retry" id="retryBar" hidden><span id="retryTxt"></span><button class="sbtn" id="retryOff">ارجع لكل الأسئلة</button></div>
+<div class="retry" id="retryBar" hidden><span id="retryTxt"></span><button class="sbtn" id="retryOff">ارجعي لكل الأسئلة</button></div>
 <div id="list"></div>
 <p id="empty" hidden></p>
 <div class="pager" id="pager"><button class="btn ghost" id="prev">السابق</button><div class="pmid"><span class="num" id="pp"></span><div class="ptrack"><i id="pbar"></i></div></div><button class="btn" id="next">التالي</button></div>
@@ -341,13 +346,14 @@ footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padd
 <div id="vr" hidden><section class="res">
 <h2>كشف حساب نتيجتك</h2>
 <div class="big"><b class="num" id="rP">0%</b><span id="rTxt"></span></div>
+<p class="lovebox" id="rLove"></p>
 <h3>حسب نوع السؤال</h3><div id="rType"></div>
 <h3>حسب المصدر</h3><div id="rSrc"></div>
-<div class="row"><a class="btn" href="#exam" id="rWrong">راجع الأسئلة الغلط</a><a class="btn ghost" href="#exam">كمّل الامتحان</a><button class="btn ghost" id="redoWrong">أعد حل الأسئلة الغلط</button><button class="sbtn" id="reset">أعد الامتحان كله</button></div>
+<div class="row"><a class="btn" href="#exam" id="rWrong">راجعي الأسئلة الغلط</a><a class="btn ghost" href="#exam">كمّلي الامتحان</a><button class="btn ghost" id="redoWrong">أعيدي حل الأسئلة الغلط</button><button class="sbtn" id="reset">أعيدي الامتحان كله</button></div>
 </section></div>
 </div></main>
 <button id="top" aria-label="ارجع لأول الصفحة" title="ارجع لفوق" hidden>↑</button>
-<footer><div class="wrap">أرقام الصفحات من نسخة الكتاب PDF (2025–2026)، ورقم الصفحة المطبوع هو نفسه رقم صفحة الملف. أسئلة امتحان السنة اللي فاتت مقروءة من صور، فممكن يكون فيه اختلاف بسيط في صياغة كلمة.</div></footer>
+<footer><div class="wrap"><p style="margin:0 0 6px;font-family:var(--display);font-size:1.2rem;color:var(--bad)">معمول بكل حب من يوسف لحبيبة <span aria-hidden="true">♥</span></p>أرقام الصفحات من نسخة الكتاب PDF (2025–2026)، ورقم الصفحة المطبوع هو نفسه رقم صفحة الملف. أسئلة امتحان السنة اللي فاتت مقروءة من صور، فممكن يكون فيه اختلاف بسيط في صياغة كلمة.</div></footer>
 <script>
 const SRC={rev:"مراجعة الدكتورة",old:"امتحان السنة اللي فاتت",bk:"نماذج آخر الكتاب",ex:"متوقع من الكتاب"};
 const TYP={tf:"صح وخطأ",mc:"اختيار من متعدد",pr:"مسائل",es:"مقالي"};
@@ -558,7 +564,7 @@ let fs="all",ft="all",onlyWrong=false,study=false;
 
 /* ===== البطاقات ===== */
 const pg=p=>p==="—"?"":`<span class="pg num">ص ${p.replace(/–/g," إلى ")}</span>`;
-const selfBtns=id=>`<div class="self">قيّم نفسك:<button class="btn y" data-act="self" data-id="${id}" data-v="1">عرفتها</button><button class="btn n" data-act="self" data-id="${id}" data-v="0">محتاجة مراجعة</button></div>`;
+const selfBtns=id=>`<div class="self">قيّمي نفسك:<button class="btn y" data-act="self" data-id="${id}" data-v="1">عرفتها</button><button class="btn n" data-act="self" data-id="${id}" data-v="0">محتاجة مراجعة</button></div>`;
 const state=id=>study?{shown:1}:S[id];
 function fb(ok,txt,p,x,law){return `<div class="fb ${ok===1?"y":ok===0?"n":""}">${txt?`<span class="v">${txt}</span>`:""}${pg(p)}${law?`<p class="law">${/^(التعريف|القاعدة|شرط)/.test(law)?"":"القانون: "}${law}</p>`:""}<div class="x">${law?"<b>الحل:</b> ":""}${x}</div></div>`}
 function body(d){const st=state(d.id),done=st&&(st.ok!==undefined||study);
@@ -567,18 +573,19 @@ function body(d){const st=state(d.id),done=st&&(st.ok!==undefined||study);
  if(d.t==="mc"){return `<p class="qt">${d.q}</p><div class="choices num">${d.o.map((o,i)=>{let c="ch";if(done){if(i===d.a)c+=" ok";else if(st.c===i)c+=" bad"}return `<button class="${c}" data-act="pick" data-id="${d.id}" data-v="${i}" ${done?"disabled":""}><span class="k">${L[i]}</span> ${o}</button>`}).join("")}</div>`+(done?fb(study?2:st.ok,study?"":(st.ok?"إجابتك صح":"إجابتك غلط، الصح: "+L[d.a]),d.p,d.x,d.law):"")}
  if(d.t==="pr"){return `<p class="qt">${d.q} ${pg(d.p)}</p><p class="given num">${d.g}</p><ol class="items">${d.it.map(i=>{const s=state(i.id)||{};const graded=s.ok!==undefined;const shown=study||s.shown||graded;
    let h=`<li class="${graded&&!study?(s.ok?"right":"miss"):""}">${i.q}`;
-   if(!shown)h+=`<div class="try">${isNaN(i.n)?"":`<input inputmode="decimal" id="in-${i.id}" placeholder="اكتب الناتج" aria-label="إجابتك"><button class="btn" data-act="check" data-id="${i.id}">تحقق</button>`}<button class="btn ghost" data-act="show" data-id="${i.id}">اظهر الحل</button></div>`;
+   if(!shown)h+=`<div class="try">${isNaN(i.n)?"":`<input inputmode="decimal" id="in-${i.id}" placeholder="اكتبي الناتج" aria-label="إجابتك"><button class="btn" data-act="check" data-id="${i.id}">تحقق</button>`}<button class="btn ghost" data-act="show" data-id="${i.id}">اظهري الحل</button></div>`;
    else h+=fb(study?2:(graded?s.ok:2),study?"":(graded?(s.ok?"صح":"غلط"+(s.c!==undefined?"، كتبت "+s.c:"")):""),"—",i.x,i.law)+(!study&&!graded?selfBtns(i.id):"");
    return h+"</li>"}).join("")}</ol>`}
  const graded=st&&st.ok!==undefined,shown=study||(st&&st.shown)||graded;
- return `<p class="qt">${d.q}</p>`+(shown?fb(study?2:(graded?st.ok:2),study?"":(graded?(st.ok?"عرفتها":"محتاجة مراجعة"):""),d.p,d.x)+(!study&&!graded?selfBtns(d.id):""):`<div class="try"><button class="btn ghost" data-act="show" data-id="${d.id}">اظهر الإجابة النموذجية</button></div>`)}
+ return `<p class="qt">${d.q}</p>`+(shown?fb(study?2:(graded?st.ok:2),study?"":(graded?(st.ok?"عرفتها":"محتاجة مراجعة"):""),d.p,d.x)+(!study&&!graded?selfBtns(d.id):""):`<div class="try"><button class="btn ghost" data-act="show" data-id="${d.id}">اظهري الإجابة النموذجية</button></div>`)}
 function cls(d){if(study)return "";const u=units(d).map(id=>S[id]&&S[id].ok);if(u.some(v=>v===0))return "miss";if(u.every(v=>v===1))return "right";return ""}
-function card(d,i){return `<article class="card ${d.t} ${cls(d)}" data-card="${d.id}"><div class="meta"><span class="no num">${i}</span>${d.s.map(s=>`<span class="tag ${s}">${SRC[s]}</span>`).join("")}${cls(d)?`<span class="stamp ${cls(d)}">${cls(d)==="right"?"صح":"غلط"}</span>`:""}</div><p class="nudge n${d.gi%4}">${nudge(d.gi)} ${["♥","💕","🌹","💗","💖","🥰"][d.gi%6]}</p>${body(d)}${!study&&units(d).some(id=>S[id])?`<button class="redo" data-act="redo" data-id="${d.id}">أعد حل السؤال ده</button>`:""}</article>`}
+function card(d,i){return `<article class="card ${d.t} ${cls(d)}" data-card="${d.id}"><div class="meta"><span class="no num">${i}</span>${d.s.map(s=>`<span class="tag ${s}">${SRC[s]}</span>`).join("")}${cls(d)?`<span class="stamp ${cls(d)}">${cls(d)==="right"?"صح":"غلط"}</span>`:""}</div><p class="nudge n${d.gi%4}">${nudge(d.gi)} ${["♥","💕","🌹","💗","💖","🥰"][d.gi%6]}</p>${body(d)}${!study&&units(d).some(id=>S[id])?`<button class="redo" data-act="redo" data-id="${d.id}">أعيدي حل السؤال ده</button>`:""}</article>`}
 
 /* ===== المذاكرة: فهرس وبطاقات قوانين ===== */
 document.querySelectorAll(".lawgrid").forEach(g=>{const c=[...g.children];g.innerHTML="";for(let i=0;i<c.length;i+=2){const f=document.createElement("div");f.className="fcard";c[i].className="fn";c[i+1].className="ff num";f.append(c[i],c[i+1]);g.append(f)}});
 {const toc=$("#toc"),add=(label,el)=>{const b=document.createElement("button");b.textContent=label;b.onclick=()=>el.scrollIntoView({block:"start"});toc.append(b)};
  document.querySelectorAll(".topic").forEach(a=>add(a.querySelector("h2").firstChild.textContent.trim(),a));add("ورقة القوانين",$("#laws"))}
+["أول حتة سهلة يا حبيبتي، اقريها براحتك","دي بتيجي كتير في الامتحان يا قمر، ركزي فيها","خدي نفس يا روحي، دي أهم حتة للقرارات","التعادل ده لعبتك يا عمري","الأوامر سهلة عليكي يا حياتي","آخر حتة يا قلبي، قربتي تخلصي"].forEach((t,i)=>{const a=document.querySelectorAll(".topic")[i];if(!a)return;const p=document.createElement("p");p.className="nudge n"+i%4;p.textContent=t+" "+["♥","💕","🌹","💗","💖","🥰"][i];a.querySelector("h2").after(p)});
 
 /* ===== الفلاتر ===== */
 function chips(host,map,get,set,count){const mk=(k,l)=>{const b=document.createElement("button");b.className="chip";b.innerHTML=l+(k==="all"?"":`<small class="num">${count(k)}</small>`);b.setAttribute("aria-pressed",get()===k);b.onclick=()=>{set(k);host.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true");pos=0;render()};host.appendChild(b)};mk("all","الكل");for(const k in map)mk(k,map[k])}
@@ -592,9 +599,9 @@ const saveUI=()=>{try{localStorage.setItem(KEY+"-ui",JSON.stringify({mode,pos}))
 const graded=d=>units(d).every(id=>S[id]&&S[id].ok!==undefined);
 function rows(){const k=$("#q").value.trim();return Object.keys(TYP).flatMap(t=>D.filter(d=>d.t===t&&(fs==="all"||d.s.includes(fs))&&(ft==="all"||ft===t)&&(!retry||retry.has(d.id))&&(!onlyWrong||units(d).some(id=>S[id]&&S[id].ok===0))&&(!k||(d.q+(d.x||"")+(d.g||"")+(d.it||[]).map(i=>i.q+i.x).join(" ")+(d.o||[]).join(" ")).includes(k))))}
 function hot(){const d=cur[pos];$("#next").classList.toggle("hot",mode==="one"&&!!d&&!study&&graded(d)&&pos<cur.length-1)}
-function render(){cur=rows();const n=cur.length;$("#retryBar").hidden=!retry;if(retry)$("#retryTxt").textContent=`بتعيد حل ${retry.size} سؤال كنت غلطت فيهم`;$("#fcount").textContent=n+" سؤال";$("#empty").hidden=n>0;$("#pager").hidden=!(n&&mode==="one");list.className=mode;
+function render(){cur=rows();const n=cur.length;$("#retryBar").hidden=!retry;if(retry)$("#retryTxt").textContent=`بتعيدي حل ${retry.size} سؤال كنتي غلطتي فيهم يا قلبي`;$("#fcount").textContent=n+" سؤال";$("#empty").hidden=n>0;$("#pager").hidden=!(n&&mode==="one");list.className=mode;
  $("#mOne").setAttribute("aria-pressed",mode==="one");$("#mList").setAttribute("aria-pressed",mode==="list");
- if(!n){list.innerHTML="";$("#empty").textContent=onlyWrong?"مفيش أسئلة غلط هنا. جاوب شوية أسئلة الأول أو اقفل «راجع الغلط بس».":"مفيش أسئلة بالفلتر ده. جرب كلمة تانية أو شيل فلتر.";return}
+ if(!n){list.innerHTML="";$("#empty").textContent=onlyWrong?"مفيش أسئلة غلط هنا يا شطورة. جاوبي شوية أسئلة الأول أو اقفلي «راجع الغلط بس».":"مفيش أسئلة بالفلتر ده. جربي كلمة تانية أو شيلي فلتر.";return}
  if(mode==="one"){pos=Math.min(Math.max(pos,0),n-1);const d=cur[pos];d.no=pos+1;list.innerHTML=`<h2 class="sec">${TYP[d.t]}</h2>`+card(d,pos+1);$("#pp").textContent=`${pos+1} من ${n}`;$("#prev").disabled=pos===0;$("#next").disabled=pos===n-1;$("#pbar").style.width=(pos+1)/n*100+"%";hot()}
  else{let h="";for(const t of Object.keys(TYP)){const r=cur.filter(d=>d.t===t);if(!r.length)continue;h+=`<h2 class="sec">${TYP[t]} <span class="num">${r.length}</span></h2>`;r.forEach((d,i)=>{d.no=i+1;h+=card(d,i+1)})}list.innerHTML=h}
  saveUI()}
@@ -606,20 +613,21 @@ addEventListener("keydown",e=>{if($("#vq").hidden||mode!=="one"||e.target.matche
 /* ===== النتيجة ===== */
 const stats=ids=>({g:ids.filter(id=>S[id]&&S[id].ok===1).length,b:ids.filter(id=>S[id]&&S[id].ok===0).length,n:ids.length});
 const brow=(l,s)=>`<div class="brow"><span class="bl">${l}</span><div class="track"><i class="g" style="width:${s.g/s.n*100}%"></i><i class="b" style="width:${s.b/s.n*100}%"></i></div><span class="bn num">صح ${s.g} · غلط ${s.b} · باقي ${s.n-s.g-s.b}</span></div>`;
+const loveMsg=pc=>pc<0?"مستنيكي تبدأي يا قلبي، وأنا واثق فيكي ♥":pc>=85?"فخور بيكي يا حياتي، إنتي أشطر واحدة في الدنيا. بحبك ♥":pc>=60?"حلو أوي يا حبيبتي، كمان شوية وتقفّليها. بحبك ♥":"ولا يهمك يا روحي، راجعي الغلط وعيدي تاني، وأنا معاكي. بحبك ♥";
 function tally(){const s=stats(D.flatMap(units)),a=s.g+s.b,p=a?Math.round(s.g/a*100)+"%":"0%";
  $("#hG").textContent=s.g;$("#hB").textContent=s.b;$("#hA").textContent=a;$("#hT").textContent=s.n;$("#hP").textContent=p;
  $("#barG").style.width=s.g/s.n*100+"%";$("#barB").style.width=s.b/s.n*100+"%";$("#miniTxt").textContent=a+" / "+s.n;
- $("#rP").textContent=p;$("#rTxt").textContent=a?`جاوبت ${a} من ${s.n}: صح ${s.g} وغلط ${s.b}.`:"لسه ما جاوبتش على أي سؤال. ادخل الامتحان وابدأ.";
+ $("#rP").textContent=p;$("#rTxt").textContent=a?`جاوبتي ${a} من ${s.n}: صح ${s.g} وغلط ${s.b}.`:"لسه ما جاوبتيش على أي سؤال. ادخلي الامتحان وابدأي.";
  $("#rType").innerHTML=Object.keys(TYP).map(t=>brow(TYP[t],stats(D.filter(d=>d.t===t).flatMap(units)))).join("");
  $("#rSrc").innerHTML=Object.keys(SRC).map(k=>brow(SRC[k],stats(D.filter(d=>d.s.includes(k)).flatMap(units)))).join("");
- $("#rWrong").hidden=!s.b;$("#redoWrong").hidden=!s.b}
+ const pc=a?s.g/a*100:-1;$("#rLove").textContent=loveMsg(pc);$("#rWrong").hidden=!s.b;$("#redoWrong").hidden=!s.b}
 function redraw(id){const d=D.find(d=>d.id===id.split("-")[0]),el=list.querySelector(`[data-card="${d.id}"]`);if(el)el.outerHTML=card(d,d.no);save();tally();hot()}
 list.addEventListener("click",e=>{const b=e.target.closest("[data-act]");if(!b||study)return;const id=b.dataset.id,act=b.dataset.act,d=D.find(d=>d.id===id.split("-")[0]);
  if(act==="redo"){units(d).forEach(u=>delete S[u])}
  else if(act==="pick"){const v=+b.dataset.v;S[id]={c:v,ok:+(v===d.a)}}
  else if(act==="show"){S[id]={shown:1}}
  else if(act==="self"){S[id]={shown:1,ok:+b.dataset.v}}
- else if(act==="check"){const inp=document.getElementById("in-"+id),v=num(inp.value),it=d.it.find(i=>i.id===id);if(isNaN(v)){inp.focus();inp.placeholder="اكتب رقم الأول";return}S[id]={c:inp.value.trim(),ok:+(Math.abs(v-it.n)<0.006)}}
+ else if(act==="check"){const inp=document.getElementById("in-"+id),v=num(inp.value),it=d.it.find(i=>i.id===id);if(isNaN(v)){inp.focus();inp.placeholder="اكتبي رقم الأول";return}S[id]={c:inp.value.trim(),ok:+(Math.abs(v-it.n)<0.006)}}
  redraw(id);if(act!=="redo"&&S[id]&&S[id].ok!==undefined)cheer(S[id].ok===1)});
 const YES=["شطورة يا قلب يوسف","بحبك يا حبيبة","برافو يا حياتي","يا روح قلبي إنتي","أشطر واحدة في الدنيا","صح يا عمري","بحبك يا أحلى حبيبة","جدعة يا نور عيني","عاش يا قمر","يا سلام عليكي يا حبيبتي","فخور بيكي يا حياتي","دماغ عالية يا روحي","إنتي الأولى يا قلبي","بموت فيكي يا شطورة","تسلم دماغك يا عسل","حبيبة قلب يوسف الشاطرة","كده يا دنيتي كلها","إجابة زي القمر زيك","يا أحلى دكتورة تكاليف","قلبي معاكي يا حبيبتي","ملكة المحاسبة يا روحي","بحبك قد الدنيا","صح الصح يا كل حياتي","يوسف بيحبك وفخور بيكي"];
 const PET=["قلبي","حياتي","روحي","عمري","حبيبتي","قمر","نور عيني","عسل","دنيتي","قلب يوسف","روح قلبي","أحلى حبيبة","حبيبة قلبي","كل حياتي","ست البنات","أميرتي"];
@@ -632,9 +640,9 @@ D.forEach((d,i)=>d.gi=i);
 const SETS=[["♥"],["💖","💕"],["🌹","♥"],["💗","✨"],["💘","💞"],["🥰","♥","💓"]];
 const bag=a=>{let q=[];return()=>{if(!q.length)q=a.map((_,i)=>i).sort(()=>Math.random()-.5);return q.pop()}};
 const nextYes=bag(YES),nextNo=bag(NOPE);let cheerN=0,firstYes=1,firstNo=1;
-function cheer(ok=true){document.querySelectorAll(".cheer").forEach(e=>e.remove());const c=document.createElement("div"),v=cheerN++%6;c.className="cheer "+(ok?"v"+v:"soft");c.setAttribute("aria-live","polite");
+function cheer(ok=true,msg){document.querySelectorAll(".cheer").forEach(e=>e.remove());const c=document.createElement("div"),v=cheerN++%6;c.className="cheer "+(ok?"v"+v:"soft");c.setAttribute("aria-live","polite");
  const set=ok?SETS[v]:["🤍","🌷"],fx=ok?["fly","rain","burst"][cheerN%3]:"fly",n=ok?46:10;
- let s=`<div class="msg">${ok?(firstYes?(firstYes=0,YES[0]):YES[nextYes()]):(firstNo?(firstNo=0,NOPE[0]):NOPE[nextNo()])} ${set[0]}</div>`;
+ let s=`<div class="msg">${msg?msg:ok?(firstYes?(firstYes=0,YES[0]):YES[nextYes()]):(firstNo?(firstNo=0,NOPE[0]):NOPE[nextNo()])} ${set[0]}</div>`;
  if(!matchMedia("(prefers-reduced-motion:reduce)").matches)for(let i=0;i<n;i++){const a=Math.random()*6.283,r=30+Math.random()*55;
   s+=`<span class="h ${fx}" aria-hidden="true" style="left:${fx==="burst"?50:Math.random()*96}%;font-size:${16+Math.random()*34}px;--d:${1.5+Math.random()*1.6}s;--w:${Math.random()*.7}s;--r:${Math.random()*70-35}deg;--x:${Math.cos(a)*r}vw;--y:${Math.sin(a)*r}vh">${set[i%set.length]}</span>`}
  c.innerHTML=s;document.body.append(c);setTimeout(()=>c.remove(),3600)}
@@ -643,7 +651,7 @@ $("#q").addEventListener("input",()=>{pos=0;render()});
 $("#show").onchange=e=>{study=e.target.checked;render()};
 const setWrong=v=>{onlyWrong=v;$("#wrong").setAttribute("aria-pressed",v);pos=0;render()};
 $("#wrong").onclick=()=>setWrong(!onlyWrong);$("#rWrong").onclick=()=>setWrong(true);
-function confirmBtn(b,fn){const t=b.textContent;let armed=0;b.onclick=()=>{if(!armed){armed=1;b.textContent="متأكد؟ دوس تاني";setTimeout(()=>{armed=0;b.textContent=t},3000);return}armed=0;b.textContent=t;fn()}}
+function confirmBtn(b,fn){const t=b.textContent;let armed=0;b.onclick=()=>{if(!armed){armed=1;b.textContent="متأكدة؟ دوسي تاني";setTimeout(()=>{armed=0;b.textContent=t},3000);return}armed=0;b.textContent=t;fn()}}
 const wipe=()=>{S={};save();retry=null;pos=0;setWrong(false);tally();if(location.hash!=="#exam")location.hash="#exam"};
 confirmBtn($("#reset"),wipe);confirmBtn($("#redoAll"),wipe);
 $("#redoWrong").onclick=()=>{const w=D.filter(d=>units(d).some(id=>S[id]&&S[id].ok===0));if(!w.length)return;retry=new Set(w.map(d=>d.id));w.forEach(d=>units(d).forEach(u=>delete S[u]));save();pos=0;setWrong(false);tally();location.hash="#exam"};
@@ -651,7 +659,9 @@ $("#retryOff").onclick=()=>{retry=null;pos=0;render()};
 $("#top").onclick=()=>scrollTo({top:0});addEventListener("scroll",()=>{$("#top").hidden=scrollY<600},{passive:true});
 function route(){const v=location.hash==="#exam"?"q":location.hash==="#result"?"r":"l";$("#vl").hidden=v!=="l";$("#vq").hidden=v!=="q";$("#vr").hidden=v!=="r";[["tl","l"],["tq","q"],["tr","r"]].forEach(([id,k])=>$("#"+id).setAttribute("aria-current",v===k?"page":"false"))}
 const settle=()=>{if($("#vl").hidden)$(".nav").scrollIntoView({block:"start",behavior:"instant"});else scrollTo({top:0,behavior:"instant"})};
-addEventListener("hashchange",()=>{route();settle()});route();render();tally();if(location.hash==="#exam"||location.hash==="#result")settle();
+const greet=()=>{const v=location.hash;if(v==="#exam")cheer(true,"بالتوفيق يا حياتي، أنا واثق فيكي");else if(v==="#result")cheer(true,$("#rLove").textContent.replace(" ♥",""));else cheer(true,"ذاكري براحتك يا قلبي، أنا جنبك")};
+addEventListener("hashchange",()=>{route();settle();greet()});route();render();tally();if(location.hash==="#exam"||location.hash==="#result")settle();
+if(location.hash==="#exam"||location.hash==="#result")greet();else cheer(true,"وحشتيني يا حبيبة، يلا نذاكر سوا");
 </script>
 </body>
 </html>
